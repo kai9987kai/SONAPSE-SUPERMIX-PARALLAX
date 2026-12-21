@@ -1,0 +1,10 @@
+{
+  "name": "Erasure handling in the route planner",
+  "registered_while": "Primary execution, no held-out results released",
+  "status": "Diagnostic outside the primary family. Does not replace the locked implementation or any endpoint.",
+  "motivation": "The calibration solver skips incomplete observations and the GRU receives neutral values. The frozen breadth-first search thresholds at >0.5, which makes a 0.5 traversable. This is an optimistic movement heuristic. Test treating unseen cells as unknown frontiers instead.",
+  "design": "Retain the same fitted-free controllers and the actual factual observation at each step. Compare frozen mapper and benefit, then the same pair with erasures stored as unexplored cells that are excluded from the search queue. Resolve the occupied center and visible resources as free. Maintain all real commanded-action history and budgets. Check exact paths on complete patches, and reject any evidence derived from a missing wall.",
+  "population": "All existing development, confirmation and replication missing-cell challenges separately. Same groups, same events and donor bytes. No additional inferential claims. Only open a scored cohort after its official results exist.",
+  "comparisons": ["frontier mapper vs frozen mapper", "frontier benefit vs frozen benefit", "frontier benefit vs frontier mapper"],
+  "controls": ["replay every frozen row for those arms with original mixed timing", "require identical prefix and terminal path on matched persistent inputs under the extension", "independently reconstruct all terminal scores"]
+}

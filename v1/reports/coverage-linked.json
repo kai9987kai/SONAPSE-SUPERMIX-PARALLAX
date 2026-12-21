@@ -1,0 +1,129 @@
+{
+  "column": 64,
+  "experiment": "Linked synthetic checks only. They do not replace the registered tests.",
+  "healthy": 512,
+  "maps_per_pair": 8,
+  "ordinary": 512,
+  "ordinary_shared": 0.6,
+  "procedures": "db018c7bf3ef5f1cb22f2d95a0ac6b76546e20be689a7b63d9c25b8dd35f20d7",
+  "results": [
+    {
+      "coverage": 0.956,
+      "draws": 4096,
+      "family_misses": 44,
+      "gain": 0.1,
+      "guard_counts": {
+        "healthy": 0,
+        "joint": 19,
+        "random": 0,
+        "scene": 0,
+        "structured": 19,
+        "transfer": 0
+      },
+      "loss": 0.1,
+      "misses": {
+        "healthy": 8,
+        "joint": 11,
+        "random": 4,
+        "scene": 7,
+        "structured": 18,
+        "transfer": 5
+      },
+      "seed": 6250176,
+      "trials": 1000,
+      "wilson_95": [
+        0.9414479081796453,
+        0.9670619603095666
+      ]
+    },
+    {
+      "coverage": 1.0,
+      "draws": 4096,
+      "family_misses": 0,
+      "gain": 0.0045,
+      "guard_counts": {
+        "healthy": 1000,
+        "joint": 1000,
+        "random": 1000,
+        "scene": 1000,
+        "structured": 1000,
+        "transfer": 1000
+      },
+      "loss": 0.0045,
+      "misses": {
+        "healthy": 0,
+        "joint": 0,
+        "random": 0,
+        "scene": 0,
+        "structured": 0,
+        "transfer": 0
+      },
+      "seed": 6250177,
+      "trials": 1000,
+      "wilson_95": [
+        0.9961731014136095,
+        1.0
+      ]
+    },
+    {
+      "coverage": 1.0,
+      "draws": 4096,
+      "family_misses": 0,
+      "gain": 0.001,
+      "guard_counts": {
+        "healthy": 1000,
+        "joint": 1000,
+        "random": 1000,
+        "scene": 1000,
+        "structured": 1000,
+        "transfer": 1000
+      },
+      "loss": 0.01,
+      "misses": {
+        "healthy": 0,
+        "joint": 0,
+        "random": 0,
+        "scene": 0,
+        "structured": 0,
+        "transfer": 0
+      },
+      "seed": 6250178,
+      "trials": 1000,
+      "wilson_95": [
+        0.9961731014136095,
+        1.0
+      ]
+    },
+    {
+      "coverage": 0.95,
+      "draws": 50000,
+      "family_misses": 5,
+      "gain": 0.1,
+      "guard_counts": {
+        "healthy": 0,
+        "joint": 1,
+        "random": 0,
+        "scene": 0,
+        "structured": 1,
+        "transfer": 0
+      },
+      "loss": 0.1,
+      "misses": {
+        "healthy": 0,
+        "joint": 1,
+        "random": 0,
+        "scene": 1,
+        "structured": 1,
+        "transfer": 3
+      },
+      "seed": 6250179,
+      "trials": 100,
+      "wilson_95": [
+        0.8882480347279118,
+        0.9784566385436864
+      ]
+    }
+  ],
+  "row": 32,
+  "structured_shared": 0.5
+}

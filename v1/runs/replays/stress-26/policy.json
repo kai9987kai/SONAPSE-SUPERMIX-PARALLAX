@@ -1,0 +1,8782 @@
+{
+  "changed_revoke": [
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.466409683227539,
+        2.1297216415405273,
+        -1.4174636602401733,
+        5.117197036743164
+      ],
+      "pickup": 0,
+      "previous": null,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 0
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.255995273590088,
+        1.328610897064209,
+        -3.006229877471924,
+        5.719351291656494
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 1
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.551114082336426,
+        1.3081395626068115,
+        -3.203531265258789,
+        5.43934440612793
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 2
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.6656494140625,
+        1.8331412076950073,
+        -3.1372995376586914,
+        4.676990509033203
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 3
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.677590370178223,
+        2.26373553276062,
+        -3.1216864585876465,
+        4.1198344230651855
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 4
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.686638832092285,
+        2.5089969635009766,
+        -3.1072850227355957,
+        3.819890022277832
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 5
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.705208778381348,
+        2.633056640625,
+        -3.093966484069824,
+        3.6882529258728027
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 6
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.727383613586426,
+        2.695730686187744,
+        -3.0797479152679443,
+        3.63810658454895
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 7
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.748782157897949,
+        2.729238986968994,
+        -3.0653939247131348,
+        3.6230790615081787
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 8
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.7675981521606445,
+        2.749234676361084,
+        -3.052243709564209,
+        3.6219005584716797
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 9
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.7835693359375,
+        2.763050079345703,
+        -3.0409996509552,
+        3.625544309616089
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 10
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.797049522399902,
+        2.7740893363952637,
+        -3.03179931640625,
+        3.630406379699707
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 11
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.808526992797852,
+        2.7839112281799316,
+        -3.024486541748047,
+        3.6351637840270996
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 12
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.818445205688477,
+        2.793212652206421,
+        -3.018799304962158,
+        3.639414072036743
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 13
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.827151775360107,
+        2.802286148071289,
+        -3.014461040496826,
+        3.643101453781128
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 14
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.834910869598389,
+        2.811246156692505,
+        -3.011228561401367,
+        3.6462833881378174
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 15
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.841919422149658,
+        2.8201236724853516,
+        -3.0088891983032227,
+        3.6490445137023926
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 16
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.848320484161377,
+        2.82891845703125,
+        -3.0072731971740723,
+        3.6514647006988525
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 17
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.854223728179932,
+        2.8376193046569824,
+        -3.0062427520751953,
+        3.6536078453063965
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 18
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.85971212387085,
+        2.846212387084961,
+        -3.005687713623047,
+        3.655527114868164
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 19
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.864847183227539,
+        2.854684591293335,
+        -3.005521535873413,
+        3.6572632789611816
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 20
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.869679927825928,
+        2.8630266189575195,
+        -3.0056726932525635,
+        3.6588501930236816
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 21
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.874249458312988,
+        2.8712317943573,
+        -3.0060858726501465,
+        3.660310745239258
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 22
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.878586292266846,
+        2.8792943954467773,
+        -3.0067155361175537,
+        3.661667585372925
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 23
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.882717132568359,
+        2.8872108459472656,
+        -3.007526397705078,
+        3.662937641143799
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 24
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.886663436889648,
+        2.8949811458587646,
+        -3.0084872245788574,
+        3.6641340255737305
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 25
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.890443801879883,
+        2.902604579925537,
+        -3.0095741748809814,
+        3.6652684211730957
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 26
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.894071102142334,
+        2.9100818634033203,
+        -3.010767698287964,
+        3.6663501262664795
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 27
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.897560119628906,
+        2.9174139499664307,
+        -3.0120508670806885,
+        3.6673879623413086
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 28
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.900920391082764,
+        2.92460298538208,
+        -3.013409376144409,
+        3.6683883666992188
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 29
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.904163360595703,
+        2.9316508769989014,
+        -3.01483154296875,
+        3.6693570613861084
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 30
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.907296180725098,
+        2.9385604858398438,
+        -3.0163073539733887,
+        3.6702988147735596
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 31
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.910326957702637,
+        2.945333480834961,
+        -3.0178277492523193,
+        3.671217918395996
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 32
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.913261413574219,
+        2.9519736766815186,
+        -3.0193862915039062,
+        3.6721184253692627
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 33
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.916106700897217,
+        2.9584832191467285,
+        -3.0209760665893555,
+        3.6730027198791504
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 34
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.918867111206055,
+        2.9648654460906982,
+        -3.0225911140441895,
+        3.6738743782043457
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 35
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.921547889709473,
+        2.9711220264434814,
+        -3.024226427078247,
+        3.674734115600586
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 36
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.9241533279418945,
+        2.97725772857666,
+        -3.0258803367614746,
+        3.6755847930908203
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 37
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.926687717437744,
+        2.983273983001709,
+        -3.027545928955078,
+        3.676426887512207
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 38
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.929154396057129,
+        2.9891738891601562,
+        -3.029221534729004,
+        3.67726469039917
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 39
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.931556701660156,
+        2.994960308074951,
+        -3.0309042930603027,
+        3.678096294403076
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 40
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.93389892578125,
+        3.000636339187622,
+        -3.032590866088867,
+        3.6789236068725586
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 41
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.936182022094727,
+        3.0062036514282227,
+        -3.0342791080474854,
+        3.679748058319092
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 42
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.938408851623535,
+        3.0116653442382812,
+        -3.0359678268432617,
+        3.680570602416992
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 43
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.9405837059021,
+        3.017023801803589,
+        -3.037654399871826,
+        3.6813907623291016
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 44
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.942707061767578,
+        3.022282361984253,
+        -3.039337396621704,
+        3.682209014892578
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 45
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.944782257080078,
+        3.02744197845459,
+        -3.041015148162842,
+        3.683027505874634
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 46
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.946810722351074,
+        3.032505750656128,
+        -3.042686939239502,
+        3.6838459968566895
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 47
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.948794364929199,
+        3.037475824356079,
+        -3.04435133934021,
+        3.684664011001587
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 48
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.950735092163086,
+        3.0423550605773926,
+        -3.0460073947906494,
+        3.6854822635650635
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 49
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.952635288238525,
+        3.0471441745758057,
+        -3.047654151916504,
+        3.686300754547119
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 50
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.954495429992676,
+        3.051846742630005,
+        -3.049290418624878,
+        3.687119960784912
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 51
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.95631742477417,
+        3.0564639568328857,
+        -3.0509159564971924,
+        3.6879396438598633
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 52
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.958103179931641,
+        3.0609982013702393,
+        -3.052530288696289,
+        3.688760280609131
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 53
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.959853172302246,
+        3.065451145172119,
+        -3.0541319847106934,
+        3.6895813941955566
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 54
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.961568832397461,
+        3.0698251724243164,
+        -3.0557212829589844,
+        3.6904048919677734
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 55
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.963252067565918,
+        3.0741214752197266,
+        -3.057297706604004,
+        3.6912283897399902
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 56
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.964903831481934,
+        3.0783419609069824,
+        -3.0588607788085938,
+        3.6920526027679443
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 57
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.966524124145508,
+        3.0824880599975586,
+        -3.0604095458984375,
+        3.692878484725952
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 58
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.968115329742432,
+        3.086562156677246,
+        -3.0619447231292725,
+        3.6937050819396973
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 59
+    }
+  ],
+  "changed_self": [
+    {
+      "axes": [],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        -5.927371978759766,
+        1.3099068403244019,
+        5.037537097930908,
+        0.6958646774291992
+      ],
+      "pickup": 0,
+      "previous": null,
+      "raw": 19497623,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 32,
+      "t": 0
+    },
+    {
+      "axes": [
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        9.316953659057617,
+        -8.034271240234375,
+        3.6888201236724854,
+        -5.090913772583008
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 2269448,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 64,
+      "t": 1
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -3.3930273056030273,
+        -2.157158851623535,
+        14.146858215332031,
+        -5.60880184173584
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 6865222,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 2048,
+      "t": 2
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -2.2446932792663574,
+        3.653613567352295,
+        2.961662769317627,
+        -2.9642527103424072
+      ],
+      "pickup": 1,
+      "previous": 2,
+      "raw": 10528395,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 3
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -1.700348138809204,
+        3.2465901374816895,
+        2.9719600677490234,
+        -3.5688281059265137
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 2417206,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 4
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        0.5961058139801025,
+        0.9059949517250061,
+        5.483489036560059,
+        -6.3588457107543945
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 30457875,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 5
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        1.4153623580932617,
+        -0.3606607913970947,
+        3.9912919998168945,
+        -3.7964389324188232
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 30416896,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 6
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        0.8098151683807373,
+        -1.359149694442749,
+        3.832282543182373,
+        -1.598014235496521
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 30531623,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 7
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        5.650272846221924,
+        -9.856014251708984,
+        4.7659196853637695,
+        1.6094374656677246
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 30597225,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 8
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        11.45562744140625,
+        -1.969252347946167,
+        -10.398747444152832,
+        0.940924882888794
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 6352224,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 4,
+      "t": 9
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        15.76228141784668,
+        -0.8643749952316284,
+        -10.535070419311523,
+        -4.972042560577393
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 2182222,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 128,
+      "t": 10
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -3.4031267166137695,
+        1.7261629104614258,
+        -1.9324631690979004,
+        4.665036678314209
+      ],
+      "pickup": 1,
+      "previous": 0,
+      "raw": 1403266,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 11
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -0.6360694169998169,
+        -5.845744609832764,
+        2.6903908252716064,
+        4.76929235458374
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 3286210,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 12
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        7.734764099121094,
+        0.3476278781890869,
+        -6.3063459396362305,
+        -4.248195648193359
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 2212450,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 16,
+      "t": 13
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        8.548351287841797,
+        -1.02439546585083,
+        -10.970491409301758,
+        0.4631462097167969
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 306176,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 512,
+      "t": 14
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        5.716594219207764,
+        -5.2119293212890625,
+        -3.579482078552246,
+        1.9925343990325928
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 11100242,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 16396,
+      "t": 15
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        13.20164966583252,
+        -5.084235191345215,
+        -10.505775451660156,
+        -0.09041774272918701
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 17885698,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 524672,
+      "t": 16
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -5.222329616546631,
+        -0.20673614740371704,
+        -2.507678985595703,
+        7.8574628829956055
+      ],
+      "pickup": 1,
+      "previous": 0,
+      "raw": 2203648,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 16785408,
+      "t": 17
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        1.7210580110549927,
+        5.402942657470703,
+        -0.9348820447921753,
+        -7.612129211425781
+      ],
+      "pickup": 1,
+      "previous": 3,
+      "raw": 19415043,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 8388608,
+      "t": 18
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -2.925779342651367,
+        8.698017120361328,
+        -5.727134704589844,
+        -1.7479884624481201
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 12100866,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 262144,
+      "t": 19
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -4.650974273681641,
+        -3.7299911975860596,
+        0.5010045766830444,
+        10.141083717346191
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 23339562,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 8192,
+      "t": 20
+    }
+  ],
+  "changed_self_L": [
+    {
+      "axes": [],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        -5.927371978759766,
+        1.3099068403244019,
+        5.037537097930908,
+        0.6958646774291992
+      ],
+      "pickup": 0,
+      "previous": null,
+      "raw": 19497623,
+      "reason": "scheduled east",
+      "repair": null,
+      "resources": 32,
+      "t": 0
+    },
+    {
+      "axes": [],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 1,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        -4.911798000335693,
+        0.06944561004638672,
+        2.774686813354492,
+        2.388075351715088
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "scheduled south",
+      "repair": null,
+      "resources": 32,
+      "t": 1
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        4.157410144805908,
+        2.027088165283203,
+        -4.9593048095703125,
+        -3.668332576751709
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 30976790,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 2
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        -5.47764778137207,
+        -2.3295207023620605,
+        5.476141452789307,
+        1.4653606414794922
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 19497623,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 32,
+      "t": 3
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        6.256527900695801,
+        -8.64150619506836,
+        3.99493408203125,
+        -2.819798469543457
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 2269448,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 64,
+      "t": 4
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -3.243332862854004,
+        -1.5027772188186646,
+        13.399392127990723,
+        -6.406896591186523
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 6865222,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 2048,
+      "t": 5
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -4.254347801208496,
+        4.56265926361084,
+        2.9421651363372803,
+        -1.9127192497253418
+      ],
+      "pickup": 1,
+      "previous": 2,
+      "raw": 10528395,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 6
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -2.6893577575683594,
+        3.0615463256835938,
+        2.6544251441955566,
+        -2.3294122219085693
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 2417206,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 7
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        0.49570560455322266,
+        0.7562384605407715,
+        5.751320838928223,
+        -6.806580543518066
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 30457875,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 8
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        0.7801779508590698,
+        -0.16697347164154053,
+        4.010267734527588,
+        -3.7936551570892334
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 30416896,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 9
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        0.3052182197570801,
+        -1.2073695659637451,
+        3.7333335876464844,
+        -1.484236717224121
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 30531623,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 10
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        5.064154148101807,
+        -9.8961820602417,
+        4.831988334655762,
+        1.7952971458435059
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 30597225,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 11
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        11.133455276489258,
+        -1.8898093700408936,
+        -10.201790809631348,
+        0.8933480978012085
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 6352224,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 4,
+      "t": 12
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        15.661336898803711,
+        -0.9147992134094238,
+        -10.419569969177246,
+        -4.959012031555176
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 2182222,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 128,
+      "t": 13
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -3.400819778442383,
+        1.788712501525879,
+        -1.916759729385376,
+        4.615511417388916
+      ],
+      "pickup": 1,
+      "previous": 0,
+      "raw": 1403266,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 14
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -0.653398871421814,
+        -5.86642599105835,
+        2.808863639831543,
+        4.699613094329834
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 3286210,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 15
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        7.713834285736084,
+        0.31971001625061035,
+        -6.295984268188477,
+        -4.243549346923828
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 2212450,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 16,
+      "t": 16
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        8.544692993164062,
+        -1.0256376266479492,
+        -10.947765350341797,
+        0.42916858196258545
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 306176,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 512,
+      "t": 17
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        5.713350772857666,
+        -5.236678123474121,
+        -3.571542501449585,
+        1.9923157691955566
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 11100242,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 16396,
+      "t": 18
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        13.194307327270508,
+        -5.101819038391113,
+        -10.485645294189453,
+        -0.09531521797180176
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 17885698,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 524672,
+      "t": 19
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -5.228879928588867,
+        -0.24707603454589844,
+        -2.471923828125,
+        7.84974479675293
+      ],
+      "pickup": 1,
+      "previous": 0,
+      "raw": 2203648,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 16785408,
+      "t": 20
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        1.720686674118042,
+        5.362492561340332,
+        -0.9036300182342529,
+        -7.61907958984375
+      ],
+      "pickup": 1,
+      "previous": 3,
+      "raw": 19415043,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 8388608,
+      "t": 21
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -2.92246675491333,
+        8.64891242980957,
+        -5.702423095703125,
+        -1.7336136102676392
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 12100866,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 262144,
+      "t": 22
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -4.654008388519287,
+        -3.761967420578003,
+        0.5228872299194336,
+        10.136878967285156
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 23339562,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 8192,
+      "t": 23
+    }
+  ],
+  "changed_trust": [
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.466409683227539,
+        2.1297216415405273,
+        -1.4174636602401733,
+        5.117197036743164
+      ],
+      "pickup": 0,
+      "previous": null,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 0
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.255995273590088,
+        1.328610897064209,
+        -3.006229877471924,
+        5.719351291656494
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 1
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.551114082336426,
+        1.3081395626068115,
+        -3.203531265258789,
+        5.43934440612793
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 2
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.6656494140625,
+        1.8331412076950073,
+        -3.1372995376586914,
+        4.676990509033203
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 3
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.677590370178223,
+        2.26373553276062,
+        -3.1216864585876465,
+        4.1198344230651855
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 4
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.686638832092285,
+        2.5089969635009766,
+        -3.1072850227355957,
+        3.819890022277832
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 5
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.705208778381348,
+        2.633056640625,
+        -3.093966484069824,
+        3.6882529258728027
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 6
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.727383613586426,
+        2.695730686187744,
+        -3.0797479152679443,
+        3.63810658454895
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 7
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.748782157897949,
+        2.729238986968994,
+        -3.0653939247131348,
+        3.6230790615081787
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 8
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.7675981521606445,
+        2.749234676361084,
+        -3.052243709564209,
+        3.6219005584716797
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 9
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.7835693359375,
+        2.763050079345703,
+        -3.0409996509552,
+        3.625544309616089
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 10
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.797049522399902,
+        2.7740893363952637,
+        -3.03179931640625,
+        3.630406379699707
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 11
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.808526992797852,
+        2.7839112281799316,
+        -3.024486541748047,
+        3.6351637840270996
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 12
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.818445205688477,
+        2.793212652206421,
+        -3.018799304962158,
+        3.639414072036743
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 13
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.827151775360107,
+        2.802286148071289,
+        -3.014461040496826,
+        3.643101453781128
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 14
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.834910869598389,
+        2.811246156692505,
+        -3.011228561401367,
+        3.6462833881378174
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 15
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.841919422149658,
+        2.8201236724853516,
+        -3.0088891983032227,
+        3.6490445137023926
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 16
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.848320484161377,
+        2.82891845703125,
+        -3.0072731971740723,
+        3.6514647006988525
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 17
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.854223728179932,
+        2.8376193046569824,
+        -3.0062427520751953,
+        3.6536078453063965
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 18
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.85971212387085,
+        2.846212387084961,
+        -3.005687713623047,
+        3.655527114868164
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 19
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.864847183227539,
+        2.854684591293335,
+        -3.005521535873413,
+        3.6572632789611816
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 20
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.869679927825928,
+        2.8630266189575195,
+        -3.0056726932525635,
+        3.6588501930236816
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 21
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.874249458312988,
+        2.8712317943573,
+        -3.0060858726501465,
+        3.660310745239258
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 22
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.878586292266846,
+        2.8792943954467773,
+        -3.0067155361175537,
+        3.661667585372925
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 23
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.882717132568359,
+        2.8872108459472656,
+        -3.007526397705078,
+        3.662937641143799
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 24
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.886663436889648,
+        2.8949811458587646,
+        -3.0084872245788574,
+        3.6641340255737305
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 25
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.890443801879883,
+        2.902604579925537,
+        -3.0095741748809814,
+        3.6652684211730957
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 26
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.894071102142334,
+        2.9100818634033203,
+        -3.010767698287964,
+        3.6663501262664795
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 27
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.897560119628906,
+        2.9174139499664307,
+        -3.0120508670806885,
+        3.6673879623413086
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 28
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.900920391082764,
+        2.92460298538208,
+        -3.013409376144409,
+        3.6683883666992188
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 29
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.904163360595703,
+        2.9316508769989014,
+        -3.01483154296875,
+        3.6693570613861084
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 30
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.907296180725098,
+        2.9385604858398438,
+        -3.0163073539733887,
+        3.6702988147735596
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 31
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.910326957702637,
+        2.945333480834961,
+        -3.0178277492523193,
+        3.671217918395996
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 32
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.913261413574219,
+        2.9519736766815186,
+        -3.0193862915039062,
+        3.6721184253692627
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 33
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.916106700897217,
+        2.9584832191467285,
+        -3.0209760665893555,
+        3.6730027198791504
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 34
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.918867111206055,
+        2.9648654460906982,
+        -3.0225911140441895,
+        3.6738743782043457
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 35
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.921547889709473,
+        2.9711220264434814,
+        -3.024226427078247,
+        3.674734115600586
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 36
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.9241533279418945,
+        2.97725772857666,
+        -3.0258803367614746,
+        3.6755847930908203
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 37
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.926687717437744,
+        2.983273983001709,
+        -3.027545928955078,
+        3.676426887512207
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 38
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.929154396057129,
+        2.9891738891601562,
+        -3.029221534729004,
+        3.67726469039917
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 39
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.931556701660156,
+        2.994960308074951,
+        -3.0309042930603027,
+        3.678096294403076
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 40
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.93389892578125,
+        3.000636339187622,
+        -3.032590866088867,
+        3.6789236068725586
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 41
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.936182022094727,
+        3.0062036514282227,
+        -3.0342791080474854,
+        3.679748058319092
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 42
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.938408851623535,
+        3.0116653442382812,
+        -3.0359678268432617,
+        3.680570602416992
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 43
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.9405837059021,
+        3.017023801803589,
+        -3.037654399871826,
+        3.6813907623291016
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 44
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.942707061767578,
+        3.022282361984253,
+        -3.039337396621704,
+        3.682209014892578
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 45
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.944782257080078,
+        3.02744197845459,
+        -3.041015148162842,
+        3.683027505874634
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 46
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.946810722351074,
+        3.032505750656128,
+        -3.042686939239502,
+        3.6838459968566895
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 47
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.948794364929199,
+        3.037475824356079,
+        -3.04435133934021,
+        3.684664011001587
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 48
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.950735092163086,
+        3.0423550605773926,
+        -3.0460073947906494,
+        3.6854822635650635
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 49
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.952635288238525,
+        3.0471441745758057,
+        -3.047654151916504,
+        3.686300754547119
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 50
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.954495429992676,
+        3.051846742630005,
+        -3.049290418624878,
+        3.687119960784912
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 51
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.95631742477417,
+        3.0564639568328857,
+        -3.0509159564971924,
+        3.6879396438598633
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 52
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.958103179931641,
+        3.0609982013702393,
+        -3.052530288696289,
+        3.688760280609131
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 53
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.959853172302246,
+        3.065451145172119,
+        -3.0541319847106934,
+        3.6895813941955566
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 54
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.961568832397461,
+        3.0698251724243164,
+        -3.0557212829589844,
+        3.6904048919677734
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 55
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.963252067565918,
+        3.0741214752197266,
+        -3.057297706604004,
+        3.6912283897399902
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 56
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.964903831481934,
+        3.0783419609069824,
+        -3.0588607788085938,
+        3.6920526027679443
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 57
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.966524124145508,
+        3.0824880599975586,
+        -3.0604095458984375,
+        3.692878484725952
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 58
+    },
+    {
+      "axes": [],
+      "base": 3,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -5.968115329742432,
+        3.086562156677246,
+        -3.0619447231292725,
+        3.6937050819396973
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 19497623,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 59
+    }
+  ],
+  "changed_verify": [
+    {
+      "axes": [],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        -5.927371978759766,
+        1.3099068403244019,
+        5.037537097930908,
+        0.6958646774291992
+      ],
+      "pickup": 0,
+      "previous": null,
+      "raw": 19497623,
+      "reason": "wait for translation",
+      "repair": null,
+      "resources": 32,
+      "t": 0
+    },
+    {
+      "axes": [
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": false,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        9.316953659057617,
+        -8.034271240234375,
+        3.6888201236724854,
+        -5.090913772583008
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 2269448,
+      "reason": "reject on contradiction",
+      "repair": null,
+      "resources": 64,
+      "t": 1
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -3.3930273056030273,
+        -2.157158851623535,
+        14.146858215332031,
+        -5.60880184173584
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 6865222,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 2048,
+      "t": 2
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -2.2446932792663574,
+        3.653613567352295,
+        2.961662769317627,
+        -2.9642527103424072
+      ],
+      "pickup": 1,
+      "previous": 2,
+      "raw": 10528395,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 3
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -1.700348138809204,
+        3.2465901374816895,
+        2.9719600677490234,
+        -3.5688281059265137
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 2417206,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 4
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        0.5961058139801025,
+        0.9059949517250061,
+        5.483489036560059,
+        -6.3588457107543945
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 30457875,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 5
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        1.4153623580932617,
+        -0.3606607913970947,
+        3.9912919998168945,
+        -3.7964389324188232
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 30416896,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 6
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        0.8098151683807373,
+        -1.359149694442749,
+        3.832282543182373,
+        -1.598014235496521
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 30531623,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 7
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        5.650272846221924,
+        -9.856014251708984,
+        4.7659196853637695,
+        1.6094374656677246
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 30597225,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 8
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        11.45562744140625,
+        -1.969252347946167,
+        -10.398747444152832,
+        0.940924882888794
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 6352224,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 4,
+      "t": 9
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        15.76228141784668,
+        -0.8643749952316284,
+        -10.535070419311523,
+        -4.972042560577393
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 2182222,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 128,
+      "t": 10
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -3.4031267166137695,
+        1.7261629104614258,
+        -1.9324631690979004,
+        4.665036678314209
+      ],
+      "pickup": 1,
+      "previous": 0,
+      "raw": 1403266,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 11
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -0.6360694169998169,
+        -5.845744609832764,
+        2.6903908252716064,
+        4.76929235458374
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 3286210,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 0,
+      "t": 12
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        7.734764099121094,
+        0.3476278781890869,
+        -6.3063459396362305,
+        -4.248195648193359
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 2212450,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 16,
+      "t": 13
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        8.548351287841797,
+        -1.02439546585083,
+        -10.970491409301758,
+        0.4631462097167969
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 306176,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 512,
+      "t": 14
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        5.716594219207764,
+        -5.2119293212890625,
+        -3.579482078552246,
+        1.9925343990325928
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 11100242,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 16396,
+      "t": 15
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        13.20164966583252,
+        -5.084235191345215,
+        -10.505775451660156,
+        -0.09041774272918701
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 17885698,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 524672,
+      "t": 16
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -5.222329616546631,
+        -0.20673614740371704,
+        -2.507678985595703,
+        7.8574628829956055
+      ],
+      "pickup": 1,
+      "previous": 0,
+      "raw": 2203648,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 16785408,
+      "t": 17
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        1.7210580110549927,
+        5.402942657470703,
+        -0.9348820447921753,
+        -7.612129211425781
+      ],
+      "pickup": 1,
+      "previous": 3,
+      "raw": 19415043,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 8388608,
+      "t": 18
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -2.925779342651367,
+        8.698017120361328,
+        -5.727134704589844,
+        -1.7479884624481201
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 12100866,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 262144,
+      "t": 19
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": false,
+      "local": 2154498,
+      "logits": [
+        -4.650974273681641,
+        -3.7299911975860596,
+        0.5010045766830444,
+        10.141083717346191
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 23339562,
+      "reason": "local mask identified",
+      "repair": 2154498,
+      "resources": 8192,
+      "t": 20
+    }
+  ],
+  "same_revoke": [
+    {
+      "axes": [],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -1.5975565910339355,
+        3.0978457927703857,
+        6.587586402893066,
+        -7.964747428894043
+      ],
+      "pickup": 0,
+      "previous": null,
+      "raw": 4810909,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 0
+    },
+    {
+      "axes": [
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        9.175329208374023,
+        -8.25175666809082,
+        3.893368721008301,
+        -4.173320770263672
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 21121794,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 64,
+      "t": 1
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -3.2483320236206055,
+        -1.625727891921997,
+        14.299994468688965,
+        -6.078097343444824
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 17312588,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 2048,
+      "t": 2
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -1.5424141883850098,
+        4.1145782470703125,
+        2.6681694984436035,
+        -3.4606080055236816
+      ],
+      "pickup": 1,
+      "previous": 2,
+      "raw": 29379713,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 3
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -1.5789251327514648,
+        3.772583484649658,
+        2.7483229637145996,
+        -3.9323041439056396
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 21235772,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 4
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        0.6819473505020142,
+        0.9017836451530457,
+        5.276209831237793,
+        -6.145219802856445
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 11545113,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 5
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        1.5097553730010986,
+        -0.4698457717895508,
+        4.021151542663574,
+        -3.690859794616699
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 11586058,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 6
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        0.9148677587509155,
+        -1.3915400505065918,
+        3.8459506034851074,
+        -1.6235136985778809
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 11602477,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 7
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        5.72728157043457,
+        -9.883310317993164,
+        4.817513465881348,
+        1.5980331897735596
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 11668067,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 8
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        11.49789810180664,
+        -1.9783790111541748,
+        -10.431612968444824,
+        0.9668028354644775
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 16779114,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 4,
+      "t": 9
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        15.792036056518555,
+        -0.8358252048492432,
+        -10.56834888458252,
+        -4.991236686706543
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 21079620,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 128,
+      "t": 10
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -3.4150617122650146,
+        1.7165865898132324,
+        -1.968059778213501,
+        4.698147296905518
+      ],
+      "pickup": 1,
+      "previous": 0,
+      "raw": 24478600,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 11
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -0.6570260524749756,
+        -5.8561320304870605,
+        2.6667470932006836,
+        4.812108516693115
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 22204104,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 12
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        7.747316360473633,
+        0.37086403369903564,
+        -6.304293632507324,
+        -4.271833419799805
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 21047400,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 16,
+      "t": 13
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        8.544923782348633,
+        -1.0267157554626465,
+        -10.972837448120117,
+        0.47788143157958984
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 23348746,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 512,
+      "t": 14
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        5.721837043762207,
+        -5.208563804626465,
+        -3.5787127017974854,
+        1.99137544631958
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 29985368,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 16396,
+      "t": 15
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        13.207454681396484,
+        -5.084230422973633,
+        -10.510826110839844,
+        -0.08920228481292725
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 7340040,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 524672,
+      "t": 16
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -5.218014717102051,
+        -0.19501245021820068,
+        -2.5172197818756104,
+        7.85728645324707
+      ],
+      "pickup": 1,
+      "previous": 0,
+      "raw": 21056010,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 16785408,
+      "t": 17
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        1.722733736038208,
+        5.418230056762695,
+        -0.945953369140625,
+        -7.612547397613525
+      ],
+      "pickup": 1,
+      "previous": 3,
+      "raw": 4762121,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 8388608,
+      "t": 18
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -2.927219867706299,
+        8.717607498168945,
+        -5.737179756164551,
+        -1.75423264503479
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 30953224,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 262144,
+      "t": 19
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -4.65117073059082,
+        -3.7214090824127197,
+        0.4972865581512451,
+        10.142535209655762
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 313376,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 8192,
+      "t": 20
+    }
+  ],
+  "same_self": [
+    {
+      "axes": [],
+      "base": 1,
+      "changed_patch": false,
+      "cmd": 1,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        -0.4862440824508667,
+        5.058769702911377,
+        0.3394199013710022,
+        -5.382682800292969
+      ],
+      "pickup": 0,
+      "previous": null,
+      "raw": 4810909,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 32,
+      "t": 0
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        0.9567546844482422,
+        -0.007784008979797363,
+        1.6839118003845215,
+        -4.385625839233398
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 1
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.2006285190582275,
+        -0.6220645904541016,
+        2.843357801437378,
+        -6.167226791381836
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 2
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.389861583709717,
+        -0.7103915214538574,
+        2.8932347297668457,
+        -6.269223213195801
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 3
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3913795948028564,
+        -0.7333693504333496,
+        3.0196146965026855,
+        -6.347253799438477
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 4
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.359961986541748,
+        -0.7131955623626709,
+        3.0274546146392822,
+        -6.33275032043457
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 5
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.355907440185547,
+        -0.6850433349609375,
+        2.9886083602905273,
+        -6.321131706237793
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 6
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3595638275146484,
+        -0.6665999889373779,
+        2.9611048698425293,
+        -6.319717884063721
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 7
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3641395568847656,
+        -0.6563539505004883,
+        2.948622226715088,
+        -6.3242106437683105
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 8
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.368424415588379,
+        -0.6494572162628174,
+        2.943002700805664,
+        -6.33074951171875
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 9
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3722758293151855,
+        -0.6438539028167725,
+        2.939805269241333,
+        -6.337505340576172
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 10
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3756580352783203,
+        -0.6390187740325928,
+        2.937633991241455,
+        -6.343889236450195
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 11
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.378523588180542,
+        -0.6348311901092529,
+        2.9361276626586914,
+        -6.349728584289551
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 12
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3808531761169434,
+        -0.6312136650085449,
+        2.935115337371826,
+        -6.354960918426514
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 13
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3826723098754883,
+        -0.6280858516693115,
+        2.934450626373291,
+        -6.35957145690918
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 14
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3840367794036865,
+        -0.6253774166107178,
+        2.934021234512329,
+        -6.363587379455566
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 15
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3850135803222656,
+        -0.6230282783508301,
+        2.9337494373321533,
+        -6.367055416107178
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 16
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.385671615600586,
+        -0.6209890842437744,
+        2.933584690093994,
+        -6.3700361251831055
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 17
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.38607120513916,
+        -0.6192171573638916,
+        2.9334945678710938,
+        -6.372591972351074
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 18
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.386270523071289,
+        -0.6176762580871582,
+        2.9334559440612793,
+        -6.374780178070068
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 19
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3863141536712646,
+        -0.6163334846496582,
+        2.933452844619751,
+        -6.376654624938965
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 20
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.386242389678955,
+        -0.6151614189147949,
+        2.9334733486175537,
+        -6.378262519836426
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 21
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.386087417602539,
+        -0.6141355037689209,
+        2.9335098266601562,
+        -6.37964391708374
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 22
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3858742713928223,
+        -0.6132364273071289,
+        2.9335551261901855,
+        -6.380833148956299
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 23
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3856215476989746,
+        -0.6124458312988281,
+        2.9336071014404297,
+        -6.381861686706543
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 24
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.385345935821533,
+        -0.6117489337921143,
+        2.933661460876465,
+        -6.382751941680908
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 25
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3850595951080322,
+        -0.6111335754394531,
+        2.933715343475342,
+        -6.3835248947143555
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 26
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3847696781158447,
+        -0.6105890274047852,
+        2.9337692260742188,
+        -6.3841986656188965
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 27
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3844845294952393,
+        -0.6101057529449463,
+        2.933820962905884,
+        -6.384788513183594
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 28
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.384207248687744,
+        -0.6096763610839844,
+        2.933870315551758,
+        -6.385303497314453
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 29
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.383942127227783,
+        -0.6092936992645264,
+        2.9339165687561035,
+        -6.385758399963379
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 30
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3836896419525146,
+        -0.608952522277832,
+        2.9339599609375,
+        -6.3861589431762695
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 31
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3834519386291504,
+        -0.6086480617523193,
+        2.9340004920959473,
+        -6.386512279510498
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 32
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.383230447769165,
+        -0.6083755493164062,
+        2.934037923812866,
+        -6.3868255615234375
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 33
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.383023500442505,
+        -0.6081314086914062,
+        2.934072971343994,
+        -6.387104511260986
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 34
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3828322887420654,
+        -0.6079130172729492,
+        2.9341046810150146,
+        -6.387351989746094
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 35
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.382655382156372,
+        -0.6077165603637695,
+        2.934133529663086,
+        -6.3875732421875
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 36
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3824925422668457,
+        -0.6075398921966553,
+        2.934159994125366,
+        -6.3877692222595215
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 37
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.382343292236328,
+        -0.6073815822601318,
+        2.9341843128204346,
+        -6.387945652008057
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 38
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3822059631347656,
+        -0.60723876953125,
+        2.934206485748291,
+        -6.388103008270264
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 39
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3820810317993164,
+        -0.6071105003356934,
+        2.9342265129089355,
+        -6.388243675231934
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 40
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3819661140441895,
+        -0.6069948673248291,
+        2.9342451095581055,
+        -6.388370990753174
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 41
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.381861686706543,
+        -0.6068906784057617,
+        2.9342617988586426,
+        -6.388484001159668
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 42
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3817670345306396,
+        -0.6067967414855957,
+        2.934276580810547,
+        -6.388586044311523
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 43
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.381680488586426,
+        -0.6067123413085938,
+        2.934290885925293,
+        -6.388678550720215
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 44
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3816020488739014,
+        -0.606635570526123,
+        2.9343032836914062,
+        -6.388761043548584
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 45
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.381530284881592,
+        -0.6065666675567627,
+        2.934314727783203,
+        -6.3888349533081055
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 46
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.381465435028076,
+        -0.6065044403076172,
+        2.9343247413635254,
+        -6.38890266418457
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 47
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.381406545639038,
+        -0.6064484119415283,
+        2.9343340396881104,
+        -6.388962745666504
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 48
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3813531398773193,
+        -0.6063976287841797,
+        2.934342384338379,
+        -6.389017105102539
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 49
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.381304979324341,
+        -0.6063520908355713,
+        2.93435001373291,
+        -6.389066696166992
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 50
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3812615871429443,
+        -0.6063106060028076,
+        2.934356927871704,
+        -6.389110088348389
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 51
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.381220817565918,
+        -0.6062734127044678,
+        2.934363842010498,
+        -6.389150142669678
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 52
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3811850547790527,
+        -0.6062390804290771,
+        2.9343690872192383,
+        -6.389186382293701
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 53
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.381152629852295,
+        -0.6062085628509521,
+        2.9343738555908203,
+        -6.389219760894775
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 54
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3811230659484863,
+        -0.6061811447143555,
+        2.9343786239624023,
+        -6.389248847961426
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 55
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.381096363067627,
+        -0.6061561107635498,
+        2.934382915496826,
+        -6.389275550842285
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 56
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3810720443725586,
+        -0.6061336994171143,
+        2.934386730194092,
+        -6.389298915863037
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 57
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3810501098632812,
+        -0.6061134338378906,
+        2.934390068054199,
+        -6.389321327209473
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 58
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.381030321121216,
+        -0.6060948371887207,
+        2.9343934059143066,
+        -6.389341354370117
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 59
+    }
+  ],
+  "same_self_L": [
+    {
+      "axes": [],
+      "base": 1,
+      "changed_patch": false,
+      "cmd": 3,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        -0.4862440824508667,
+        5.058769702911377,
+        0.3394199013710022,
+        -5.382682800292969
+      ],
+      "pickup": 0,
+      "previous": null,
+      "raw": 4810909,
+      "reason": "scheduled east",
+      "repair": null,
+      "resources": 32,
+      "t": 0
+    },
+    {
+      "axes": [],
+      "base": 1,
+      "changed_patch": false,
+      "cmd": 1,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        -0.7313629388809204,
+        4.037206649780273,
+        -1.026673674583435,
+        -3.9053680896759033
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 4810909,
+      "reason": "scheduled south",
+      "repair": null,
+      "resources": 32,
+      "t": 1
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        0.3457505702972412,
+        -0.21494102478027344,
+        1.1929882764816284,
+        -3.6533732414245605
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 2
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        1.9240280389785767,
+        -0.9920387268066406,
+        2.7265310287475586,
+        -5.907405853271484
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 3
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.2651567459106445,
+        -0.9582664966583252,
+        2.794553756713867,
+        -6.065378189086914
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 4
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3094658851623535,
+        -0.8607367277145386,
+        2.9419498443603516,
+        -6.198225498199463
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 5
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.301823616027832,
+        -0.7826714515686035,
+        2.9673335552215576,
+        -6.2173261642456055
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 6
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3123676776885986,
+        -0.7291345596313477,
+        2.9431262016296387,
+        -6.2272186279296875
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 7
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3261356353759766,
+        -0.6990575790405273,
+        2.9276461601257324,
+        -6.242484092712402
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 8
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.337688446044922,
+        -0.6830894947052002,
+        2.925048589706421,
+        -6.260043621063232
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 9
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3472213745117188,
+        -0.6729576587677002,
+        2.926893711090088,
+        -6.276849746704102
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 10
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.355375289916992,
+        -0.6650488376617432,
+        2.928936004638672,
+        -6.29188871383667
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 11
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3624215126037598,
+        -0.6582472324371338,
+        2.9303207397460938,
+        -6.305125713348389
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 12
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3684303760528564,
+        -0.6522374153137207,
+        2.931190252304077,
+        -6.316731929779053
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 13
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3734352588653564,
+        -0.6468892097473145,
+        2.931746482849121,
+        -6.326861381530762
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 14
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.377497911453247,
+        -0.6421239376068115,
+        2.9321048259735107,
+        -6.335641384124756
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 15
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3807082176208496,
+        -0.6378846168518066,
+        2.9323348999023438,
+        -6.343203544616699
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 16
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.383171558380127,
+        -0.6341266632080078,
+        2.9324846267700195,
+        -6.349682807922363
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 17
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.384998083114624,
+        -0.6308090686798096,
+        2.932589530944824,
+        -6.355214595794678
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 18
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.386295795440674,
+        -0.6278903484344482,
+        2.9326725006103516,
+        -6.359926700592041
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 19
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3871631622314453,
+        -0.6253297328948975,
+        2.932748556137085,
+        -6.363934516906738
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 20
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3876876831054688,
+        -0.6230871677398682,
+        2.932823896408081,
+        -6.367343902587891
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 21
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3879446983337402,
+        -0.6211230754852295,
+        2.9329023361206055,
+        -6.3702473640441895
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 22
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3879988193511963,
+        -0.6194040775299072,
+        2.9329843521118164,
+        -6.37272310256958
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 23
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3879008293151855,
+        -0.6178975105285645,
+        2.9330687522888184,
+        -6.374838352203369
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 24
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3876938819885254,
+        -0.6165757179260254,
+        2.933154582977295,
+        -6.376651287078857
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 25
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.387410879135132,
+        -0.6154136657714844,
+        2.9332406520843506,
+        -6.378209590911865
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 26
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.387077808380127,
+        -0.6143903732299805,
+        2.9333250522613525,
+        -6.379552841186523
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 27
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3867154121398926,
+        -0.6134881973266602,
+        2.9334070682525635,
+        -6.380713939666748
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 28
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3863391876220703,
+        -0.6126902103424072,
+        2.933486223220825,
+        -6.381722927093506
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 29
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.385960102081299,
+        -0.6119837760925293,
+        2.933561086654663,
+        -6.382601261138916
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 30
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3855860233306885,
+        -0.6113564968109131,
+        2.9336321353912354,
+        -6.38336706161499
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 31
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.385223627090454,
+        -0.6107988357543945,
+        2.9336986541748047,
+        -6.384039402008057
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 32
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.384876251220703,
+        -0.610302209854126,
+        2.9337611198425293,
+        -6.38463020324707
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 33
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.384547472000122,
+        -0.6098592281341553,
+        2.933818817138672,
+        -6.385150909423828
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 34
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3842382431030273,
+        -0.6094634532928467,
+        2.9338722229003906,
+        -6.385611534118652
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 35
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.383948564529419,
+        -0.6091094017028809,
+        2.9339218139648438,
+        -6.386018753051758
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 36
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.383678913116455,
+        -0.6087925434112549,
+        2.933967113494873,
+        -6.386380195617676
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 37
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.383429527282715,
+        -0.6085081100463867,
+        2.9340085983276367,
+        -6.386702060699463
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 38
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3831989765167236,
+        -0.608252763748169,
+        2.9340462684631348,
+        -6.386988639831543
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 39
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3829874992370605,
+        -0.6080238819122314,
+        2.9340808391571045,
+        -6.387243747711182
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 40
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3827927112579346,
+        -0.6078178882598877,
+        2.934113025665283,
+        -6.387472629547119
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 41
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3826146125793457,
+        -0.6076326370239258,
+        2.9341418743133545,
+        -6.387677192687988
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 42
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3824517726898193,
+        -0.6074659824371338,
+        2.9341678619384766,
+        -6.387861251831055
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 43
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3823025226593018,
+        -0.6073157787322998,
+        2.9341917037963867,
+        -6.388025283813477
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 44
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.382167100906372,
+        -0.607180118560791,
+        2.9342141151428223,
+        -6.3881731033325195
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 45
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3820438385009766,
+        -0.6070582866668701,
+        2.9342329502105713,
+        -6.3883056640625
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 46
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3819308280944824,
+        -0.6069481372833252,
+        2.934250831604004,
+        -6.388424396514893
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 47
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.381828784942627,
+        -0.6068487167358398,
+        2.934267520904541,
+        -6.3885321617126465
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 48
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3817358016967773,
+        -0.6067595481872559,
+        2.934282064437866,
+        -6.388628959655762
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 49
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3816518783569336,
+        -0.6066784858703613,
+        2.934295654296875,
+        -6.388716220855713
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 50
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.381575345993042,
+        -0.6066052913665771,
+        2.934307098388672,
+        -6.388794898986816
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 51
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3815057277679443,
+        -0.6065394878387451,
+        2.9343183040618896,
+        -6.388864994049072
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 52
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3814430236816406,
+        -0.6064801216125488,
+        2.934328079223633,
+        -6.38892936706543
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 53
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3813858032226562,
+        -0.6064262390136719,
+        2.9343371391296387,
+        -6.388987064361572
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 54
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.381333827972412,
+        -0.6063780784606934,
+        2.9343457221984863,
+        -6.389039039611816
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 55
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3812875747680664,
+        -0.6063339710235596,
+        2.9343526363372803,
+        -6.38908576965332
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 56
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3812451362609863,
+        -0.6062943935394287,
+        2.934359550476074,
+        -6.389127731323242
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 57
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.3812074661254883,
+        -0.6062583923339844,
+        2.9343652725219727,
+        -6.389166831970215
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 58
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        2.381171703338623,
+        -0.6062259674072266,
+        2.93437123298645,
+        -6.3892011642456055
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 12075292,
+      "reason": "uncalibrated local",
+      "repair": null,
+      "resources": 1,
+      "t": 59
+    }
+  ],
+  "same_trust": [
+    {
+      "axes": [],
+      "base": 2,
+      "changed_patch": false,
+      "cmd": 2,
+      "compatible": null,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -1.5975565910339355,
+        3.0978457927703857,
+        6.587586402893066,
+        -7.964747428894043
+      ],
+      "pickup": 0,
+      "previous": null,
+      "raw": 4810909,
+      "reason": "use hint, no informative translation",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 0
+    },
+    {
+      "axes": [
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        9.175329208374023,
+        -8.25175666809082,
+        3.893368721008301,
+        -4.173320770263672
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 21121794,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 64,
+      "t": 1
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -3.2483320236206055,
+        -1.625727891921997,
+        14.299994468688965,
+        -6.078097343444824
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 17312588,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 2048,
+      "t": 2
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -1.5424141883850098,
+        4.1145782470703125,
+        2.6681694984436035,
+        -3.4606080055236816
+      ],
+      "pickup": 1,
+      "previous": 2,
+      "raw": 29379713,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 3
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -1.5789251327514648,
+        3.772583484649658,
+        2.7483229637145996,
+        -3.9323041439056396
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 21235772,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 4
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        0.6819473505020142,
+        0.9017836451530457,
+        5.276209831237793,
+        -6.145219802856445
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 11545113,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 5
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        1.5097553730010986,
+        -0.4698457717895508,
+        4.021151542663574,
+        -3.690859794616699
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 11586058,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 6
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        0.9148677587509155,
+        -1.3915400505065918,
+        3.8459506034851074,
+        -1.6235136985778809
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 11602477,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 7
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        5.72728157043457,
+        -9.883310317993164,
+        4.817513465881348,
+        1.5980331897735596
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 11668067,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 8
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        11.49789810180664,
+        -1.9783790111541748,
+        -10.431612968444824,
+        0.9668028354644775
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 16779114,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 4,
+      "t": 9
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        15.792036056518555,
+        -0.8358252048492432,
+        -10.56834888458252,
+        -4.991236686706543
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 21079620,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 128,
+      "t": 10
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -3.4150617122650146,
+        1.7165865898132324,
+        -1.968059778213501,
+        4.698147296905518
+      ],
+      "pickup": 1,
+      "previous": 0,
+      "raw": 24478600,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 11
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -0.6570260524749756,
+        -5.8561320304870605,
+        2.6667470932006836,
+        4.812108516693115
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 22204104,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 12
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        7.747316360473633,
+        0.37086403369903564,
+        -6.304293632507324,
+        -4.271833419799805
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 21047400,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 16,
+      "t": 13
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        8.544923782348633,
+        -1.0267157554626465,
+        -10.972837448120117,
+        0.47788143157958984
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 23348746,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 512,
+      "t": 14
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        5.721837043762207,
+        -5.208563804626465,
+        -3.5787127017974854,
+        1.99137544631958
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 29985368,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 16396,
+      "t": 15
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        13.207454681396484,
+        -5.084230422973633,
+        -10.510826110839844,
+        -0.08920228481292725
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 7340040,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 524672,
+      "t": 16
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -5.218014717102051,
+        -0.19501245021820068,
+        -2.5172197818756104,
+        7.85728645324707
+      ],
+      "pickup": 1,
+      "previous": 0,
+      "raw": 21056010,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 16785408,
+      "t": 17
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        1.722733736038208,
+        5.418230056762695,
+        -0.945953369140625,
+        -7.612547397613525
+      ],
+      "pickup": 1,
+      "previous": 3,
+      "raw": 4762121,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 8388608,
+      "t": 18
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -2.927219867706299,
+        8.717607498168945,
+        -5.737179756164551,
+        -1.75423264503479
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 30953224,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 262144,
+      "t": 19
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -4.65117073059082,
+        -3.7214090824127197,
+        0.4972865581512451,
+        10.142535209655762
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 313376,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 8192,
+      "t": 20
+    }
+  ],
+  "same_verify": [
+    {
+      "axes": [],
+      "base": 1,
+      "changed_patch": false,
+      "cmd": 1,
+      "compatible": null,
+      "hint_applied": false,
+      "local": null,
+      "logits": [
+        -0.4862440824508667,
+        5.058769702911377,
+        0.3394199013710022,
+        -5.382682800292969
+      ],
+      "pickup": 0,
+      "previous": null,
+      "raw": 4810909,
+      "reason": "wait for translation",
+      "repair": null,
+      "resources": 32,
+      "t": 0
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        3.4643688201904297,
+        0.16765475273132324,
+        -5.229156494140625,
+        -0.38665056228637695
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 12075292,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 1,
+      "t": 1
+    },
+    {
+      "axes": [
+        0
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": true,
+      "hint_applied": true,
+      "local": null,
+      "logits": [
+        -1.7632782459259033,
+        -0.1191258430480957,
+        8.253946304321289,
+        -7.085712909698486
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 4810909,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 32,
+      "t": 2
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        7.960457801818848,
+        -8.564518928527832,
+        4.443715572357178,
+        -3.861490488052368
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 21121794,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 64,
+      "t": 3
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -3.3104894161224365,
+        -1.7163898944854736,
+        14.68260383605957,
+        -6.792360305786133
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 17312588,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 2048,
+      "t": 4
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -3.1350979804992676,
+        4.5380167961120605,
+        3.0961008071899414,
+        -2.8941550254821777
+      ],
+      "pickup": 1,
+      "previous": 2,
+      "raw": 29379713,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 5
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -2.485694408416748,
+        3.9370360374450684,
+        2.9337973594665527,
+        -3.7079949378967285
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 21235772,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 6
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        0.5031089782714844,
+        0.8548940420150757,
+        5.81301212310791,
+        -6.704204082489014
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 11545113,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 7
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        1.0266002416610718,
+        -0.30008816719055176,
+        4.2101545333862305,
+        -3.8384883403778076
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 11586058,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 8
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 2,
+      "changed_patch": true,
+      "cmd": 2,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        0.5620908141136169,
+        -1.2766441106796265,
+        3.819840431213379,
+        -1.568780779838562
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 11602477,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 9
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        5.396917343139648,
+        -9.929737091064453,
+        4.832279682159424,
+        1.7176100015640259
+      ],
+      "pickup": 0,
+      "previous": 2,
+      "raw": 11668067,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 10
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        11.324790000915527,
+        -1.963374376296997,
+        -10.326961517333984,
+        0.9544699192047119
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 16779114,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 4,
+      "t": 11
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        15.730194091796875,
+        -0.8639166355133057,
+        -10.50653076171875,
+        -4.979843616485596
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 21079620,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 128,
+      "t": 12
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -3.4136338233947754,
+        1.7588975429534912,
+        -1.955553412437439,
+        4.664070129394531
+      ],
+      "pickup": 1,
+      "previous": 0,
+      "raw": 24478600,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 13
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -0.6651991605758667,
+        -5.862385272979736,
+        2.7385919094085693,
+        4.763235569000244
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 22204104,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 0,
+      "t": 14
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        7.729303359985352,
+        0.34818363189697266,
+        -6.298183441162109,
+        -4.259553909301758
+      ],
+      "pickup": 0,
+      "previous": 3,
+      "raw": 21047400,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 16,
+      "t": 15
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        8.543464660644531,
+        -1.0260132551193237,
+        -10.95995807647705,
+        0.45500099658966064
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 23348746,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 512,
+      "t": 16
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        5.717684268951416,
+        -5.221545219421387,
+        -3.5745861530303955,
+        1.991300344467163
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 29985368,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 16396,
+      "t": 17
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 0,
+      "changed_patch": true,
+      "cmd": 0,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        13.201643943786621,
+        -5.093090057373047,
+        -10.498924255371094,
+        -0.09201788902282715
+      ],
+      "pickup": 0,
+      "previous": 0,
+      "raw": 7340040,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 524672,
+      "t": 18
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -5.223196029663086,
+        -0.21929103136062622,
+        -2.4958715438842773,
+        7.853717803955078
+      ],
+      "pickup": 1,
+      "previous": 0,
+      "raw": 21056010,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 16785408,
+      "t": 19
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        1.7217789888381958,
+        5.392447471618652,
+        -0.92607581615448,
+        -7.615862846374512
+      ],
+      "pickup": 1,
+      "previous": 3,
+      "raw": 4762121,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 8388608,
+      "t": 20
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 1,
+      "changed_patch": true,
+      "cmd": 1,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -2.925133228302002,
+        8.686005592346191,
+        -5.720945358276367,
+        -1.744962215423584
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 30953224,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 262144,
+      "t": 21
+    },
+    {
+      "axes": [
+        0,
+        1
+      ],
+      "base": 3,
+      "changed_patch": true,
+      "cmd": 3,
+      "compatible": true,
+      "hint_applied": true,
+      "local": 20974088,
+      "logits": [
+        -4.652721405029297,
+        -3.740554094314575,
+        0.5097305774688721,
+        10.140050888061523
+      ],
+      "pickup": 0,
+      "previous": 1,
+      "raw": 313376,
+      "reason": "use hint, translated overlap agrees",
+      "repair": 20974088,
+      "resources": 8192,
+      "t": 22
+    }
+  ]
+}

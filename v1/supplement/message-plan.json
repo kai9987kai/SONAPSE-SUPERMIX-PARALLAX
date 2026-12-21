@@ -1,0 +1,23 @@
+{
+  "schema": "parallax/1",
+  "created": "2026-12-21 13:24:15 UTC",
+  "scope": "Supplementary diagnostic after validation. Written during confirmation before accessing scores. This does not change the locked experiment, its six endpoints, or the comparator.",
+  "motivation": "Validation primary percentage for the axis rule under a constant all-clear packet or shuffle exceeded that of eligible local L. These negative controls were outside the ranking under configs/development.json.",
+  "sample": "Every matched group and condition in the precommitted internal replication cohort, only after its own separate audit and scores. No re-selection, pooling, early stopping, new masks or outcome exclusions.",
+  "receivers": [
+    "axis",
+    "benefit"
+  ],
+  "messages": [
+    "full",
+    "empty",
+    "constant",
+    "shuffle",
+    "wrong5",
+    "short_mask",
+    "transcript"
+  ],
+  "interpretation": "Compare the same decision rule using the actual packet, four zero bytes, a complete all-clear word, another deployment's assigned packet, an independent unrelated five-bit word, the three-frame word, and the 11-byte transcript. Use run assignments as frozen. Report joint scores, paired rescues, ties, losses, call and probe costs. Check empty fallback and equal-horizon path identity. Make no new confirmatory or safety claim.",
+  "resampling": "Descriptive paired differences on each regime and equal-weight primary mean. No new promotion thresholds or hypothesis tests.",
+  "lock": "348c46129174a52f266da918e1d50db5d66addf21f2063caf95492d46d8699a1"
+}

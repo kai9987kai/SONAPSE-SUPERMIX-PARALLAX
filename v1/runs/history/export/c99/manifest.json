@@ -1,0 +1,9 @@
+{
+  "LICENSE-apex": "4ed0c45ad96f7c4ac3c75ae9057f34fbfdb9fe6d23929c4a65da03d7172ac8ba",
+  "LICENSE-ascent": "902f669d9a849fbba13d8e38e6b57320501796294ec983c318d83216b422600e",
+  "bench.c": "a6d5aa53765b4b902ba87120a9a8d401d6a17a37110fc4c8977abf7fb0b7cc10",
+  "core28_v1.pico": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453",
+  "parallax.c": "2ff7f3a13fc846bef4ff6f5e31734b48297f1d0e6702bf35d466413ec21a3e17",
+  "parallax.h": "a8eb7b6151dc6cf752dae634efff2731c57dfa45244c451905bc98d2ee6d56ad",
+  "tolerances.json": "57910c5c1ede1f40d1fa52fc7b9b59c9528bb5b359404299b5e9190207d327ab"
+}

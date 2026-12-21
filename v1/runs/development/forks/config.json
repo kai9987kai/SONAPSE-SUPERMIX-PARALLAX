@@ -1,0 +1,36 @@
+{
+  "fallback": "mapper",
+  "features": [
+    "age",
+    "ticks_left",
+    "budget",
+    "axis_v",
+    "axis_h",
+    "conflicts",
+    "repeats",
+    "free_local",
+    "free_advice",
+    "new_axis",
+    "residual",
+    "task_cost",
+    "gain",
+    "is_local",
+    "is_advice",
+    "local_margin",
+    "advice_margin",
+    "resource_exit",
+    "exit_disputes",
+    "action_agrees"
+  ],
+  "generation": "ebb242ecbcd1980e5c2704b194712d771a84770996ed04f7356aa036cf21c61b",
+  "parent": "fdfe616329d6c7ecc0ca6a3ad4a7f60915f12b5a8a47701ada1d0253eeed6ad0",
+  "rule": "benefit",
+  "seeds": [
+    167,
+    271,
+    379,
+    487,
+    593
+  ],
+  "selection": "e71c8fc38267c85075cd34a340897f4209eaa48209974dc8289bb02ff13610db"
+}

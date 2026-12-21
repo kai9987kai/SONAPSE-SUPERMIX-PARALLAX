@@ -1,0 +1,96 @@
+{
+  "conditions": "missing",
+  "contrasts": {
+    "benefit": {
+      "delta_pp": 1.5625,
+      "losses": 1,
+      "paths_changed": 64,
+      "ties": 61,
+      "wins": 2
+    },
+    "frontier_pair": {
+      "delta_pp": 0.0,
+      "losses": 0,
+      "paths_changed": 0,
+      "ties": 64,
+      "wins": 0
+    },
+    "mapper": {
+      "delta_pp": 1.5625,
+      "losses": 1,
+      "paths_changed": 64,
+      "ties": 61,
+      "wins": 2
+    }
+  },
+  "digest": "348c46129174a52f266da918e1d50db5d66addf21f2063caf95492d46d8699a1",
+  "donors": "68c90adced9aae79d1f64edd5684529a381b15ccb16355828fc9d64ce82d2ab9",
+  "end": "2026-12-21T14:05:15+00:00",
+  "environment": {
+    "blas": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+    "numpy": "2.3.5",
+    "platform": "Windows-11-10.0.28120-SP0",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "group_inputs": "a25f61416958438be77d6b2f56a44a49844dbd4cf28221a44969bfe89f212f24",
+  "groups": 64,
+  "matched_persistent_control_paths": 128,
+  "payload": "96400b1fba0d5f8f015e62f4260bd22aa4486c61a17605ea6728efbcdc864dc5",
+  "plan": "e3d285ba9de460bb6baf8a0990b7e496fd6ab16ffa66f4475d5d5dd6a0135d14",
+  "profile": "development",
+  "rows": 256,
+  "schema": "parallax/erasure-v1",
+  "scope": "Shared sample. Movement sensitivity only. No new primary tests, fitting or pooling.",
+  "source": "4df45131304d53670588db79f0f8726792d5a3413f7bcddd33d6a6eca07223ec",
+  "start": "2026-12-21T14:05:07+00:00",
+  "totals": {
+    "benefit": {
+      "blocked_unknown": 147,
+      "calls": 3729,
+      "hits": 799,
+      "incomplete": 3451,
+      "probes": 0,
+      "steps": 3727,
+      "unknown_moves": 511,
+      "win": 4
+    },
+    "frontier_benefit": {
+      "blocked_unknown": 16,
+      "calls": 3731,
+      "hits": 521,
+      "incomplete": 3454,
+      "probes": 0,
+      "steps": 3729,
+      "unknown_moves": 38,
+      "win": 5
+    },
+    "frontier_mapper": {
+      "blocked_unknown": 16,
+      "calls": 0,
+      "hits": 521,
+      "incomplete": 3454,
+      "probes": 0,
+      "steps": 3729,
+      "unknown_moves": 38,
+      "win": 5
+    },
+    "mapper": {
+      "blocked_unknown": 147,
+      "calls": 0,
+      "hits": 799,
+      "incomplete": 3451,
+      "probes": 0,
+      "steps": 3727,
+      "unknown_moves": 511,
+      "win": 4
+    }
+  },
+  "verified_frozen_paths": 128,
+  "wall_s": 7.828000000008615
+}

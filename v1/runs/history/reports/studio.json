@@ -1,0 +1,13 @@
+{
+  "cases": 32,
+  "cohort": "5b1ad2d313b113f36b51cb456a9c82dfa37e1a459d06189b31f0850211c404a7",
+  "data": "1edf69a9150ea190cead4c85c7acf3334b87dbf948b4f26985899f6928a8a99b",
+  "html_bytes": 605133,
+  "profile": "confirm",
+  "source": {
+    "studio.css": "df5252df7faf3796b4bb8c8f47fbac5ae26793e87561d738d5fabe48ec3c0bcc",
+    "studio.js": "a125a721a05be12e7c8a6d756b6c66502ba7e29736b786bd8b3c62ac2da4e026",
+    "template.html": "79272e374969fb0e9955bb79e49012ae5d5ddf1bb8c3c5bf4102ff8df658a4f9"
+  },
+  "trace_index": "e75df08138e3853a9e16c2e4489386f0b88a163bfa5542db6b2a586589166cf0"
+}

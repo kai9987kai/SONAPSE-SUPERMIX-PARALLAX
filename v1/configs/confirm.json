@@ -1,0 +1,125 @@
+{
+  "schema": "parallax/1",
+  "name": "PARALLAX internal confirmation",
+  "C": "benefit",
+  "L": "mapper",
+  "B": "mapper",
+  "deterministic_equivalent": "benefit",
+  "methods": [
+    "mapper",
+    "benefit",
+    "map_check",
+    "map_hint",
+    "consistent",
+    "I1",
+    "I2",
+    "D1",
+    "D2",
+    "axis",
+    "ignorant",
+    "task_first",
+    "linear",
+    "shuffled",
+    "prior",
+    "oracle",
+    "clean",
+    "raw",
+    "empty",
+    "trust"
+  ],
+  "models": [
+    "linear",
+    "shuffled",
+    "prior"
+  ],
+  "groups": 14336,
+  "design": {
+    "ordinary": 4096,
+    "healthy": 4096,
+    "row": 256,
+    "column": 512,
+    "repeats": 8
+  },
+  "primary": [
+    "persistent",
+    "random",
+    "structured",
+    "scene"
+  ],
+  "weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "test_family": [
+    "transfer",
+    "joint",
+    "healthy",
+    "random",
+    "structured",
+    "scene"
+  ],
+  "effect_floors_pp": [
+    5,
+    3,
+    null,
+    null,
+    null,
+    null
+  ],
+  "strict_lower_thresholds_pp": [
+    0,
+    0,
+    -1,
+    -2,
+    -2,
+    -2
+  ],
+  "bootstrap": {
+    "draws": 50000,
+    "seed": 6185903,
+    "alpha": 0.05,
+    "family_size": 6,
+    "rule": "Bonferroni percentile lower quantile, lower order statistic. Conservative Chernoff gain-minus-loss guard for fewer than 12 net-positive or net-negative clusters."
+  },
+  "stopping_rule": "Exactly 14336 deployments, no interim outcome reporting or optional stopping. Score only after independent full coverage and physics audit.",
+  "sensor_clusters": "Ordinary masks each share persistent/random/scene. One independently drawn healthy map per cluster. Group the eight repeats of each structural identity. Bootstrap within family, orientation and topology allocation.",
+  "transmission": "One normal APEX fixed east-south deployment per group. Fixed donor enters every paired joint contrast. Healthy and structured deployment pools independent of ordinary.",
+  "diagnostics": "Stale messages to clean targets on ordinary layouts. Extra delay, missing, flicker, false_wall and mid_swap cases on one quarter of ordinary groups. Unseen maze for every fourth ordinary and healthy map, and the last repeat within each structural pair.",
+  "exclusions": "No pilot or development masks, complementary reversals or canonical layouts. Exact checkpoints and internal replication only.",
+  "max_probes": 2,
+  "last_probe_tick": 7,
+  "train_seeds": [
+    167,
+    271,
+    379,
+    487,
+    593
+  ],
+  "shard": 16,
+  "replication": {
+    "groups": 1536,
+    "design": {
+      "ordinary": 512,
+      "healthy": 512,
+      "row": 32,
+      "column": 96,
+      "repeats": 4
+    },
+    "methods": [
+      "mapper",
+      "benefit",
+      "map_check",
+      "I1",
+      "I2",
+      "D1",
+      "D2"
+    ],
+    "models": [],
+    "seed": 94175813,
+    "draws": 50000,
+    "bootstrap_seed": 6798831,
+    "role": "Separate internal robustness run on new layouts and masks, same code and checkpoint. Do not pool."
+  }
+}

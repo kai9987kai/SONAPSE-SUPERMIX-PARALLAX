@@ -1,0 +1,25 @@
+{
+  "pyarrow": "23.0.1",
+  "tables": {
+    "contexts-confirm.parquet": {
+      "rows": 14336,
+      "bytes": 2862885,
+      "sha256": "099a2da4e441ecd18aa3cfd24b0a715de13a26c6acb536a056b98611a716fd13"
+    },
+    "episodes-confirm.parquet": {
+      "rows": 634880,
+      "bytes": 5064617,
+      "sha256": "0065066834f18df78ff8b374cea57689266d0bbf95984bbcb19d3e637f46329d"
+    },
+    "contexts-replication.parquet": {
+      "rows": 1536,
+      "bytes": 318856,
+      "sha256": "bf84ecb6a0f5fd8ddef5d37e2a30d08b2699fb242ac093a564a863ce39cb27a3"
+    },
+    "episodes-replication.parquet": {
+      "rows": 25984,
+      "bytes": 289616,
+      "sha256": "a0013a4ee8b5f694773f54c1214d731ddc1a4b808ae4dbea94092e9ffb138e8b"
+    }
+  }
+}

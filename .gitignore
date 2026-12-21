@@ -1,0 +1,15 @@
+# Keep experiments, personal settings and generated mirrors out of the evidence tree.
+.venv/
+.parallax-env/
+.build/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.tmp
+*.part
+.env
+.env.*
+.DS_Store
+Thumbs.db
+/release/data/
+/release/PARALLAX-v1.zip

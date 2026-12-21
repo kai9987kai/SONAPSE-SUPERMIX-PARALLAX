@@ -1,0 +1,300 @@
+repository,github_url,default_branch,scope,review_level,readme_git_blob_sha,in_central_ledger_by_name,proposed_role
+SONAMIX-Research-Studio,https://github.com/kai9987kai/SONAMIX-Research-Studio,main,Named portfolio,README retrieved,ec0d9ba006f368198d8cf00c494de95aea69feed,no,Selective writes. Compare an explicit accept or reject rule on identical inputs.
+SONAPSE-AEGIS,https://github.com/kai9987kai/SONAPSE-AEGIS,main,Named portfolio,README retrieved,8ea1d342336b3ccab6771dca72beecd3adf7d265,no,Record claim status and failed replications. Keep raw traces and checksum manifests.
+SONAPSE-AXIOM,https://github.com/kai9987kai/SONAPSE-AXIOM,main,Named portfolio,README retrieved,eb76d580d4ee10a067311dd974c0802adba657e7,no,Use the camera exchange task for a second interface. Include equal-observation twins.
+SONAPSE-BIOMORPH,https://github.com/kai9987kai/SONAPSE-BIOMORPH,main,Named portfolio,README retrieved,e11134f1c2dd21f1e6ecb30e41887dd67c383d9b,no,Keep real-data generalisation separate. Biological prediction is outside this experiment.
+SONAPSE-central,https://github.com/kai9987kai/SONAPSE-central,main,Named portfolio,README retrieved,d7e4d15b5eaaf787993a155d28bd431fef8524a9,yes,Use the research ledger to pin controls and preserve prior negatives.
+SONAPSE-CONFLUENCE,https://github.com/kai9987kai/SONAPSE-CONFLUENCE,main,Named portfolio,README retrieved,df51c6eccd049b5d4b85ee18f27a09ae95c0f970,no,Compare explicit precision weighting and a compact recurrent baseline if noise is added.
+SONAPSE-CONNECTOME,https://github.com/kai9987kai/SONAPSE-CONNECTOME,main,Named portfolio,README retrieved,9a65bd0470afeb17492096dad64b6db3b431f5ad,yes,Reserve topology comparisons for a size-matched ablation after a functional gain.
+sonapse-evo,https://github.com/kai9987kai/sonapse-evo,main,Named portfolio,README retrieved,253db3c4ef9177cdad2d8458b96d31702f08976e,yes,Optional ablation of limited rewiring against a matched fixed circuit.
+SONAPSE-FRACTAL,https://github.com/kai9987kai/SONAPSE-FRACTAL,main,Named portfolio,README retrieved,b3063b2f089626a9c56cd9944b6df80eaac05b4b,yes,Optional multi-agent testbed once a single pair is understood.
+Sonapse-LAB,https://github.com/kai9987kai/Sonapse-LAB,main,Named portfolio,README retrieved,2eb27bd738ff1ee3c1f29ec8303d856eecc05d1f,yes,Candidate local circuit after a simple symbolic baseline. No topology credit without controls.
+SONAPSE-LATTICE,https://github.com/kai9987kai/SONAPSE-LATTICE,main,Named portfolio,README retrieved,5139f7340a425d32f3e935801582618bd53bc9f4,no,A possible inspection view for mismatches between sensor cells.
+SONAPSE-MICROLEX,https://github.com/kai9987kai/SONAPSE-MICROLEX,main,Named portfolio,README retrieved,ed37a6b78253afb6c687115d761bf85197bb7aab,yes,Reuse byte accounting and portability practice. Defer language claims.
+SONAPSE-MORPHOGENESIS,https://github.com/kai9987kai/SONAPSE-MORPHOGENESIS,main,Named portfolio,README retrieved,38f3c773bc537a528ed3d1df953bcd625c19cc6d,yes,Try a reversible local update only after fixed controllers have been tested.
+SONAPSE-NEXUS-Dashboard,https://github.com/kai9987kai/SONAPSE-NEXUS-Dashboard,main,Named portfolio,README retrieved,051319a72c79766f5b0a4be8c26913141ea5eff0,no,Track actual wins and intervention evidence with shuffled controls.
+Sonapse-OMEGACORE,https://github.com/kai9987kai/Sonapse-OMEGACORE,main,Named portfolio,README retrieved,c2c9e1326d1c6c24da30f069eee73d882085ef2f,no,Compare planning only if paid diagnostic actions matter.
+SONAPSE-ONEIRIS,https://github.com/kai9987kai/SONAPSE-ONEIRIS,main,Named portfolio,README retrieved,da8838e4663aa4324c8791fed0b98ff1909aa6bb,yes,Compare short rollouts with the exact same no-rollout rule.
+SONAPSE-ORIGIN,https://github.com/kai9987kai/SONAPSE-ORIGIN,main,Named portfolio,README retrieved,6c863193eb16d24d4adbc2f4d7c60d9ca8beaff8,yes,Keep structural search out of the first trial. Revisit after measuring causal utility.
+SONAPSE-PICO,https://github.com/kai9987kai/SONAPSE-PICO,main,Named portfolio,README retrieved,cd40d6a5fa9e01e7d44f7c59dba7c754cc22b1f9,no,Reference 55-input contract and original teacher comparison.
+SONAPSE-PICO-ASCENT,https://github.com/kai9987kai/SONAPSE-PICO-ASCENT,main,Named portfolio,README retrieved,b203fbb74c41bae8e914214c3d4b44aee614a0f8,no,"Executed recipient. Use Core28, native GridWorld, and c548 for noise controls later."
+sonapse-pico-c99,https://github.com/kai9987kai/sonapse-pico-c99,main,Named portfolio,README retrieved,9a952472a47967b2e07776d36514dc10d79a107a,no,Port the winning diagnostic with packed state and exact action traces.
+SONAPSE-PICO-STUDIO,https://github.com/kai9987kai/SONAPSE-PICO-STUDIO,main,Named portfolio,README retrieved,413db5102bb7de297d9e5379e5305d2379d24776,no,Future replay UI for first disagreement and a sensor replacement toggle.
+SONAPSE-PICO2,https://github.com/kai9987kai/SONAPSE-PICO2,main,Named portfolio,README retrieved,b039161f18a3bccc3ab0c0b39653da0ecf756c23,no,Later recipient without changing the shared sensor contract.
+SONAPSE-PICO2-Lab,https://github.com/kai9987kai/SONAPSE-PICO2-Lab,main,Named portfolio,README retrieved,d72ddd5393b9ff66ec0de802726c88159b67de15,no,Use vote-map and belief tracking as controls. Keep evaluation cohorts separate.
+SONAPSE-PLATONIC,https://github.com/kai9987kai/SONAPSE-PLATONIC,main,Named portfolio,README retrieved,d08526d871cc2420056dc34af9f313dc882946f1,no,Compare a latent adapter against an explicit physical correction under the same information.
+SONAPSE-RECURSION,https://github.com/kai9987kai/SONAPSE-RECURSION,main,Named portfolio,README retrieved,d55064aa58f5c8cf2b42729f6d044672de58937f,yes,Test predictions against task success and simple linear dynamics.
+SONAPSE-SCX,https://github.com/kai9987kai/SONAPSE-SCX,main,Named portfolio,README retrieved,3f9ea7eb65a7c15fd8f0bea5f8ae01f06ace17c9,yes,Version state and source identity in replay archives outside the four-byte channel.
+SONAPSE-SPECTRA,https://github.com/kai9987kai/SONAPSE-SPECTRA,main,Named portfolio,README retrieved,db3dcae930b00fdfbc8b5e29dfb88c16a7771ff6,yes,Later communication ablation with equal byte budgets.
+SONAPSE-SUPERMIX-AION,https://github.com/kai9987kai/SONAPSE-SUPERMIX-AION,main,Named portfolio,README retrieved,72e2d26425ad8ab59717f77f813519c661e65f1e,no,Compare particle filtering and reversible hypotheses. Meter every extra observation.
+SONAPSE-SUPERMIX-APEX,https://github.com/kai9987kai/SONAPSE-SUPERMIX-APEX,main,Named portfolio,README retrieved,7633f1aad94afd283ee23f8d602c7330d6dd301a,no,Executed donor. Courier supplies observed displacement and a shared occupancy interface.
+SONAPSE-SUPERMIX-CONVERGENCE,https://github.com/kai9987kai/SONAPSE-SUPERMIX-CONVERGENCE,main,Named portfolio,README retrieved,5223405c409c3361301ad187bb33b1485cab69cb,no,Require actual navigation improvement from any representation alignment.
+SONAPSE-SUPERMIX-COUNTERPOINT,https://github.com/kai9987kai/SONAPSE-SUPERMIX-COUNTERPOINT,main,Named portfolio,README retrieved,36d2a7a92b492b77080ee83b8f0adc71b12a686e,no,"Use paired histories, explicit observation budgets and adversarially designed tests."
+SONAPSE-SUPERMIX-GEOMETRIA,https://github.com/kai9987kai/SONAPSE-SUPERMIX-GEOMETRIA,main,Named portfolio,README retrieved,16111b4574c733f3ff56011ab7a9e15389562726,no,"Require mean, switched-sensor and wrong-episode controls for any transferred state."
+SONAPSE-SUPERMIX-Pipeline,https://github.com/kai9987kai/SONAPSE-SUPERMIX-Pipeline,main,Named portfolio,README retrieved,d7b43872202d89e9f1267199d5f233c0e4999af7,no,Store experiment receipts and distinguish internal reproduction from independent replication.
+SONAPSE-SUPERMIX-POLYMORPH,https://github.com/kai9987kai/SONAPSE-SUPERMIX-POLYMORPH,main,Named portfolio,README retrieved,f78be991166c5ed679adbfd836f20163d33f17e5,no,Offer alternative topologies after the rectangular benchmark.
+SONAPSE-SUPERMIX-PRINCIPIA,https://github.com/kai9987kai/SONAPSE-SUPERMIX-PRINCIPIA,main,Named portfolio,README retrieved,6fd1a477cd7b1b95db2116eaa9ed92dfdc7938fd,no,Ablate the proposed repair and evaluate fixed and random interventions.
+SONAPSE-SUPERMIX-PROMETHEAN,https://github.com/kai9987kai/SONAPSE-SUPERMIX-PROMETHEAN,main,Named portfolio,README retrieved,2658084b081dcc38a0cba69e46fca1aa68f3ccf5,no,Optional offline distillation with frozen teachers after the deterministic test.
+SONAPSE-SUPERMIX-PROMETHEUS-PRIME,https://github.com/kai9987kai/SONAPSE-SUPERMIX-PROMETHEUS-PRIME,main,Named portfolio,README retrieved,755a0af61227fd2bdbe9f5b026ad7a1f152ca49d,no,Consider integration only after a component earns a positive result.
+SONAPSE-SUPERMIX-TRANSFER,https://github.com/kai9987kai/SONAPSE-SUPERMIX-TRANSFER,main,Named portfolio,README retrieved,b95e8fe1f9e87754dab85c33ab0dcd5fdd50a9ca,no,Always compare with an explicit mapper and same-budget GRU on unseen families.
+SONAPSE-SUPERMIX-WAYFINDER,https://github.com/kai9987kai/SONAPSE-SUPERMIX-WAYFINDER,main,Named portfolio,README retrieved,57919554244391ac3dd0fc4e43349bc1f1fc7111,no,Use the one-bit latch as a reminder to include the simplest sufficient rule.
+SONAPSE-SYMBIOSIS,https://github.com/kai9987kai/SONAPSE-SYMBIOSIS,main,Named portfolio,README retrieved,37d632fc0484453a53fa7468b6c07afcf3ed98cb,yes,Physically disconnect the donor after one message. Measure retention and negative transfer.
+SONAPSE-Twin-Lab,https://github.com/kai9987kai/SONAPSE-Twin-Lab,main,Named portfolio,README retrieved,7601befb46d22d50c993e7dc6eae0cfa581691dc,no,Optional disjoint seed shards and deterministic merge.
+Supermix,https://github.com/kai9987kai/Supermix,main,Named portfolio,README retrieved,563777f7fe137b6f6190d84f02a896c10e748dfa,yes,Source for a future local interface. Avoid coupling the large training stack to the pilot.
+Supermix-Aether,https://github.com/kai9987kai/Supermix-Aether,main,Named portfolio,README retrieved,005d19e138975731f3e415691c94d91ba88df98d,yes,Optional competing signal format with bandwidth-matched scalar controls.
+SUPERMIX-ANTIPODE,https://github.com/kai9987kai/SUPERMIX-ANTIPODE,main,Named portfolio,README retrieved,dffb30c773e545412a282b780f566b8b26ff8ed7,yes,Mine costly counterexamples on development only. Retain all failure cases.
+supermix-archimedes,https://github.com/kai9987kai/supermix-archimedes,main,Named portfolio,README retrieved,be44220527d124ccf439cc1261d98ea22be8855d,yes,Keep donor lineage and isolate each proposed graft from the baseline.
+SUPERMIX-central,https://github.com/kai9987kai/SUPERMIX-central,main,Named portfolio,README retrieved,0cf48bc5c65460d1e19bed8c09cd2778ecc8b400,yes,Use TETHER-II evidence and compare true acquisition costs.
+supermix-dataproject,https://github.com/kai9987kai/supermix-dataproject,main,Named portfolio,README retrieved,e7434c9cce2a3f8fd76d5af0b6eaa1e5237877e8,no,Use counterfactual pair construction and disjoint group splits.
+Supermix-expanse,https://github.com/kai9987kai/Supermix-expanse,main,Named portfolio,README retrieved,87fab1799d7250934154b8fd0978b678defa2087,yes,Preserve frozen-parent outputs as retention checks during any distillation.
+Supermix-Expanse-v2,https://github.com/kai9987kai/Supermix-Expanse-v2,main,Named portfolio,README retrieved,d87860fbe86569109676282a2d9afdbf4c27ba8a,yes,Later consolidation teacher only after an effective behaviour is identified.
+Supermix-Poseidon,https://github.com/kai9987kai/Supermix-Poseidon,main,Named portfolio,README retrieved,6fb15dc4284ad2781f3d5a690f5591432c18f891,yes,Distinguish exact rule execution from learned improvements and keep the CPU workbench.
+Supermix-Tether,https://github.com/kai9987kai/Supermix-Tether,main,Named portfolio,README retrieved,cc1ae45207ad04854f44999dca63fb298929f886,yes,Compare genuinely independent evidence with specialists that agree for the wrong reason.
+SUPERMIZ-SONAPSE-RELAY,https://github.com/kai9987kai/SUPERMIZ-SONAPSE-RELAY,main,Named portfolio,README retrieved,33e3a65b69180050199b907368defc7396a91214,no,Snapshot policy and simulator separately for cross-runtime replay.
+1313-Game,https://github.com/kai9987kai/1313-Game,master,Other public,Name only,,no,
+3d-animal-simulator-Hybrid-Agent,https://github.com/kai9987kai/3d-animal-simulator-Hybrid-Agent,main,Other public,README retrieved,e2007f9bd5f92cc5fe00c642f7ffe23d786e6061,yes,
+3D-Shape-generator,https://github.com/kai9987kai/3D-Shape-generator,main,Other public,Name only,,no,
+3d-texture-map-converter,https://github.com/kai9987kai/3d-texture-map-converter,main,Other public,Name only,,no,
+3dTextureMapTester-online,https://github.com/kai9987kai/3dTextureMapTester-online,main,Other public,Name only,,no,
+3dwebscenes,https://github.com/kai9987kai/3dwebscenes,main,Other public,Name only,,no,
+Adaptive-Brain-Stim-Lab,https://github.com/kai9987kai/Adaptive-Brain-Stim-Lab,main,Other public,README retrieved,2cf0abd0469d7dad4fc7a978e318a6b45441a0cf,yes,
+Advanced-Navigation-Generator,https://github.com/kai9987kai/Advanced-Navigation-Generator,main,Other public,Name only,,no,
+Advanced-Page-Builder,https://github.com/kai9987kai/Advanced-Page-Builder,main,Other public,Name only,,no,
+Agent-Mouse-Simulation,https://github.com/kai9987kai/Agent-Mouse-Simulation,main,Other public,README retrieved,6a725c21ebceba53ad228d9ae124c1f3ddea7bf6,yes,
+AI-Dem-Lab,https://github.com/kai9987kai/AI-Dem-Lab,main,Other public,README retrieved,fea2711e2d0f7103b941fc94604a0c5a8fe18be3,yes,
+Alcohol-Unit-Tracker,https://github.com/kai9987kai/Alcohol-Unit-Tracker,main,Other public,Name only,,no,
+androidClone,https://github.com/kai9987kai/androidClone,main,Other public,Name only,,no,
+Animation-Builder,https://github.com/kai9987kai/Animation-Builder,main,Other public,Name only,,no,
+App-archive,https://github.com/kai9987kai/App-archive,main,Other public,Name only,,no,
+AR-Fire-Lab,https://github.com/kai9987kai/AR-Fire-Lab,main,Other public,Name only,,yes,
+Arm-Nerve-Simulation,https://github.com/kai9987kai/Arm-Nerve-Simulation,main,Other public,README retrieved,8ef8f3fc7a942c806536e01986471f9ce789fdcb,yes,
+Atom-Sim,https://github.com/kai9987kai/Atom-Sim,main,Other public,Name only,,no,
+ATS-DOCX,https://github.com/kai9987kai/ATS-DOCX,main,Other public,Name only,,no,
+AURA-PCB,https://github.com/kai9987kai/AURA-PCB,main,Other public,Name only,,no,
+AutoClicker,https://github.com/kai9987kai/AutoClicker,master,Other public,Name only,,no,
+Autounwrapping,https://github.com/kai9987kai/Autounwrapping,main,Other public,Name only,,no,
+AUX-Generator,https://github.com/kai9987kai/AUX-Generator,main,Other public,Name only,,yes,
+av-testing,https://github.com/kai9987kai/av-testing,main,Other public,Name only,,no,
+Bio-experiments,https://github.com/kai9987kai/Bio-experiments,main,Other public,README retrieved,8f570707514678bd98dd65a13ef68eb0d0bac4a6,yes,
+Bio-Explorer,https://github.com/kai9987kai/Bio-Explorer,main,Other public,Name only,,no,
+BIOLAB,https://github.com/kai9987kai/BIOLAB,main,Other public,README retrieved,a99e5dcb40e986cda67793812a2221355e9dc6ff,yes,
+Bot-research-lab,https://github.com/kai9987kai/Bot-research-lab,main,Other public,README retrieved,27bae50d1215e06ffb0b9e82f68ffe11bd0672d9,yes,
+Calculators,https://github.com/kai9987kai/Calculators,master,Other public,Name only,,no,
+Causeway,https://github.com/kai9987kai/Causeway,main,Other public,README retrieved,12a5dc50881d70531f231cfe3717ce66584b030f,yes,
+ChatBot-Trainer,https://github.com/kai9987kai/ChatBot-Trainer,main,Other public,README retrieved,e3462b63fff0f34d47f21215c81db335969ac6d7,yes,
+ChatGpt-Powershell,https://github.com/kai9987kai/ChatGpt-Powershell,main,Other public,Name only,,no,
+Chrono-Gravity,https://github.com/kai9987kai/Chrono-Gravity,main,Other public,Name only,,yes,
+CIFAR-100,https://github.com/kai9987kai/CIFAR-100,main,Other public,README retrieved,509fa2ea9d2fabc5177cb901b5039c4f3e4fed43,yes,
+ClayOS,https://github.com/kai9987kai/ClayOS,main,Other public,Name only,,no,
+codexdecipher,https://github.com/kai9987kai/codexdecipher,main,Other public,Name only,,no,
+Colour-Cube,https://github.com/kai9987kai/Colour-Cube,main,Other public,Name only,,no,
+Colour-Word-Search,https://github.com/kai9987kai/Colour-Word-Search,main,Other public,Name only,,no,
+Combined-Agents,https://github.com/kai9987kai/Combined-Agents,main,Other public,README retrieved,fbe4f2a27700a632c0680db2d65aab61fd07cfb7,yes,
+CORTEX-ECCNR,https://github.com/kai9987kai/CORTEX-ECCNR,main,Other public,README retrieved,3e994fabe41b2a447378eed2c9317324ed4ff868,yes,
+Creative-Canvas-Pro,https://github.com/kai9987kai/Creative-Canvas-Pro,main,Other public,Name only,,no,
+Cursor-Logo-Tester,https://github.com/kai9987kai/Cursor-Logo-Tester,master,Other public,Name only,,no,
+DIAMOND-SIM,https://github.com/kai9987kai/DIAMOND-SIM,main,Other public,README retrieved,aa31e3cd3b89b3990b817580bcb30cdc85c886e4,yes,
+DiceRoller,https://github.com/kai9987kai/DiceRoller,master,Other public,Name only,,no,
+DiceRoller-NEA,https://github.com/kai9987kai/DiceRoller-NEA,master,Other public,Name only,,no,
+didactic-lamp,https://github.com/kai9987kai/didactic-lamp,main,Other public,Name only,,no,
+DNA-Helix,https://github.com/kai9987kai/DNA-Helix,main,Other public,Name only,,no,
+Doorbell-Simulator,https://github.com/kai9987kai/Doorbell-Simulator,main,Other public,Name only,,yes,
+Duckhunt,https://github.com/kai9987kai/Duckhunt,master,Other public,Name only,,no,
+EchoGlitch-Riddle-Decoder,https://github.com/kai9987kai/EchoGlitch-Riddle-Decoder,main,Other public,Name only,,no,
+EcoSim,https://github.com/kai9987kai/EcoSim,main,Other public,README retrieved,327d8d4674d7715799699c2cf06291567f448cff,yes,
+Ecosim-Hivemind,https://github.com/kai9987kai/Ecosim-Hivemind,main,Other public,README retrieved,12340097f2086be2a5576550e8500179164c5509,yes,
+Ecosystem-Simulator-Experimental-Adaptive,https://github.com/kai9987kai/Ecosystem-Simulator-Experimental-Adaptive,main,Other public,README retrieved,3fe0c1ae180e41785d391d8662631784eb4a8a5d,yes,
+EcoWorld-Simulation,https://github.com/kai9987kai/EcoWorld-Simulation,main,Other public,Name only,,no,
+Email-Bomber,https://github.com/kai9987kai/Email-Bomber,master,Other public,Name only,,no,
+Email-Nexus,https://github.com/kai9987kai/Email-Nexus,main,Other public,README retrieved,c2f8820df28d89515acf51f82a7dda73f41d8706,no,
+EnviroGen,https://github.com/kai9987kai/EnviroGen,main,Other public,README retrieved,e2249d59e3557aef7065018489b78e2658b69125,yes,
+Envo-agent-os,https://github.com/kai9987kai/Envo-agent-os,main,Other public,README retrieved,3fde85567d1d74b574c62463d758fe9894cd9660,yes,
+Evo-OMEGA,https://github.com/kai9987kai/Evo-OMEGA,main,Other public,README retrieved,e29348d20e04d7b8ea649ea35bd4471adfcd5abe,yes,
+Evolution-Paradox,https://github.com/kai9987kai/Evolution-Paradox,main,Other public,README retrieved,90e1029506a1e2984b4504cbc17f2508a6ad5043,yes,
+evolution-simulator,https://github.com/kai9987kai/evolution-simulator,main,Other public,README retrieved,bc2ab2def76e15a24e1c63906ca62bd4c160c226,yes,
+EvolvedNeuralNetworks,https://github.com/kai9987kai/EvolvedNeuralNetworks,main,Other public,README retrieved,cf9438fecd7bfe71807b0600f90552236b6caaac,yes,
+FIELDLEDGER,https://github.com/kai9987kai/FIELDLEDGER,main,Other public,README retrieved,df1758e55a23c8e13b3dfd4e0bd4d00ba4b8df7d,yes,
+File-Manager,https://github.com/kai9987kai/File-Manager,master,Other public,Name only,,no,
+File-SorterAgent,https://github.com/kai9987kai/File-SorterAgent,main,Other public,README retrieved,83d86876aed2fec7a2568d4ea24ddcec5fafc6ee,yes,
+Flappy-bird-Clone,https://github.com/kai9987kai/Flappy-bird-Clone,main,Other public,Name only,,no,
+FlappyBird-Unity,https://github.com/kai9987kai/FlappyBird-Unity,main,Other public,Name only,,no,
+FLIPPER-ONE-SIMULATOR,https://github.com/kai9987kai/FLIPPER-ONE-SIMULATOR,main,Other public,Name only,,no,
+fluid-dynamics-bot-evolution,https://github.com/kai9987kai/fluid-dynamics-bot-evolution,main,Other public,README retrieved,585e3e9c6781c62ed859207ee70d0b37d1765355,yes,
+FLY-DIAMOND-NEXUS,https://github.com/kai9987kai/FLY-DIAMOND-NEXUS,main,Other public,README retrieved,0a92b00e9c7462fbcea3ef786336280dac5a3746,yes,
+Folio,https://github.com/kai9987kai/Folio,main,Other public,Name only,,no,
+Font-Lab-2,https://github.com/kai9987kai/Font-Lab-2,main,Other public,Name only,,yes,
+FontLab,https://github.com/kai9987kai/FontLab,master,Other public,Name only,,no,
+FractalAgents,https://github.com/kai9987kai/FractalAgents,main,Other public,README retrieved,e9ca016143ad1e5e6923eca6f0a6bfd4e0901c5b,yes,
+GDPL-Assignment-2,https://github.com/kai9987kai/GDPL-Assignment-2,main,Other public,Name only,,no,
+GearboxSimulations,https://github.com/kai9987kai/GearboxSimulations,main,Other public,Name only,,no,
+gemminispark,https://github.com/kai9987kai/gemminispark,main,Other public,README retrieved,fb6032c2903cb6fb5d39d4f0faf3f52399d7a9d0,yes,
+GenesisEngine,https://github.com/kai9987kai/GenesisEngine,main,Other public,README retrieved,6f4c8624bd1ab0930ee12c82ca5ab3aa8ed04f4d,yes,
+GEOMETRIA-SIM-Cloth-Workbench,https://github.com/kai9987kai/GEOMETRIA-SIM-Cloth-Workbench,main,Other public,Name only,,no,
+GhostInTheMachine,https://github.com/kai9987kai/GhostInTheMachine,main,Other public,README retrieved,c35061082b05df649bc048276d0cb475bd0a33e0,yes,
+GLSL-Sandox-Scripts,https://github.com/kai9987kai/GLSL-Sandox-Scripts,main,Other public,Name only,,no,
+Graft-brain,https://github.com/kai9987kai/Graft-brain,main,Other public,README retrieved,da95b9bf53461c7d828c1d6f13fa0d6ad69b22ff,yes,
+GutLining-Sim,https://github.com/kai9987kai/GutLining-Sim,main,Other public,Name only,,no,
+Habitat-Genome-Compiler,https://github.com/kai9987kai/Habitat-Genome-Compiler,main,Other public,README retrieved,08966c0f33d352387f388e529b5c421a5bfcc431,no,
+Hardware-tools,https://github.com/kai9987kai/Hardware-tools,main,Other public,Name only,,no,
+Historical-Timeline-Tool,https://github.com/kai9987kai/Historical-Timeline-Tool,main,Other public,Name only,,no,
+HTML-Optimizer,https://github.com/kai9987kai/HTML-Optimizer,main,Other public,Name only,,no,
+HtmlGridLayout-Builder,https://github.com/kai9987kai/HtmlGridLayout-Builder,main,Other public,Name only,,no,
+Hybrid-Intel-Studio,https://github.com/kai9987kai/Hybrid-Intel-Studio,main,Other public,README retrieved,265d2a0c99e02f118023eca9ead57b17de7f01d9,yes,
+Hybrid-Super-Brain-Simulation,https://github.com/kai9987kai/Hybrid-Super-Brain-Simulation,main,Other public,README retrieved,51ff6b73da0c5818afa74fc94706d086b83f8b8e,yes,
+Hyper-EvoBlob-Simulation,https://github.com/kai9987kai/Hyper-EvoBlob-Simulation,main,Other public,README retrieved,80857e3b9b0db187995bf2706c82da85effbf8a1,yes,
+HYPERION-20,https://github.com/kai9987kai/HYPERION-20,main,Other public,README retrieved,191dabcb03aafa71d3fd11431b844a4d2b543330,yes,
+Illusion-engine,https://github.com/kai9987kai/Illusion-engine,main,Other public,Name only,,yes,
+Infinite-scroll,https://github.com/kai9987kai/Infinite-scroll,main,Other public,Name only,,no,
+interactive-agents,https://github.com/kai9987kai/interactive-agents,main,Other public,README retrieved,b3d242f78ca2d2248db5c983c79792fa0b74616a,yes,
+Interactive-gearbox-diagram-template,https://github.com/kai9987kai/Interactive-gearbox-diagram-template,main,Other public,Name only,,no,
+Interactive-heart,https://github.com/kai9987kai/Interactive-heart,main,Other public,Name only,,yes,
+interactive-pdf,https://github.com/kai9987kai/interactive-pdf,main,Other public,Name only,,no,
+invisible-zalgo,https://github.com/kai9987kai/invisible-zalgo,main,Other public,Name only,,yes,
+IP-details,https://github.com/kai9987kai/IP-details,master,Other public,Name only,,no,
+IPfinder,https://github.com/kai9987kai/IPfinder,master,Other public,Name only,,no,
+Italtensor,https://github.com/kai9987kai/Italtensor,main,Other public,README retrieved,40b8a63dcd3fda47ea1c04140fa7fc0a237d43c1,yes,
+Kai_Piper_App_Project,https://github.com/kai9987kai/Kai_Piper_App_Project,master,Other public,Name only,,no,
+kai9987kai,https://github.com/kai9987kai/kai9987kai,main,Other public,Name only,,no,
+kai9987kai.github.io,https://github.com/kai9987kai/kai9987kai.github.io,master,Other public,Name only,,yes,
+keycoach,https://github.com/kai9987kai/keycoach,main,Other public,Name only,,no,
+Labyrinth,https://github.com/kai9987kai/Labyrinth,main,Other public,README retrieved,2aa69bf22f8e30bf7342d6a4e05e4706b92d0abe,yes,
+Largest-Folder-Finder,https://github.com/kai9987kai/Largest-Folder-Finder,main,Other public,Name only,,no,
+logo-generator,https://github.com/kai9987kai/logo-generator,main,Other public,Name only,,no,
+lower-upper-case-converter,https://github.com/kai9987kai/lower-upper-case-converter,master,Other public,Name only,,no,
+MalDuinoScripts,https://github.com/kai9987kai/MalDuinoScripts,master,Other public,Name only,,yes,
+Marsgearboxsim,https://github.com/kai9987kai/Marsgearboxsim,main,Other public,Name only,,no,
+Maths-PuzzelUltra,https://github.com/kai9987kai/Maths-PuzzelUltra,main,Other public,Name only,,no,
+Maya-Scripts,https://github.com/kai9987kai/Maya-Scripts,main,Other public,Name only,,no,
+MCPCMS,https://github.com/kai9987kai/MCPCMS,main,Other public,Name only,,yes,
+Media-PiP-Enhancer,https://github.com/kai9987kai/Media-PiP-Enhancer,main,Other public,Name only,,no,
+Microsoft-Small-Basic-Examples,https://github.com/kai9987kai/Microsoft-Small-Basic-Examples,master,Other public,Name only,,no,
+MindScapes,https://github.com/kai9987kai/MindScapes,main,Other public,README retrieved,b4d531b0bb62d66bffb60c4adceb9fee4dafece1,yes,
+Mini-Search-Engine,https://github.com/kai9987kai/Mini-Search-Engine,main,Other public,Name only,,no,
+MOLT,https://github.com/kai9987kai/MOLT,main,Other public,README retrieved,4e6f97f271d61ac1522674ca8a80bf9b08ed42c8,no,
+morpheus,https://github.com/kai9987kai/morpheus,claude/zealous-euler-y2xqul,Other public,README retrieved,0a4f0e7f8f50a0c60eed139bc4f4812404f57095,yes,
+Multi-Agent-Ontoverse,https://github.com/kai9987kai/Multi-Agent-Ontoverse,main,Other public,README retrieved,47413f3c5f5cb8109ba634c00a24ad5cd7ef0b54,yes,
+Multidisciplinary-Data-Analysis,https://github.com/kai9987kai/Multidisciplinary-Data-Analysis,main,Other public,Name only,,no,
+MultiModalFusion,https://github.com/kai9987kai/MultiModalFusion,main,Other public,README retrieved,6269d190eeaf7e6197e755560973cfad52bac5a7,yes,
+MVM-Metabolic-Virtual-Machine,https://github.com/kai9987kai/MVM-Metabolic-Virtual-Machine,main,Other public,README retrieved,965eed082115662e5a54e423103fd35f7c85de19,yes,
+Nebula-Frontier,https://github.com/kai9987kai/Nebula-Frontier,main,Other public,Name only,,no,
+Neon-Bio-OS,https://github.com/kai9987kai/Neon-Bio-OS,main,Other public,Name only,,no,
+Neural-network-animation,https://github.com/kai9987kai/Neural-network-animation,main,Other public,README retrieved,496e97077adb1b88b20607f0b7a9d1c0aa251566,yes,
+Neural-Network-Playground,https://github.com/kai9987kai/Neural-Network-Playground,main,Other public,README retrieved,266b0d8957145c4d2210225131a1f9c4ca879eef,yes,
+Neuraword,https://github.com/kai9987kai/Neuraword,main,Other public,README retrieved,06fcc3e1e7ed2c74a2d0abefbc19dfb5f97d6943,yes,
+Neuro-Forge,https://github.com/kai9987kai/Neuro-Forge,main,Other public,README retrieved,601b2a9dcea5e11fec252bdc127f813ba0fdabb4,yes,
+NEURO-VIRTUAL,https://github.com/kai9987kai/NEURO-VIRTUAL,main,Other public,README retrieved,d31913f851efc9fe7126bc85732fc87220159aa2,yes,
+Neuro-Visual-Synth-Lab,https://github.com/kai9987kai/Neuro-Visual-Synth-Lab,main,Other public,README retrieved,96c39876a493aee820d53d444d6d211bba8cc2b7,yes,
+NeuroBoxingSimulator,https://github.com/kai9987kai/NeuroBoxingSimulator,main,Other public,README retrieved,d5800064a72ccb2dfffaa67ae487280405cbe4bb,yes,
+NeuroDSL-Infinity-Studio,https://github.com/kai9987kai/NeuroDSL-Infinity-Studio,main,Other public,README retrieved,56acd4d7608bfcab477f81a2aafe4ec4c3b56599,yes,
+NeuroDSL-Infinity-Studio2,https://github.com/kai9987kai/NeuroDSL-Infinity-Studio2,main,Other public,README retrieved,e87a907dd6969526e0a3445a159fefbc21d1d5e4,yes,
+NeuroEvolution-Simulation,https://github.com/kai9987kai/NeuroEvolution-Simulation,main,Other public,README retrieved,d6093de3081473cbc2f769310db1f04632616e0d,yes,
+NeuroFusion-Reactor,https://github.com/kai9987kai/NeuroFusion-Reactor,main,Other public,README retrieved,1eb47e516aa57252f887fe74729853b30e831419,yes,
+NEUROHIVE,https://github.com/kai9987kai/NEUROHIVE,main,Other public,README retrieved,11792a7057d6196463f312fc4999c068c6a3ac07,yes,
+NeuroPulse-CableLab,https://github.com/kai9987kai/NeuroPulse-CableLab,main,Other public,README retrieved,b6fc25c6f070d8ffa56d8c0382b6491f094b0cac,yes,
+NEUROWEAVE-ANALOG,https://github.com/kai9987kai/NEUROWEAVE-ANALOG,main,Other public,README retrieved,5032c1bacbaa487dcff27b648d4b5282e3c1bf3c,yes,
+NEUROWEAVE-N1,https://github.com/kai9987kai/NEUROWEAVE-N1,main,Other public,README retrieved,fead31422b468564044b6bb795b8adb384180c4b,yes,
+NEXUS-Local-Workspace,https://github.com/kai9987kai/NEXUS-Local-Workspace,main,Other public,README retrieved,2e99fb8dd6f7d6851bf457796d7e94a6a0bdeaa4,yes,
+NexusBioTwin,https://github.com/kai9987kai/NexusBioTwin,main,Other public,README retrieved,a0e278737cb4ebb258f1f02ec2e38f107daf073d,yes,
+nexusflow,https://github.com/kai9987kai/nexusflow,main,Other public,README retrieved,d509fac1e47f66eded6d849b4f7c4b856f314153,no,
+NexusSearch,https://github.com/kai9987kai/NexusSearch,main,Other public,README retrieved,99efa1f024a44015c4ec466feb5224ff48254099,yes,
+NotificationSpammer,https://github.com/kai9987kai/NotificationSpammer,master,Other public,Name only,,no,
+npu_easy,https://github.com/kai9987kai/npu_easy,main,Other public,README retrieved,1d03dbed7c43a7ef2e61392a8cb3d6c8f6446755,no,
+Num-Network,https://github.com/kai9987kai/Num-Network,main,Other public,README retrieved,04f0acf2e129b07c87395083987f30588fcfc66f,yes,
+Observer-Effect,https://github.com/kai9987kai/Observer-Effect,main,Other public,README retrieved,cff6c4f4539ab0b96ddf48b50e009b400a9b02eb,no,
+Octo-browse,https://github.com/kai9987kai/Octo-browse,main,Other public,Name only,,yes,
+ODDITY-LAB,https://github.com/kai9987kai/ODDITY-LAB,main,Other public,README retrieved,38a243870fd7a2ec585f260e11f38379c5d8366a,yes,
+OmniForge,https://github.com/kai9987kai/OmniForge,main,Other public,README retrieved,06925229f49cdf0b10fe07aeef4a217b850de9d7,yes,
+OMNIS-COGNITIVE,https://github.com/kai9987kai/OMNIS-COGNITIVE,main,Other public,README retrieved,70dcc6b21aff5c507089ffbc877d5422f51f747f,yes,
+Online-Ender-Slicer,https://github.com/kai9987kai/Online-Ender-Slicer,main,Other public,Name only,,no,
+OpenCad,https://github.com/kai9987kai/OpenCad,main,Other public,Name only,,yes,
+OpenSheets,https://github.com/kai9987kai/OpenSheets,main,Other public,Name only,,yes,
+OpenSkin,https://github.com/kai9987kai/OpenSkin,main,Other public,Name only,,yes,
+OpenSupplement,https://github.com/kai9987kai/OpenSupplement,main,Other public,Name only,,no,
+Openworld,https://github.com/kai9987kai/Openworld,new,Other public,Name only,,no,
+PageForge-Local,https://github.com/kai9987kai/PageForge-Local,main,Other public,Name only,,no,
+PC-DANCE,https://github.com/kai9987kai/PC-DANCE,master,Other public,Name only,,no,
+petrichor_v3,https://github.com/kai9987kai/petrichor_v3,main,Other public,README retrieved,6ecb755b9e1595a968ad02d8ddcb75607be06ce8,no,
+PinBall,https://github.com/kai9987kai/PinBall,main,Other public,Name only,,no,
+pizzapi,https://github.com/kai9987kai/pizzapi,master,Other public,Name only,,no,
+plant-ecosystem-sim,https://github.com/kai9987kai/plant-ecosystem-sim,main,Other public,Name only,,no,
+Pong-extra,https://github.com/kai9987kai/Pong-extra,main,Other public,Name only,,no,
+prometheus-alpha,https://github.com/kai9987kai/prometheus-alpha,claude/epic-tesla-l7brlx,Other public,README retrieved,92f18ee9e96d47db450bfb34ee525dc9a137d7d4,yes,
+ProteinFoldingSimulation,https://github.com/kai9987kai/ProteinFoldingSimulation,main,Other public,Name only,,yes,
+PyCMD,https://github.com/kai9987kai/PyCMD,master,Other public,Name only,,no,
+pygame-tutorials,https://github.com/kai9987kai/pygame-tutorials,master,Other public,Name only,,no,
+pynocode,https://github.com/kai9987kai/pynocode,main,Other public,Name only,,no,
+PyOBJViewer,https://github.com/kai9987kai/PyOBJViewer,main,Other public,Name only,,no,
+Python-Examples,https://github.com/kai9987kai/Python-Examples,master,Other public,Name only,,no,
+Python-Mass-File-Maker,https://github.com/kai9987kai/Python-Mass-File-Maker,main,Other public,Name only,,no,
+Quan-Dream-Weaver,https://github.com/kai9987kai/Quan-Dream-Weaver,main,Other public,Name only,,yes,
+Quantum-Fractal-Nexus,https://github.com/kai9987kai/Quantum-Fractal-Nexus,main,Other public,README retrieved,0788eb45fc70f1724ac0770b7caa67b72cd476eb,yes,
+Quantum-Nexus-Advanced-Neural-Interface-Simulation,https://github.com/kai9987kai/Quantum-Nexus-Advanced-Neural-Interface-Simulation,main,Other public,README retrieved,95e77ab3d36c8c5a37ac0dad8e464c7b80d0ce8e,yes,
+QuantumBot,https://github.com/kai9987kai/QuantumBot,main,Other public,README retrieved,5b123109885715a354fcfdd6e1077f3eee524c9b,yes,
+QuantumParticleSimulator,https://github.com/kai9987kai/QuantumParticleSimulator,main,Other public,Name only,,no,
+Race-ai,https://github.com/kai9987kai/Race-ai,main,Other public,README retrieved,c8d6a4b34cada78a6c8ac99ed535bcf8a2d02082,yes,
+Random-max-scripts,https://github.com/kai9987kai/Random-max-scripts,main,Other public,Name only,,no,
+Random-Youtube-Video,https://github.com/kai9987kai/Random-Youtube-Video,master,Other public,Name only,,no,
+RapidBackgroundChanger,https://github.com/kai9987kai/RapidBackgroundChanger,master,Other public,Name only,,no,
+Reflect-Cognitive-Studio,https://github.com/kai9987kai/Reflect-Cognitive-Studio,main,Other public,README retrieved,f68e7719c802d925a561cc20ea49599fd7e770e3,yes,
+Registerymanager,https://github.com/kai9987kai/Registerymanager,main,Other public,Name only,,no,
+Rendering-experiments,https://github.com/kai9987kai/Rendering-experiments,main,Other public,Name only,,yes,
+Ribbon-Bar-Template,https://github.com/kai9987kai/Ribbon-Bar-Template,main,Other public,Name only,,no,
+Roblox-Scripts,https://github.com/kai9987kai/Roblox-Scripts,main,Other public,Name only,,no,
+Rotary-Generator,https://github.com/kai9987kai/Rotary-Generator,main,Other public,Name only,,no,
+RPS-Arena,https://github.com/kai9987kai/RPS-Arena,master,Other public,Name only,,no,
+RSI-Laboratory,https://github.com/kai9987kai/RSI-Laboratory,main,Other public,README retrieved,5f488c019a55efc5a6733cc6cb393eb6c6fe4700,yes,
+scribble-diffusion,https://github.com/kai9987kai/scribble-diffusion,main,Other public,Name only,,yes,
+Scrollbar-Styler-CSS-Generator,https://github.com/kai9987kai/Scrollbar-Styler-CSS-Generator,main,Other public,Name only,,no,
+SEO-optimisedpage,https://github.com/kai9987kai/SEO-optimisedpage,main,Other public,Name only,,no,
+SIGNALFORGE,https://github.com/kai9987kai/SIGNALFORGE,main,Other public,README retrieved,e8139067547fc7571c205f2988a8cc6b9eadbf22,yes,
+single-file-lab-studio,https://github.com/kai9987kai/single-file-lab-studio,main,Other public,Name only,,no,
+Sitmap-generator,https://github.com/kai9987kai/Sitmap-generator,main,Other public,Name only,,yes,
+StarWarsDataBank,https://github.com/kai9987kai/StarWarsDataBank,master,Other public,Name only,,no,
+StegoBidi-Invisible-Text,https://github.com/kai9987kai/StegoBidi-Invisible-Text,main,Other public,Name only,,no,
+Stick-Figure,https://github.com/kai9987kai/Stick-Figure,main,Other public,Name only,,no,
+Subscription-Reminder,https://github.com/kai9987kai/Subscription-Reminder,main,Other public,Name only,,no,
+SYNAPSE-ATLAS,https://github.com/kai9987kai/SYNAPSE-ATLAS,main,Other public,README retrieved,eb989651ff4ed1e49169cfe98c7256e97c9b8e57,yes,
+SYNAPSE-X,https://github.com/kai9987kai/SYNAPSE-X,main,Other public,README retrieved,527f7ad071657b7cbff1db08645de9f6b175e334,yes,
+System-Tray-Filler,https://github.com/kai9987kai/System-Tray-Filler,master,Other public,Name only,,no,
+ThreeJSLab,https://github.com/kai9987kai/ThreeJSLab,main,Other public,Name only,,yes,
+Unicode-Audio-Visualizer,https://github.com/kai9987kai/Unicode-Audio-Visualizer,main,Other public,Name only,,no,
+UnifiedThinkingEngine,https://github.com/kai9987kai/UnifiedThinkingEngine,main,Other public,README retrieved,659cbda5becd55743003de34658e8bd8333154c8,yes,
+UnityScripts,https://github.com/kai9987kai/UnityScripts,main,Other public,README retrieved,485d0e79e8ed6430e8fa910d9504f8c45dd429db,yes,
+UnityShaders,https://github.com/kai9987kai/UnityShaders,main,Other public,Name only,,no,
+UpperLowerCaseConverter-GUI,https://github.com/kai9987kai/UpperLowerCaseConverter-GUI,master,Other public,Name only,,no,
+Visual-Sequence-Synthesizer,https://github.com/kai9987kai/Visual-Sequence-Synthesizer,main,Other public,README retrieved,eb5c23a70210a420af657bad87d112884de10a75,yes,
+Voronoi-Gradient-Noise-Generator,https://github.com/kai9987kai/Voronoi-Gradient-Noise-Generator,main,Other public,Name only,,no,
+vounvich-quest,https://github.com/kai9987kai/vounvich-quest,main,Other public,Name only,,no,
+Warcraft-camera-unity,https://github.com/kai9987kai/Warcraft-camera-unity,main,Other public,Name only,,no,
+WeatherDash,https://github.com/kai9987kai/WeatherDash,main,Other public,Name only,,no,
+web-cam-withgui,https://github.com/kai9987kai/web-cam-withgui,main,Other public,Name only,,no,
+Web-flappybird,https://github.com/kai9987kai/Web-flappybird,main,Other public,Name only,,no,
+Web-TaskManager,https://github.com/kai9987kai/Web-TaskManager,main,Other public,Name only,,yes,
+webmaya,https://github.com/kai9987kai/webmaya,main,Other public,Name only,,no,
+WebNotes,https://github.com/kai9987kai/WebNotes,main,Other public,Name only,,no,
+website-compare,https://github.com/kai9987kai/website-compare,main,Other public,Name only,,no,
+weird-image-filemaker,https://github.com/kai9987kai/weird-image-filemaker,main,Other public,Name only,,no,
+What-browser-am-I-using,https://github.com/kai9987kai/What-browser-am-I-using,master,Other public,Name only,,no,
+Wifi-Manager,https://github.com/kai9987kai/Wifi-Manager,main,Other public,Name only,,no,
+Win_Automations,https://github.com/kai9987kai/Win_Automations,main,Other public,Name only,,no,
+Winclone,https://github.com/kai9987kai/Winclone,main,Other public,Name only,,yes,
+windhawk,https://github.com/kai9987kai/windhawk,main,Other public,Name only,,no,
+Windhawk-Copilot,https://github.com/kai9987kai/Windhawk-Copilot,main,Other public,Name only,,no,
+windhawk-mods,https://github.com/kai9987kai/windhawk-mods,main,Other public,Name only,,no,
+windhawk-process-accelerators,https://github.com/kai9987kai/windhawk-process-accelerators,main,Other public,Name only,,no,
+windhawk-standalone,https://github.com/kai9987kai/windhawk-standalone,main,Other public,Name only,,no,
+Word-Reactor,https://github.com/kai9987kai/Word-Reactor,master,Other public,Name only,,no,
+wordlist,https://github.com/kai9987kai/wordlist,master,Other public,Name only,,no,
+YouTubeSearchChromeExtension,https://github.com/kai9987kai/YouTubeSearchChromeExtension,master,Other public,Name only,,no,
+CausalTrace-Lab,https://github.com/kai9987kai/CausalTrace-Lab,main,Selected adjacent,README retrieved,8eb2185e0da00a9539aa3889a12400579812b64a,yes,Evaluate a candidate change with additional evidence before allowing it to override.
+COUNTERFORM,https://github.com/kai9987kai/COUNTERFORM,main,Selected adjacent,README retrieved,42bf65c83c244848edc68c67f58a92fcf328dea4,yes,Choose between probes by downstream decision utility.
+CROSSWIRE,https://github.com/kai9987kai/CROSSWIRE,main,Selected adjacent,README retrieved,57110c6a81cf94bb21c152a6e43f03e0533d58e0,yes,Compare all compatible interpretations and use an explicit abstention baseline.
+FAULTLINE,https://github.com/kai9987kai/FAULTLINE,main,Selected adjacent,README retrieved,9bab9b516978472b2323c0c1e38b0851309437fb,yes,Use joint failure tests. Two agents can share the same wrong sensor.
+MazeGen-solve-ai,https://github.com/kai9987kai/MazeGen-solve-ai,main,Selected adjacent,README retrieved,f2955c84ae7b13a306c01b545de7f214d7fcaf41,no,Optional held-out map generator independent of training sources.
+MEMORY-CARRIER-OBSERVATORY,https://github.com/kai9987kai/MEMORY-CARRIER-OBSERVATORY,main,Selected adjacent,README retrieved,5bd88adefa55478e6f2244592bbc2041af58a679,yes,Ablate individual memory carriers before assigning credit.
+Mnemorph,https://github.com/kai9987kai/Mnemorph,main,Selected adjacent,README retrieved,de71f25e756d436da9ee6a7e5df7c092d7aab9fb,yes,"Keep observations, intervention and readout separate in matched assays."
+NEUROGRAFT,https://github.com/kai9987kai/NEUROGRAFT,main,Selected adjacent,README retrieved,7bb7f7720d14adb29a9a1f14290f46bfa91703b0,yes,Reserve structural graft tests for after evidence-only handoff is understood.
+NEUROWEAVE-LAB,https://github.com/kai9987kai/NEUROWEAVE-LAB,main,Selected adjacent,README retrieved,fe6f2065b0fd882f33bf02904a347f68e3027ea5,yes,Optional visualisation of two concurrently evolving hypotheses.
+Pico2-Prometheus,https://github.com/kai9987kai/Pico2-Prometheus,main,Selected adjacent,README retrieved,47574a15d049b65b9f2a50f0229107f7a513f0a4,no,Compare visual odometry and distinct handling of static and moving features.
+TESSERA,https://github.com/kai9987kai/TESSERA,main,Selected adjacent,README retrieved,87287c274c6488762654ca7a10a4f397ef763d0a,yes,Admit reusable rules only when they survive independent evaluation.
+Two-Soma-Neuron-Lab,https://github.com/kai9987kai/Two-Soma-Neuron-Lab,main,Selected adjacent,README retrieved,13d859ae8f4009759c8602ad6b1614e9087dcb60,yes,Inspiration for two states subject to an equal-memory simpler control.

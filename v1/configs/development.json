@@ -1,0 +1,80 @@
+{
+  "schema": "parallax/1",
+  "purpose": "Internal development selection before opening an independent locked test.",
+  "n": 512,
+  "split": "Within each family, index modulo four of three is validation. Others train. No repeated validation device.",
+  "families": {
+    "ordinary": 256,
+    "row": 128,
+    "healthy": 128
+  },
+  "local": [
+    "passive",
+    "NW",
+    "NE",
+    "SW",
+    "SE",
+    "WN",
+    "WS",
+    "EN",
+    "ES",
+    "random_pair",
+    "seek",
+    "consistent",
+    "bounded",
+    "local2",
+    "mapper",
+    "reactive",
+    "c548"
+  ],
+  "tie_break": [
+    "equal primary recipient win rate, highest",
+    "mean diagnostic attempts, lowest",
+    "fixed storage estimate, lowest",
+    "method ID, ascending"
+  ],
+  "primary": [
+    "persistent",
+    "random",
+    "structured",
+    "scene"
+  ],
+  "factorial": [
+    "I1",
+    "I2",
+    "D1",
+    "D2"
+  ],
+  "rules": [
+    "axis",
+    "ignorant",
+    "benefit",
+    "agreement",
+    "task_first"
+  ],
+  "candidate_pool": [
+    "axis",
+    "benefit",
+    "task_first"
+  ],
+  "B": "Strongest validation-eligible local, factorial or fixed-rule receiver excluding the nominated C. B includes L. Diagnostic controls, oversized filters and replay4 are separate.",
+  "learning": "Measure possible rescue by forking at first disagreement in training. Fit only if oracle rescue at least 2 recipient points averaged across primary regimes. Compare deployed integer models on validation. Prefer a learned candidate only if it exceeds the selected rule by 1 pp or more and fits the resource budget. Do not rank individual seeds.",
+  "training_seeds": [
+    167,
+    271,
+    379,
+    487,
+    593
+  ],
+  "selector_sample": "First pre-action disagreement with unresolved valid advice while t < 8 and probes < 2. Roll each distinct command. Probe charged when outside the two proposed actions. Same specified continuation. Do not use future success to pick states.",
+  "resource_defaults": {
+    "floor_bytes": 15000000000,
+    "max_project_bytes": 500000000,
+    "threads_per_worker": 1,
+    "learning_storage": 1024,
+    "additional_state": 1024,
+    "calls": 2,
+    "attempts": 2,
+    "last_probe_tick": 7
+  }
+}

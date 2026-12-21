@@ -1,0 +1,33 @@
+{
+  "clock": "QPC",
+  "diff_vs_core": {
+    "median_us": 2.3,
+    "p95_us": 8.5
+  },
+  "diff_vs_mapper": {
+    "median_us": 6.299999999999999,
+    "p95_us": 12.900000000000002
+  },
+  "episodes": 128,
+  "methods": {
+    "benefit": {
+      "median_us": 8.8,
+      "p95_us": 15.200000000000001
+    },
+    "core28": {
+      "median_us": 6.5,
+      "p95_us": 10.200000000000001
+    },
+    "mapper": {
+      "median_us": 2.6,
+      "p95_us": 4.5
+    }
+  },
+  "repetitions": 5,
+  "samples_per_method": 25470,
+  "seconds": 9.172000000005937,
+  "source": "a6d5aa53765b4b902ba87120a9a8d401d6a17a37110fc4c8977abf7fb0b7cc10",
+  "ticks_per_second": 10000000,
+  "timing": "Paired calls with identical 55-float inputs, rotating order, single decision, preallocated",
+  "warmup_episodes": 12
+}

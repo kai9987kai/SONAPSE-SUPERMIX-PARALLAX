@@ -1,0 +1,33 @@
+{
+  "calls": 641696,
+  "collisions": 38946,
+  "compressed_bytes": 274083,
+  "episodes": 13120,
+  "groups": 128,
+  "probes": 15337,
+  "projection": {
+    "allowance_bytes": 100000000,
+    "caveat": "Timing model scales observed episodes, excludes bootstrap, audit, native work, and packaging.",
+    "compressed_rows_bytes": 3892347,
+    "episodes": 190464,
+    "groups": 7168,
+    "methods": 12,
+    "plan": {
+      "column": 512,
+      "healthy": 2048,
+      "ordinary": 2048,
+      "repeats": 4,
+      "row": 256
+    },
+    "seconds_single_worker": 2122
+  },
+  "steps": 632607,
+  "storage": {
+    "floor": 15000000000,
+    "free_bytes": 19486359552,
+    "project_bytes": 5382492
+  },
+  "wall_s": 140.62500000001455,
+  "worker_cpu_s": 129.078125,
+  "workers": 1
+}

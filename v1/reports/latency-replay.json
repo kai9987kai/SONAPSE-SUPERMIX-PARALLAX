@@ -1,0 +1,18 @@
+{
+  "methods": {
+    "benefit": {
+      "median": 9.689667019027485,
+      "p95": 16.48752564102564
+    },
+    "core28": {
+      "median": 6.783485772357723,
+      "p95": 12.393147163120567
+    },
+    "mapper": {
+      "median": 2.7147113022113025,
+      "p95": 5.222570512820511
+    }
+  },
+  "samples": 640,
+  "units": "mean microseconds per tick within one episode, includes reset"
+}

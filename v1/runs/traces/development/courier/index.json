@@ -1,0 +1,47 @@
+{
+  "files": {
+    "00000.agent.json.gz": "a33362abb29205728efea7ff81a5ce04acede7ba1da3a6cc9db2aa2eab29a05e",
+    "00000.audit.json.gz": "94aa5bb3352bc35a8ecd129f6f38f9168d3ea78a54fa29304394d9fdcd28bd9f",
+    "00001.agent.json.gz": "158f25242309736789173aae1458dd8d917a71e18866d40f4daf1b936216323f",
+    "00001.audit.json.gz": "d8f122462da15023bd93bbed8dbc56239f701c9f45bf64dd393079174faa0280",
+    "00002.agent.json.gz": "7532d98e5ec7248074d56c537bc85f8f11c8593751f975d1d58c92d0838a4d1e",
+    "00002.audit.json.gz": "df0973588526502cd919f74b3154fa40f07c27a711f07311e313e1fe111dfa45",
+    "00003.agent.json.gz": "6f321273cb153818367b4932847b6277de02d748126cbc02a3c056686cb9575c",
+    "00003.audit.json.gz": "4290ee2cfb284d8e501d893618b7ebac1d9c4a38488db2ed2995240895fc68c6",
+    "00022.agent.json.gz": "4e1a04cfa8c34b8f26eee5e987b98918c99de34471a7a14a641bad3016880386",
+    "00022.audit.json.gz": "472a191b78d979ffb38674b658f335a6b89fa30d9ab75d1161f2f4da98686704",
+    "00032.agent.json.gz": "5d33f15b449fc6c19c3b7ecada58651fb5c90d51a79132047204f164f19a348d",
+    "00032.audit.json.gz": "637d798bfa120f6a0ec9d7709e13a22cff6edd34522a9dc9f3e7f6941e745ed5",
+    "00046.agent.json.gz": "8e7df821c9bf52d90465a034da63f7147c426f6b11b23a4979b2dce03932263d",
+    "00046.audit.json.gz": "596b9e1e7d1bdc25b23affb43a00ded63cbf8e47933162f44c25390be060f6bc",
+    "00059.agent.json.gz": "10b7421b795f22b4ca94fe83a0fc86ecb95eb7a2fbefcb514023dc27af4e0bee",
+    "00059.audit.json.gz": "5f7b4f6f0a3de79d1028445a299ba089dc517148358f32d011c0e70cfd5af129",
+    "00086.agent.json.gz": "edf61733b3867c0aaf51dd70ff7a351e62f426b4d3c408080ac5893c9760d66c",
+    "00086.audit.json.gz": "e2fc04b268ea9d6efc7049f313541ea7eed40795bde23c8e49f259e13211e1c9"
+  },
+  "first_failures": {
+    "delay": 59,
+    "false_wall": 59,
+    "flicker": 59,
+    "healthy": 46,
+    "mid_swap": 59,
+    "missing": 59,
+    "persistent": 2,
+    "random": 2,
+    "scene": 2,
+    "stale_healthy": 2,
+    "structured": 32
+  },
+  "first_outcomes": {
+    "healthy_complete_loss": 46,
+    "healthy_complete_win": 3,
+    "ordinary_abstain_loss": 2,
+    "ordinary_complete_loss": 22,
+    "ordinary_complete_win": 0,
+    "row_abstain_loss": 32,
+    "row_complete_loss": 86,
+    "row_complete_win": 1
+  },
+  "order": "APEX N E S W",
+  "profile": "development"
+}

@@ -1,0 +1,344 @@
+test_main (test_research.Audit.test_main) ... ok
+test_stress (test_research.Audit.test_stress) ... ok
+test_two_row_symmetry (test_research.Audit.test_two_row_symmetry) ... ok
+test_conflict (test_research.Geometry.test_conflict) ... ok
+test_identity (test_research.Geometry.test_identity) ... ok
+test_indistinguishable_motion (test_research.Geometry.test_indistinguishable_motion) ... ok
+test_one_axis_only (test_research.Geometry.test_one_axis_only) ... ok
+test_packet (test_research.Geometry.test_packet) ... ok
+test_translated_views (test_research.Geometry.test_translated_views) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.323s
+
+OK
+{
+  "scope": "exploratory, one frozen checkpoint per task, static walls, five fixed inversions",
+  "n": 256,
+  "python": "3.12.10",
+  "numpy": "2.3.5",
+  "donor": {
+    "passive": {
+      "wins": 166,
+      "calibrated": 179,
+      "overrides": 0,
+      "steps": 7434
+    },
+    "fixed": {
+      "wins": 199,
+      "calibrated": 221,
+      "overrides": 377,
+      "steps": 6875
+    },
+    "seek": {
+      "wins": 184,
+      "calibrated": 198,
+      "overrides": 123,
+      "steps": 7015
+    }
+  },
+  "recipient_wins": {
+    "clean": 167,
+    "raw": 28,
+    "self": 136,
+    "wrong": 51,
+    "passive": 152,
+    "fixed": 162,
+    "seek": 158
+  },
+  "combined_wins": {
+    "passive": 318,
+    "fixed": 361,
+    "seek": 342,
+    "no_message": 302
+  },
+  "comparisons": {
+    "target_self_minus_raw": {
+      "delta_pp": 42.1875,
+      "bootstrap_95_pp": [
+        35.546875,
+        48.828125
+      ],
+      "wins": 115,
+      "losses": 7,
+      "ties": 134
+    },
+    "target_passive_minus_self": {
+      "delta_pp": 6.25,
+      "bootstrap_95_pp": [
+        1.171875,
+        11.328125
+      ],
+      "wins": 31,
+      "losses": 15,
+      "ties": 210
+    },
+    "target_seek_minus_passive": {
+      "delta_pp": 2.34375,
+      "bootstrap_95_pp": [
+        0.78125,
+        4.296875
+      ],
+      "wins": 6,
+      "losses": 0,
+      "ties": 250
+    },
+    "joint_seek_minus_passive": {
+      "delta_pp": 4.6875,
+      "bootstrap_95_pp": [
+        2.734375,
+        7.03125
+      ],
+      "wins": 19,
+      "losses": 0,
+      "ties": 237
+    },
+    "joint_fixed_minus_passive": {
+      "delta_pp": 8.3984375,
+      "bootstrap_95_pp": [
+        5.2734375,
+        11.71875
+      ],
+      "wins": 41,
+      "losses": 6,
+      "ties": 209
+    }
+  },
+  "csv_sha256": "94bc6445bb5e6d86a42ed743767790d9d5c6179726d7fbbad820f076e1cc7834"
+}
+
+evidence reproduced 94bc6445bb5e6d86a42ed743767790d9d5c6179726d7fbbad820f076e1cc7834
+{
+  "scope": "preliminary paired stress test, matched centre bit, fixed east/south donor",
+  "python": "3.12.10",
+  "numpy": "2.3.5",
+  "n": 256,
+  "donor_calibrated": 233,
+  "donor_wins": 215,
+  "same": {
+    "wins": {
+      "self": 148,
+      "self_L": 165,
+      "trust": 185,
+      "revoke": 185,
+      "verify": 162
+    },
+    "comparisons": {
+      "trust_minus_self": {
+        "delta_pp": 14.453125,
+        "bootstrap_95_pp": [
+          8.984375,
+          19.921875
+        ],
+        "wins": 47,
+        "losses": 10,
+        "ties": 199
+      },
+      "revoke_minus_self": {
+        "delta_pp": 14.453125,
+        "bootstrap_95_pp": [
+          8.984375,
+          19.921875
+        ],
+        "wins": 47,
+        "losses": 10,
+        "ties": 199
+      },
+      "verify_minus_self": {
+        "delta_pp": 5.46875,
+        "bootstrap_95_pp": [
+          1.171875,
+          9.765625
+        ],
+        "wins": 24,
+        "losses": 10,
+        "ties": 222
+      },
+      "revoke_minus_trust": {
+        "delta_pp": 0.0,
+        "bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "ties": 256
+      },
+      "revoke_minus_self_L": {
+        "delta_pp": 7.8125,
+        "bootstrap_95_pp": [
+          2.34375,
+          13.671875
+        ],
+        "wins": 38,
+        "losses": 18,
+        "ties": 200
+      }
+    },
+    "trust_used_count": 233,
+    "trust_reject_count": 0,
+    "revoke_used_count": 233,
+    "revoke_reject_count": 0,
+    "verify_used_count": 218,
+    "verify_reject_count": 0
+  },
+  "changed": {
+    "wins": {
+      "self": 153,
+      "self_L": 172,
+      "trust": 32,
+      "revoke": 146,
+      "verify": 153
+    },
+    "comparisons": {
+      "trust_minus_self": {
+        "delta_pp": -47.265625,
+        "bootstrap_95_pp": [
+          -53.515625,
+          -41.015625
+        ],
+        "wins": 2,
+        "losses": 123,
+        "ties": 131
+      },
+      "revoke_minus_self": {
+        "delta_pp": -2.734375,
+        "bootstrap_95_pp": [
+          -6.25,
+          0.78125
+        ],
+        "wins": 7,
+        "losses": 14,
+        "ties": 235
+      },
+      "verify_minus_self": {
+        "delta_pp": 0.0,
+        "bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "ties": 256
+      },
+      "revoke_minus_trust": {
+        "delta_pp": 44.53125,
+        "bootstrap_95_pp": [
+          38.28125,
+          50.78125
+        ],
+        "wins": 116,
+        "losses": 2,
+        "ties": 138
+      },
+      "revoke_minus_self_L": {
+        "delta_pp": -10.15625,
+        "bootstrap_95_pp": [
+          -15.625,
+          -4.6875
+        ],
+        "wins": 16,
+        "losses": 42,
+        "ties": 198
+      }
+    },
+    "trust_used_count": 233,
+    "trust_reject_count": 0,
+    "revoke_used_count": 233,
+    "revoke_reject_count": 216,
+    "verify_used_count": 0,
+    "verify_reject_count": 227
+  },
+  "csv_sha256": "8d09cf38107217ee80d134b104b4758fe8bded844047f59809b087ec3b82b79e"
+}
+
+stress reproduced 8d09cf38107217ee80d134b104b4758fe8bded844047f59809b087ec3b82b79e
+{
+  "n": 256,
+  "status": "post-hoc, same follow-up layouts, no fresh confirmation",
+  "same": {
+    "wins": 164,
+    "local_L": 165,
+    "accepted": 167,
+    "gained": 12,
+    "lost": 13,
+    "tied": 231,
+    "delta_pp": -0.390625
+  },
+  "changed": {
+    "wins": 172,
+    "local_L": 172,
+    "accepted": 0,
+    "gained": 0,
+    "lost": 0,
+    "tied": 256,
+    "delta_pp": 0.0
+  },
+  "row_alias": {
+    "wins": 54,
+    "local_L": 156,
+    "accepted": 167,
+    "gained": 1,
+    "lost": 103,
+    "tied": 152,
+    "delta_pp": -39.84375
+  },
+  "source_sha256": "8d09cf38107217ee80d134b104b4758fe8bded844047f59809b087ec3b82b79e",
+  "csv_sha256": "0e7c210a646234c5715d77aa18e396ca4dfcacf30814c687315102ee306c26e0"
+}
+
+bridge reproduced 0e7c210a646234c5715d77aa18e396ca4dfcacf30814c687315102ee306c26e0
+{
+  "n": 256,
+  "scope": "post-hoc two-row overlap ambiguity challenge",
+  "donor_wins": 224,
+  "valid_packets": 245,
+  "same": {
+    "self_L": {
+      "win": 167,
+      "used": 0
+    },
+    "trust": {
+      "win": 176,
+      "used": 245
+    },
+    "revoke": {
+      "win": 176,
+      "used": 245
+    },
+    "verify": {
+      "win": 169,
+      "used": 233
+    },
+    "bridge": {
+      "win": 172,
+      "used": 189
+    }
+  },
+  "changed": {
+    "self_L": {
+      "win": 170,
+      "used": 0
+    },
+    "trust": {
+      "win": 13,
+      "used": 245
+    },
+    "revoke": {
+      "win": 129,
+      "used": 245
+    },
+    "verify": {
+      "win": 142,
+      "used": 104
+    },
+    "bridge": {
+      "win": 44,
+      "used": 189
+    }
+  },
+  "csv_sha256": "34cffaf91a63d0a593feadac17b401f2497d1be7443a6aed0b5ede90e55f0c01"
+}
+
+twins reproduced 34cffaf91a63d0a593feadac17b401f2497d1be7443a6aed0b5ede90e55f0c01
+All four CSV files reproduced exactly.

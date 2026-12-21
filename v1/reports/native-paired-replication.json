@@ -1,0 +1,98 @@
+{
+  "config": "56ffc33a4782a882f2901c86818dcbaffb4498694e3d8ac504e0590de1930c0f",
+  "counts": {
+    "benefit_episodes": 3721,
+    "benefit_ticks": 161910,
+    "calls": 176514,
+    "malformed_fallback": 9,
+    "mapper_episodes": 3712,
+    "mapper_ticks": 161597,
+    "packet_use_ticks": 14604,
+    "probes": 526,
+    "rejections": 2109,
+    "sender_packets": 1536,
+    "sender_ticks": 38130,
+    "snapshots": 7433,
+    "ticks": 323507,
+    "wins": 5403
+  },
+  "from_utc": "2026-12-21T15:07:38+00:00",
+  "full_groups": 1536,
+  "last_wall_seconds": 200.625,
+  "maxima": {
+    "arm64": {
+      "hidden_abs": 6.735324859619141e-06,
+      "logits_abs": 1.33514404296875e-05
+    },
+    "x64": {
+      "hidden_abs": 2.9206275939941406e-06,
+      "logits_abs": 8.58306884765625e-06
+    }
+  },
+  "passed": true,
+  "profile": "replication",
+  "segments": [
+    "21a8daaf599a03e99dc1152c4d107af126940926989943f5819475a60ac8cece",
+    "bf5d9d7c5856303f8c227db7a0a2cb0f17b1fe53886feb98772e13408bdd1097",
+    "465a9e925b5b25a1598d8a1de403317c43e993abc7303f0b6654cadb0e85aaa2",
+    "fa828f2847d0053c19fe5c7deb196cac928993fbd4cb6ce4652c2f87e796e07a",
+    "9df9385599b06f68fceca14be345ed09f9acbf266dc00f12e38f4d9ed0d7feff",
+    "3a37f5e871c3b4c92534b7394d39e1c7c946357e95ea825366132bccb43fb355",
+    "ec87794dc09ce33b8ea639bc998f9212419f33a21d341d6551c2e0d00741c8fe",
+    "d0fdfbfbe964511b9657471ecdc15e13a18dade8fdffc0c219d5c6a96b443420",
+    "7cfb80823a8f1b51d03443a75b215fdfd321d5db72c6ff372377ba2109cd500c",
+    "605f751fa5eabb612f1ce9c710bc4cc2533cb2b60f7c6eeb5a26b6894e4bffa6",
+    "929eecf7c4b1d97feaf6e5f248e7d404866e890ddbbc0ddc35a39c2c99b75f87",
+    "255285d68fa7bd0b9428d5aede9f34e523beb87597cf136622ac210e85d61f05",
+    "ab5d70151ba794518cd40a9b45e28bb0d032635f7e9134ad70370160bd074945",
+    "b34e423b4d5721537f2f4e252e1cf5094400b36cb5f69b856b51b8de87f48139",
+    "02847a50342072b748d30ecd9ef76df5f66f1ebed33f87781a662af46a769e55",
+    "3e9ed8e7b6d22f94f36252907da540532da04655f51a276fdf7d263e0a59b305",
+    "fcc5ffc5a1debb25243663f50d5f26bfb88b5cef593942703ecab977591b4beb",
+    "e0574d51202a2b5ace6745bcfa6af611cf44a3bcc453583a811039e8f392caff",
+    "73d58c85cc9b917afeeed3f5b0e960ebf82699598de1c4da4ba11e1db6ba295f",
+    "17ee32fb2946e8c0c03cd2150094e3ef8d2935b8a0b6cecd4dcbda5e2afe5092",
+    "1a8eea833edf47bcd0dc541dc8554469c6d7169e83eeb7fc263cc9fb5fb9ea69",
+    "9d4bbb8314725cede5ff19608fbd51a65654e60ca040766065638b33c79dd954",
+    "f5d1a25338665553517c06c18c3306c99537b427f002fd7b3022243191f9ade0",
+    "c5e2109f31f84e4d4e9ed6ce50d14fd3170f844bffeb17e0414a2fbde97b7a56"
+  ],
+  "source": {
+    "native/bench.c": "a6d5aa53765b4b902ba87120a9a8d401d6a17a37110fc4c8977abf7fb0b7cc10",
+    "native/parallax.c": "a54dfaaf34c97d8acc5c63bf437e40103963b2f7c2b7ec5e257f49a00cab8893",
+    "native/parallax.h": "d4060e40b18450eac93d0086a82f198c9043b0e30527e401300fa490a46a81d8",
+    "native/tolerances.json": "57910c5c1ede1f40d1fa52fc7b9b59c9528bb5b359404299b5e9190207d327ab",
+    "native/windows_probe.c": "66055b78b5450a25b57ed4afbe277c8944683967b4bf934b9588aa1f9e08aeb7",
+    "parallax/arm64_build.py": "fd77bd1f66bb691a8048a3a442cf6ff5bf539ab1f1fa8801fe04f64da622bba1",
+    "parallax/native_build.py": "a34b6a0adbba17bd46943435a1586748cadec015ab1d622cc6d65f5017616497",
+    "parallax/native_check.py": "a575e5f25c40c2808f6a8d913594223db7601dedd1fffe3886d7cf82473d6b54",
+    "parallax/native_sweep.py": "4e4379310198c775ae72192c2c598ae9d213c37fc1b8287ad2fa58e76485e579"
+  },
+  "tolerances": {
+    "clock": "perf_counter_ns per native replay batch, fixed factual inputs, includes reset and all online work, excludes observation generation and scoring",
+    "declared": "before the first native build",
+    "exact": [
+      "wire bytes",
+      "validity",
+      "evidence",
+      "eligibility",
+      "rejection",
+      "probe debit",
+      "selected command",
+      "proposed commands",
+      "reason",
+      "stationary and moving outcomes",
+      "terminal summary",
+      "restored states"
+    ],
+    "hidden_abs": 0.0005,
+    "latency_repetitions": 5,
+    "logits_abs": 0.002,
+    "sample_episodes": 128,
+    "scope": "Physical pilots, first 512 development groups, plus held-out samples after audit. No adjusted tolerances on failures.",
+    "warmup_episodes": 12
+  },
+  "until_utc": "2026-12-21T15:10:54+00:00",
+  "worker_seconds": 195.67199999997683,
+  "workers_last": 1
+}

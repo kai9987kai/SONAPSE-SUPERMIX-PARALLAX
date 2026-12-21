@@ -1,0 +1,38 @@
+{
+  "arm64": "de7236938a2deafa309bfb08fe18826bbb0e1d7405f9e1a4248b6141de92eb3b",
+  "chunk": 64,
+  "cohort": "a25f61416958438be77d6b2f56a44a49844dbd4cf28221a44969bfe89f212f24",
+  "donors": "68c90adced9aae79d1f64edd5684529a381b15ccb16355828fc9d64ce82d2ab9",
+  "engine": {
+    "native/bench.c": "a6d5aa53765b4b902ba87120a9a8d401d6a17a37110fc4c8977abf7fb0b7cc10",
+    "native/parallax.c": "a54dfaaf34c97d8acc5c63bf437e40103963b2f7c2b7ec5e257f49a00cab8893",
+    "native/parallax.h": "d4060e40b18450eac93d0086a82f198c9043b0e30527e401300fa490a46a81d8",
+    "native/tolerances.json": "57910c5c1ede1f40d1fa52fc7b9b59c9528bb5b359404299b5e9190207d327ab",
+    "native/windows_probe.c": "66055b78b5450a25b57ed4afbe277c8944683967b4bf934b9588aa1f9e08aeb7",
+    "parallax/arm64_build.py": "fd77bd1f66bb691a8048a3a442cf6ff5bf539ab1f1fa8801fe04f64da622bba1",
+    "parallax/native_build.py": "a34b6a0adbba17bd46943435a1586748cadec015ab1d622cc6d65f5017616497",
+    "parallax/native_check.py": "a575e5f25c40c2808f6a8d913594223db7601dedd1fffe3886d7cf82473d6b54",
+    "parallax/native_sweep.py": "4e4379310198c775ae72192c2c598ae9d213c37fc1b8287ad2fa58e76485e579"
+  },
+  "environment": {
+    "blas": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+    "numpy": "2.3.5",
+    "platform": "Windows-11-10.0.28120-SP0",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "groups": 512,
+  "inputs": "41dbe56c503f89571a7d1055f14707bed813aeb93bd54826618a28efdd071548",
+  "methods": [
+    "mapper",
+    "benefit"
+  ],
+  "profile": "development",
+  "shards": 8,
+  "x64": "bca0362adf37310fba8434d2ee9d965d30106e94e19e3c72b7d829f69455a2fe"
+}

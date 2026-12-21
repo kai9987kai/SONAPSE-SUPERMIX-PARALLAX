@@ -1,0 +1,102 @@
+{
+  "binary_bytes": 11776,
+  "binary_sha256": "bca0362adf37310fba8434d2ee9d965d30106e94e19e3c72b7d829f69455a2fe",
+  "commands": [
+    [
+      "C:\\Program Files\\LLVM\\bin\\llvm-dlltool.exe",
+      "-m",
+      "i386:x86-64",
+      "-d",
+      "ucrtbase.def",
+      "-l",
+      "ucrtbase.lib"
+    ],
+    [
+      "C:\\Program Files\\LLVM\\bin\\clang.exe",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-O2",
+      "-ffp-contract=off",
+      "-fstack-usage",
+      "--target=x86_64-pc-windows-msvc",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-stack-protector",
+      "-DPX_FREESTANDING",
+      "-c",
+      "../native/parallax.c",
+      "-o",
+      "parallax0.obj"
+    ],
+    [
+      "C:\\Program Files\\LLVM\\bin\\lld-link.exe",
+      "/dll",
+      "/machine:x64",
+      "/noentry",
+      "/nodefaultlib",
+      "/timestamp:0",
+      "/out:parallax.dll",
+      "parallax0.obj",
+      "ucrtbase.lib"
+    ],
+    [
+      "C:\\Program Files\\LLVM\\bin\\llvm-size.exe",
+      "-A",
+      "parallax.dll"
+    ],
+    [
+      "C:\\Program Files\\LLVM\\bin\\clang.exe",
+      "--version"
+    ]
+  ],
+  "compiler": "clang version 23.1.6 (https://github.com/llvm/llvm-project 5b10d2d74929eae78912771222c9855af97496f4)",
+  "flags": [
+    "-std=c99",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-Werror",
+    "-O2",
+    "-ffp-contract=off",
+    "-fstack-usage",
+    "--target=x86_64-pc-windows-msvc",
+    "-ffreestanding",
+    "-fno-builtin",
+    "-fno-stack-protector",
+    "-DPX_FREESTANDING"
+  ],
+  "sections": {
+    ".data": 0,
+    ".rdata": 689,
+    ".text": 9414
+  },
+  "source": {
+    "parallax.c": "a54dfaaf34c97d8acc5c63bf437e40103963b2f7c2b7ec5e257f49a00cab8893",
+    "parallax.h": "d4060e40b18450eac93d0086a82f198c9043b0e30527e401300fa490a46a81d8"
+  },
+  "stack": {
+    "forward": 200,
+    "half": 0,
+    "linear_input": 56,
+    "local_mask": 96,
+    "matrix": 48,
+    "px_copy": 0,
+    "px_decode": 0,
+    "px_encode": 0,
+    "px_finish": 0,
+    "px_init": 56,
+    "px_observe": 56,
+    "px_replay": 152,
+    "px_reset": 72,
+    "px_sender_init": 40,
+    "px_size": 0,
+    "px_step": 168,
+    "px_unpack": 72,
+    "recurrent": 88,
+    "select_move": 136,
+    "update": 56
+  }
+}

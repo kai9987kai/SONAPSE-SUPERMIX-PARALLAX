@@ -1,0 +1,80 @@
+{
+  "erasure": {
+    "confirm": {
+      "groups": 1024,
+      "report": "b7ddb8376da058fe393b6c16124c8853dd685b9be8667a2ec4c168026b39538d",
+      "rows": 4096
+    },
+    "development": {
+      "groups": 64,
+      "report": "bd8988136164f289be4c5d179f42841624f866509f8be8795557f16c95941fe9",
+      "rows": 256
+    },
+    "replication": {
+      "groups": 128,
+      "report": "ad89608f687a0c91222ba74809dc298bd02887c0d2aa88516231b8ae6afc89ac",
+      "rows": 512
+    }
+  },
+  "exchange": {
+    "action_differences_from_buy_conflict": {
+      "benefit": 0,
+      "linear": 0,
+      "refit": 0
+    },
+    "counts": {
+      "conflict_queries": 5577,
+      "deliveries_rescored": 204800,
+      "different_held_out_twins": 15414,
+      "enumerated_packets": 20480,
+      "free_twin_checks": 40960,
+      "held_out_decisions": 20480,
+      "navigation_pairs": 10240
+    },
+    "report": "e9a6e4f63d94e12acedcc57d406fa8ebc366e8b5e9e7173ef3e5b61a0df00720",
+    "separate": "Recomputed free maximization and sum, mirror, purchase, time cost and dispatch outcomes",
+    "shared": "AXF1 seed 211 classifiers and official data loaders"
+  },
+  "lock": "348c46129174a52f266da918e1d50db5d66addf21f2063caf95492d46d8699a1",
+  "messages": {
+    "complete_packets": 1446,
+    "counts": {
+      "identical_empty_fallback": 7424,
+      "identical_short_paths": 7424,
+      "replication_identical": 3712,
+      "rows": 51968
+    },
+    "derived_short_packets": 764,
+    "groups": 1536,
+    "regime_cells": 165,
+    "report": "c7601498fdeac4b37bef60d3987e0ee54a77c5664b9a643acb63a2135e3bb56a"
+  },
+  "numpy": "2.3.5",
+  "program": "32d5df0605fbab2b3e9dde07f09c4495a35a5c21573d5613d5fc077ba9d1ca49",
+  "reader": "2826b189f8ddbff601b54ef0935f64ddf9f2f6a98e5eaa2bb4c3dda285e39c6b",
+  "reverse": {
+    "conditions": {
+      "healthy": 128,
+      "persistent": 512,
+      "random": 512,
+      "structured": 320
+    },
+    "device_or_healthy_units": 720,
+    "disjoint_layouts": 1920,
+    "donor_counts": {
+      "blocked_probes": 471,
+      "calls": 45348,
+      "complete": 892,
+      "complete_on_failure": 314,
+      "n": 960,
+      "overrides": 1450,
+      "probes": 1920,
+      "wins": 578
+    },
+    "groups": 960,
+    "receiver_rows": 13248,
+    "report": "2897122609d50e589c3024db1ce108b8fe992bc21945daeab843f0799923accf"
+  },
+  "schema": "parallax/exploratory-recount-v1",
+  "study_modules_imported": 0
+}

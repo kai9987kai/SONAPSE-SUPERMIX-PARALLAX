@@ -1,0 +1,56 @@
+{
+  "clock": "QueryPerformanceCounter in native ARM64 process",
+  "diff_vs_core": {
+    "median_us": 1.5,
+    "p95_us": 6.800000000000001
+  },
+  "diff_vs_mapper": {
+    "median_us": 5.2,
+    "p95_us": 10.500000000000002
+  },
+  "episodes": 128,
+  "footprint": {
+    "additional_learned": 0,
+    "additional_mutable": 688,
+    "code_bytes": 8356,
+    "core_state_and_outputs_subtracted": 240,
+    "diagnostics": 52,
+    "estimated_budget_pass": true,
+    "evidence": 40,
+    "expanded_core": 29024,
+    "explicit_luts": 12,
+    "heap": 0,
+    "input": 220,
+    "packed_core": 4888,
+    "peak_application_stack": 256,
+    "ram_with_expanded_weights": 30172,
+    "read_only_section": 705,
+    "receiver": 388,
+    "scope": "AArch64 Windows. Static object frames including compiler saves. Excludes imported CRT internals, OS, test transport and profiler.",
+    "scratch": 228,
+    "sender": 44,
+    "static_mutable": 0,
+    "wire": 4
+  },
+  "method": "Rotate three methods within each factual tick. Identical observation and command prefix. Clock surrounds px_step, excluding setup, model expansion, I/O and scoring.",
+  "methods": {
+    "benefit": {
+      "median_us": 6.800000000000001,
+      "p95_us": 12.100000000000001
+    },
+    "core28": {
+      "median_us": 5.300000000000001,
+      "p95_us": 6.800000000000001
+    },
+    "mapper": {
+      "median_us": 1.7000000000000002,
+      "p95_us": 2.6
+    }
+  },
+  "raw": "9e764e88794792a1ed1bbb27c5365e7130b7a013af521cb955f07b25df3dfa47",
+  "repeats": 5,
+  "samples_per_method": 25470,
+  "tested_exe": "de7236938a2deafa309bfb08fe18826bbb0e1d7405f9e1a4248b6141de92eb3b",
+  "ticks_per_second": 10000000,
+  "warmup": 12
+}

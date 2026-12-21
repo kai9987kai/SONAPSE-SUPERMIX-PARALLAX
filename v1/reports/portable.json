@@ -1,0 +1,192 @@
+{
+  "checks": [
+    {
+      "binary": "4d191cb4d5182188d97bfabede87fe78925427f53af27f39fcfb96173275712e",
+      "build": [
+        [
+          "clang",
+          "--version"
+        ],
+        [
+          "clang",
+          "-std=c99",
+          "-Wall",
+          "-Wextra",
+          "-Wpedantic",
+          "-Werror",
+          "-O2",
+          "-ffp-contract=off",
+          "--target=x86_64-pc-windows-msvc",
+          "-ffreestanding",
+          "-DPX_FREESTANDING",
+          "-fno-builtin",
+          "-fno-stack-protector",
+          "-fsanitize=undefined,bounds",
+          "-fsanitize-trap=all",
+          "-c",
+          "../parallax.c",
+          "-o",
+          "parallax.obj"
+        ],
+        [
+          "clang",
+          "-std=c99",
+          "-Wall",
+          "-Wextra",
+          "-Wpedantic",
+          "-Werror",
+          "-O2",
+          "-ffp-contract=off",
+          "--target=x86_64-pc-windows-msvc",
+          "-ffreestanding",
+          "-DPX_FREESTANDING",
+          "-fno-builtin",
+          "-fno-stack-protector",
+          "-fsanitize=undefined,bounds",
+          "-fsanitize-trap=all",
+          "-c",
+          "replay.c",
+          "-o",
+          "replay.obj"
+        ],
+        [
+          "llvm-dlltool",
+          "-m",
+          "i386:x86-64",
+          "-d",
+          "ucrtbase.def",
+          "-l",
+          "ucrtbase.lib"
+        ],
+        [
+          "llvm-dlltool",
+          "-m",
+          "i386:x86-64",
+          "-d",
+          "kernel32.def",
+          "-l",
+          "kernel32.lib"
+        ],
+        [
+          "lld-link",
+          "/machine:x64",
+          "/entry:px_entry",
+          "/nodefaultlib",
+          "/timestamp:0",
+          "/subsystem:console",
+          "/out:replay.exe",
+          "parallax.obj",
+          "replay.obj",
+          "ucrtbase.lib",
+          "kernel32.lib"
+        ]
+      ],
+      "compiler": "clang version 23.1.6 (https://github.com/llvm/llvm-project 5b10d2d74929eae78912771222c9855af97496f4)",
+      "exit_codes": {
+        "changed_command": 27,
+        "trailing": 21,
+        "truncated": 21,
+        "unaltered": 0,
+        "wrong_packet": 23
+      },
+      "target": "x64"
+    },
+    {
+      "binary": "0c480198f212c8c3913d987d13b752159a0182df60ca3769400c65390a3e4415",
+      "build": [
+        [
+          "clang",
+          "--version"
+        ],
+        [
+          "clang",
+          "-std=c99",
+          "-Wall",
+          "-Wextra",
+          "-Wpedantic",
+          "-Werror",
+          "-O2",
+          "-ffp-contract=off",
+          "--target=aarch64-pc-windows-msvc",
+          "-ffreestanding",
+          "-DPX_FREESTANDING",
+          "-fno-builtin",
+          "-fno-stack-protector",
+          "-fsanitize=undefined,bounds",
+          "-fsanitize-trap=all",
+          "-c",
+          "../parallax.c",
+          "-o",
+          "parallax.obj"
+        ],
+        [
+          "clang",
+          "-std=c99",
+          "-Wall",
+          "-Wextra",
+          "-Wpedantic",
+          "-Werror",
+          "-O2",
+          "-ffp-contract=off",
+          "--target=aarch64-pc-windows-msvc",
+          "-ffreestanding",
+          "-DPX_FREESTANDING",
+          "-fno-builtin",
+          "-fno-stack-protector",
+          "-fsanitize=undefined,bounds",
+          "-fsanitize-trap=all",
+          "-c",
+          "replay.c",
+          "-o",
+          "replay.obj"
+        ],
+        [
+          "llvm-dlltool",
+          "-m",
+          "arm64",
+          "-d",
+          "ucrtbase.def",
+          "-l",
+          "ucrtbase.lib"
+        ],
+        [
+          "llvm-dlltool",
+          "-m",
+          "arm64",
+          "-d",
+          "kernel32.def",
+          "-l",
+          "kernel32.lib"
+        ],
+        [
+          "lld-link",
+          "/machine:arm64",
+          "/entry:px_entry",
+          "/nodefaultlib",
+          "/timestamp:0",
+          "/subsystem:console",
+          "/out:replay.exe",
+          "parallax.obj",
+          "replay.obj",
+          "ucrtbase.lib",
+          "kernel32.lib"
+        ]
+      ],
+      "compiler": "clang version 23.1.6 (https://github.com/llvm/llvm-project 5b10d2d74929eae78912771222c9855af97496f4)",
+      "exit_codes": {
+        "changed_command": 27,
+        "trailing": 21,
+        "truncated": 21,
+        "unaltered": 0,
+        "wrong_packet": 23
+      },
+      "target": "arm64"
+    }
+  ],
+  "ended": "2026-12-21T15:06:33+00:00",
+  "exceptions": [],
+  "index": "c895e7c2d6ffec293e3b1a95bed2696ff499835d90a8d974efdad79520196dd6",
+  "passed": true,
+  "schema": "parallax/portable-v1",
+  "started": "2026-12-21T15:06:27+00:00"
+}

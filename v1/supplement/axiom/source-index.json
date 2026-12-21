@@ -1,0 +1,306 @@
+[
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "e26481c3ae715aacc92cac51c04e3541bbc464d6",
+    "path": "LICENSE",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "2bb5ab26c4ecfdbca12153cc98da46ba56c846f926b767fb729898cf6e3131e0",
+    "size": 1074
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "bd06981aba36a48ce3d2af567358942a01219def",
+    "path": "configs/exchange.json",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "58392efc79578783db7581b52d827fd8d88bb88ebdc651bdf3385a2ba0536a3c",
+    "size": 380
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "00487c81920c7efe63b1d3b2029e3cfd76e659df",
+    "path": "axiom/__init__.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "4b58c9c033c86e53e2e7bfd99b106c6667fbc829c49df4240a0813c6e1242c9e",
+    "size": 63
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "bd8d0beb1375fc89eb2ee7a1f02e44378a74486f",
+    "path": "axiom/router/__init__.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "72f6f6c6139d914110c43667ae20ece7371e0d6b9b79db51e01f96f01e778413",
+    "size": 5912
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "f7957987707b08977dc521f89a0872f257792fdf",
+    "path": "axiom/router/exchange.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "9a15c3a813ac87576e064ed1bc01dadb3a553eb7faf33b7db27acf663fa65000",
+    "size": 6646
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "6263bb2e9c0ac4bc23c948bafc3e124b326e2422",
+    "path": "axiom/router/alignment.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "e59a1a3e8527e53392042dae1b806c828aa035671f2d7e1bfbcfd9b97b560ee9",
+    "size": 4065
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "fdaf7590779af39094d7272d4f23b65d90f5b3f6",
+    "path": "axiom/compiler/__init__.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "792e5cefac9d8322373809e6d54d47ea0f5c14f807d8fc3ad4dcdfb00bd3f063",
+    "size": 9408
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "10b8a938eef7aa8fae1c18c542038f9d393ac6aa",
+    "path": "axiom/compiler/probes.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "e74da879381d638ec947427e31617c472a51957f3d2e191b1aab251268a63503",
+    "size": 5980
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "5d9ca221d6566e975577dbb53eab0779a41d0d10",
+    "path": "axiom/connectome/__init__.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "19f34246aba43968a31a272b9d096d4c21d951f1e6f684bb1edec00a88fb511b",
+    "size": 3709
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "ba3de7f57f6ce7e9fce51a5ffcc72bc022160197",
+    "path": "axiom/connectome/courier.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "210f5fe3fa79a08bd96822982c5afbec244b266dd7e66774d7a29381cc4aa485",
+    "size": 6408
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "83f1113a4c6c5c2fd38b0fce0d3164e9de185337",
+    "path": "axiom/connectome/wiring.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "f7eec2045a33993dadebb3512743a947f4226981bd48e8e30b0d5aed9e38b555",
+    "size": 5363
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "3c4d6ce1400a44e867642131ab22f8d7207348cd",
+    "path": "axiom/memory/__init__.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "03b6862bd492cd87a2a4e16850b068216917dfbb21805636a49bbf243e6b5d26",
+    "size": 3293
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "9bf81ba4870157b74d9f80d89869c3f799b39c8a",
+    "path": "axiom/memory/faces.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "b2727c363809a49777c7cdf3b382f8af15c2cc796c0ca572d85e0f04872e2e6e",
+    "size": 7644
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "4fc8a7e948dbacaad5e181b5504e443469362ac6",
+    "path": "axiom/plasticity/__init__.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "76a13b2e6c167571510b3505d80a0cc3414111d456dd19dce70c4a53b46f9873",
+    "size": 1418
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "9c920522387d71a6fc0bf947e336d178e1bec449",
+    "path": "axiom/quantisation/__init__.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "b04500e68d503732132e57f054b57be81aa816b210279a4fcff092cf853b1902",
+    "size": 3197
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "491ee740a43bc89d00ae294eb56862e9901f2dfc",
+    "path": "axiom/quantisation/fixed.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "f52591d9e8d4cc40637c7957c92aad16f9dfdd60669a06a33202491599448490",
+    "size": 9293
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "c6e67b8c4ee558dbbbc6481d234ea6921335afec",
+    "path": "axiom/quantisation/courier.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "1e36655b1fe5525d36047214de365e9ed820218e4ab81101e07d6e12d1f65970",
+    "size": 4435
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "112f8d14fbc48d59a6c1fc52efec2d9737aa0e6f",
+    "path": "axiom/quantisation/glyph.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "a5197a145b9b016f796ff929dfd4521282a6870871dfbfc06db3b87e83c01916",
+    "size": 4194
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "7fa65771b1fa2fadba5f4227815b006e9914af49",
+    "path": "axiom/quantisation/speech.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "da41a4af4d11a0a9a9fadc684f804bdedf49240879d4d0cfc446b7734372cf5d",
+    "size": 3563
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "ddff4323c0893143857175929669246c6718e7f9",
+    "path": "axiom/learning/__init__.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "79e084a649a4570d6ce633a9eef0f145cf2c6f4722ef6ba6c09e6b7d74b8d700",
+    "size": 1397
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "140222d7b760ea3775e9bfa6597b92ff24c5f803",
+    "path": "axiom/learning/glyph.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "f0ff8997fca208cd172c83d93f108d0c5c9c8efdfaa0f9b3caf25dec60229e59",
+    "size": 2223
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "aff51a823065bcf75ef67c751b9cdf93a36af179",
+    "path": "axiom/learning/speech.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "b43ac9d5cd6efdd3cbd25937e33b8c57547d832ed496d7c710a0d56a0aae9603",
+    "size": 3630
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "a3243ff5bc60fda7f79bb75268ea95b47e7fca54",
+    "path": "axiom/auditing/__init__.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "53b6e1a19655994b7296ed7963ed41d185068e1092abeabf37d2032bfcf6be01",
+    "size": 5187
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "2f26c4338d2777517f5d98f6c426d3dadf390af6",
+    "path": "datasets/__init__.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "a2c8a37ede13e457f6c9ec02c01f7b6738729e4f89547117bb8b1efd30cd1f3d",
+    "size": 3760
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "dba72c3114b63889284d4c3c0237c2dac06ee206",
+    "path": "datasets/handwriting.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "1b2b4c40165e3fb8543e7b0049a33e822533a7813e78c97d395503258f748c4a",
+    "size": 6162
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "2a3c17baa499ec1fdc8910bb5aae5eb4e92b6d7c",
+    "path": "datasets/utterances.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "095be4081c22dd471efab460817f9832f7ebecd001b61660e990a399a73b7f52",
+    "size": 2952
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "63801b6a4b6e6e636e5d0c559b18e0115748abcd",
+    "path": "datasets/optdigits/README.md",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "17f79240cb2d5bc1186169f5e42ad238406f69dee0fb031bf9cd9c40d5e3ff21",
+    "size": 1355
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "188f5d214829554b61c9ac3ed529fca918f7c910",
+    "path": "datasets/optdigits/optdigits.tra",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "e1b683cc211604fe8fd8c4417e6a69f31380e0c61d4af22e93cc21e9257ffedd",
+    "size": 563639
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "d70c84c9916ddf9b8b9f220a9177a6fc119fada7",
+    "path": "datasets/optdigits/optdigits.tes",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "6ebb3d2fee246a4e99363262ddf8a00a3c41bee6014c373ed9d9216ba7f651b8",
+    "size": 264712
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "8c08acf10fa7d257a41c1a94d9d2613d43b3e4a4",
+    "path": "datasets/speech/README.md",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "e3b29ec2a48a606da0791d9a1e19e512a5764c9bd5714a4d47d80ddbeb6f1276",
+    "size": 2477
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "d83182e278a5b95e3096815d08d235a15e75ab81",
+    "path": "datasets/speech/provenance.json",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "6b596bee81d6f814bf2b36b47b483f8dc7294dca1dfe9827b7867911857a7eae",
+    "size": 922
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "c975f57c72c944b185c224b75bad0cc3d8223203",
+    "path": "datasets/speech/speech-8.npz",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "d0aa05e8bd71a9f3f194d84ade024caebb4f76e09a72872240d4f0a1fd092cd9",
+    "size": 3374805
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "f7af8c0121dfa94d49da6330d6eea462a1ad9b45",
+    "path": "environments/__init__.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "afe9df9a532985863e5a3df922a6679cbdd87a01825daefc1691e37bd69114f7",
+    "size": 4362
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "87b66b6b788147e1818df2dc806504c6296c0901",
+    "path": "environments/courier.py",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "7e7ed7af71efba56b4f7e2a5068a1e2ae7c6c0b4a695b1744ac668b250e77220",
+    "size": 5661
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "9ebde9db1277616cfb6b13d24db81461cdd262ff",
+    "path": "exports/AXIOM-FACES-0123/README.md",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "633edef07edab21c1adfb7c58aa7d42e89e1faf14e743f77f26ce1f0018978c5",
+    "size": 4663
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "4edefd35a53c7e0c33219ebd48eea5cd9f7ade0f",
+    "path": "exports/AXIOM-FACES-0123/model.axf",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "59a043d0ddd7460672be04f75974f0a6bf2e558b528acf193133e81b79dba48e",
+    "size": 4976
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "4f339480ea6b7d01ba359d15f79b5c69d9e17c2d",
+    "path": "exports/AXIOM-FACES-6789/README.md",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "58c550cb790599e29dde6bdb12120e7c96870d8e4ef6ad85f218c233a81a481e",
+    "size": 4663
+  },
+  {
+    "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+    "git_blob": "fd31e22db3bb07903e5192e1bbd1de9053059b8f",
+    "path": "exports/AXIOM-FACES-6789/model.axf",
+    "repo": "kai9987kai/SONAPSE-AXIOM",
+    "sha256": "46b18116815dda989638d5823678fdac90bcd049fe9bd1fed37838b32054d5ac",
+    "size": 4976
+  }
+]

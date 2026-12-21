@@ -1,0 +1,94 @@
+{
+  "scope": "exploratory, one frozen checkpoint per task, static walls, five fixed inversions",
+  "n": 256,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "donor": {
+    "passive": {
+      "wins": 166,
+      "calibrated": 179,
+      "overrides": 0,
+      "steps": 7434
+    },
+    "fixed": {
+      "wins": 199,
+      "calibrated": 221,
+      "overrides": 377,
+      "steps": 6875
+    },
+    "seek": {
+      "wins": 184,
+      "calibrated": 198,
+      "overrides": 123,
+      "steps": 7015
+    }
+  },
+  "recipient_wins": {
+    "clean": 167,
+    "raw": 28,
+    "self": 136,
+    "wrong": 51,
+    "passive": 152,
+    "fixed": 162,
+    "seek": 158
+  },
+  "combined_wins": {
+    "passive": 318,
+    "fixed": 361,
+    "seek": 342,
+    "no_message": 302
+  },
+  "comparisons": {
+    "target_self_minus_raw": {
+      "delta_pp": 42.1875,
+      "bootstrap_95_pp": [
+        35.546875,
+        48.828125
+      ],
+      "wins": 115,
+      "losses": 7,
+      "ties": 134
+    },
+    "target_passive_minus_self": {
+      "delta_pp": 6.25,
+      "bootstrap_95_pp": [
+        1.171875,
+        11.328125
+      ],
+      "wins": 31,
+      "losses": 15,
+      "ties": 210
+    },
+    "target_seek_minus_passive": {
+      "delta_pp": 2.34375,
+      "bootstrap_95_pp": [
+        0.78125,
+        4.296875
+      ],
+      "wins": 6,
+      "losses": 0,
+      "ties": 250
+    },
+    "joint_seek_minus_passive": {
+      "delta_pp": 4.6875,
+      "bootstrap_95_pp": [
+        2.734375,
+        7.03125
+      ],
+      "wins": 19,
+      "losses": 0,
+      "ties": 237
+    },
+    "joint_fixed_minus_passive": {
+      "delta_pp": 8.3984375,
+      "bootstrap_95_pp": [
+        5.2734375,
+        11.71875
+      ],
+      "wins": 41,
+      "losses": 6,
+      "ties": 209
+    }
+  },
+  "csv_sha256": "94bc6445bb5e6d86a42ed743767790d9d5c6179726d7fbbad820f076e1cc7834"
+}

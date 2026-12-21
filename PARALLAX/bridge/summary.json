@@ -1,0 +1,33 @@
+{
+  "n": 256,
+  "status": "post-hoc, same follow-up layouts, no fresh confirmation",
+  "same": {
+    "wins": 164,
+    "local_L": 165,
+    "accepted": 167,
+    "gained": 12,
+    "lost": 13,
+    "tied": 231,
+    "delta_pp": -0.390625
+  },
+  "changed": {
+    "wins": 172,
+    "local_L": 172,
+    "accepted": 0,
+    "gained": 0,
+    "lost": 0,
+    "tied": 256,
+    "delta_pp": 0.0
+  },
+  "row_alias": {
+    "wins": 54,
+    "local_L": 156,
+    "accepted": 167,
+    "gained": 1,
+    "lost": 103,
+    "tied": 152,
+    "delta_pp": -39.84375
+  },
+  "source_sha256": "8d09cf38107217ee80d134b104b4758fe8bded844047f59809b087ec3b82b79e",
+  "csv_sha256": "0e7c210a646234c5715d77aa18e396ca4dfcacf30814c687315102ee306c26e0"
+}

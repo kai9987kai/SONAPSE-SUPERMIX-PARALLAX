@@ -1,0 +1,105 @@
+{
+  "checks": 38,
+  "outcomes": [
+    {
+      "blocked": 57,
+      "method": "same_self_L",
+      "overrides": 2,
+      "pickups": 0,
+      "rejected_at": -1,
+      "steps": 60,
+      "used": 0,
+      "win": 0
+    },
+    {
+      "blocked": 0,
+      "method": "same_trust",
+      "overrides": 0,
+      "pickups": 5,
+      "rejected_at": -1,
+      "steps": 33,
+      "used": 1,
+      "win": 1
+    },
+    {
+      "blocked": 0,
+      "method": "same_revoke",
+      "overrides": 0,
+      "pickups": 5,
+      "rejected_at": -1,
+      "steps": 33,
+      "used": 1,
+      "win": 1
+    },
+    {
+      "blocked": 0,
+      "method": "same_verify",
+      "overrides": 0,
+      "pickups": 5,
+      "rejected_at": -1,
+      "steps": 39,
+      "used": 1,
+      "win": 1
+    },
+    {
+      "blocked": 0,
+      "method": "same_bridge",
+      "overrides": 1,
+      "pickups": 5,
+      "rejected_at": -1,
+      "steps": 45,
+      "used": 1,
+      "win": 1
+    },
+    {
+      "blocked": 1,
+      "method": "changed_self_L",
+      "overrides": 2,
+      "pickups": 5,
+      "rejected_at": -1,
+      "steps": 42,
+      "used": 0,
+      "win": 1
+    },
+    {
+      "blocked": 59,
+      "method": "changed_trust",
+      "overrides": 0,
+      "pickups": 0,
+      "rejected_at": -1,
+      "steps": 60,
+      "used": 1,
+      "win": 0
+    },
+    {
+      "blocked": 59,
+      "method": "changed_revoke",
+      "overrides": 0,
+      "pickups": 0,
+      "rejected_at": -1,
+      "steps": 60,
+      "used": 1,
+      "win": 0
+    },
+    {
+      "blocked": 0,
+      "method": "changed_verify",
+      "overrides": 0,
+      "pickups": 5,
+      "rejected_at": 1,
+      "steps": 41,
+      "used": 0,
+      "win": 1
+    },
+    {
+      "blocked": 57,
+      "method": "changed_bridge",
+      "overrides": 1,
+      "pickups": 0,
+      "rejected_at": -1,
+      "steps": 60,
+      "used": 1,
+      "win": 0
+    }
+  ]
+}

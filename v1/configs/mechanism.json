@@ -1,0 +1,8 @@
+{
+  "revision": "factual-1",
+  "scope": "Before test generation. Reuse only the fixed development deployments.",
+  "finding": "Local validation selected the mapper. Scoring a mixed versus clean GRU after reverting control to that mapper makes the downstream actions identical by construction.",
+  "correction": "After any use, switch input on a retained GRU or switch to a local shadow GRU upon rejection. Before activation and on immediate rejection use the exact selected L. Other than memory and timing, use the same evidence, checks, action history and zero extra probes.",
+  "rules": "Obtain both frozen GRU proposals while advice is unresolved. Complete, discredited or missing advice routes to the independently updated local mapper. Include map_hint and map_check as competing single-map controls. Mirror every original result as a mapped_ variant. Only the new rules are candidates. Local and legacy controls may win.",
+  "training": "The headroom test uses the best candidate rule on validation, then only the training rows for simulator forks."
+}

@@ -1,0 +1,74 @@
+{
+  "possible_rescue_pp": 3.3854166666666665,
+  "rule": "benefit",
+  "sampled": 162,
+  "seconds": 0.7350000000005821,
+  "shards": [
+    "34fc46f56675323855ec1cdfdc92e06b2f7482896ccf97c11d9b5587ff9a745d",
+    "461df3b2e85c88e89df630a22f14458a53c8c93a33d5906f9a0d5b917ed15942",
+    "67b8304e05f1caf4b27814f9fac03ea19cdcd896cf52ba62f63000c8a0f42162",
+    "b2b6ab3b6915a4876e04ecf1d9a5e0f4fed36e96d141765da33f3a77c4582d68",
+    "454ccbdef0f2ee2e8e110dc65e0deb6af681d4bd76dfc7b816698e78eee811a6",
+    "6a0adc91c96e62cb349dcdb191c1e0cbffbada58522c17520674378ec0595fe5",
+    "be067ed5e72309688b6a93eff0ba4c6e45328a692a06f4964f6bba6b75089ad6",
+    "5a743184bd2d804b484fb2f7c11def7524f5b0f2ce738aac8776e3e90ce47f54",
+    "630d4cb7c3341fe190d7608d12eb48fc62480577f86bf3e2bdfe2a6187216dcd",
+    "845fabcd71853e9bc47ffa2bbfd66b448499bb869336c64bf5f278d05e829184",
+    "3f04c034fbee3ddf552e803b4e3e06ebb11a3ce76697b6daaf0fbd1198870f36",
+    "4a322fffd983853cb70e54d68febef837940e6061617cfee6bc2f5aca6f29a26",
+    "d5ca761922f741ffb861ec8d798b1e4b39298a5cdee30d3342ac73265c4d8e19",
+    "59aba376375f9e4b7ba7b991a22ec750e0dfab31dca4910cddf68517cea3a014",
+    "7a210110e2f650628d5abdf309a2af1980dc5ee890a5647fcb6104ae9a362fa1",
+    "8ac299cda0b0b38d727f29dfa056179ce66762f51d2bf5bea3650fc759d43c28",
+    "21bd89728ad1ba1c51c81066155127ca5d8d3b9e9dbd000f84707a89a0c527eb",
+    "53e8eb705f30e27ea177869c82d279350f7077d296ac875ed9cc2c98d32f9671",
+    "9be02dfc9f3a1bcfe448fb8c7c4ca55788997bfffed615c9ed4c2d62c3290113",
+    "33b6b9d7eabdd70fddb8dbfad007e5dbe860cada21527b2e8e15894a7f9ab98f",
+    "499e514c5165f55dc094a6a69cc5b1434870d8052695410492262e6d7ff7fbc1",
+    "1f3d93e97331e0091da9144ae07965da8c2794f8cb954430062bcb186fde6bf6",
+    "18ae0579deb4c59d8bdfc102aa24250c26d86a37e6e4058756bcbf99a2c59535",
+    "7242a02ae3596224df971725784eb2eb3eee278c606d520a3de127204a1e8062"
+  ],
+  "stats": {
+    "persistent": {
+      "calls": 10236,
+      "forks": 51,
+      "n": 192,
+      "negative_labels": 2,
+      "positive_labels": 6,
+      "possible_loss": 4,
+      "possible_rescue": 1
+    },
+    "random": {
+      "calls": 7603,
+      "forks": 33,
+      "n": 192,
+      "negative_labels": 14,
+      "positive_labels": 7,
+      "possible_loss": 3,
+      "possible_rescue": 8
+    },
+    "scene": {
+      "calls": 9857,
+      "forks": 49,
+      "n": 192,
+      "negative_labels": 2,
+      "positive_labels": 17,
+      "possible_loss": 7,
+      "possible_rescue": 3
+    },
+    "structured": {
+      "calls": 5976,
+      "forks": 29,
+      "n": 96,
+      "negative_labels": 11,
+      "positive_labels": 1,
+      "possible_loss": 2,
+      "possible_rescue": 7
+    }
+  },
+  "threshold_pp": 2,
+  "train": true,
+  "training_actions": 648,
+  "training_groups": 384
+}

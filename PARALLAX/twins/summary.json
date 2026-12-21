@@ -1,0 +1,51 @@
+{
+  "n": 256,
+  "scope": "post-hoc two-row overlap ambiguity challenge",
+  "donor_wins": 224,
+  "valid_packets": 245,
+  "same": {
+    "self_L": {
+      "win": 167,
+      "used": 0
+    },
+    "trust": {
+      "win": 176,
+      "used": 245
+    },
+    "revoke": {
+      "win": 176,
+      "used": 245
+    },
+    "verify": {
+      "win": 169,
+      "used": 233
+    },
+    "bridge": {
+      "win": 172,
+      "used": 189
+    }
+  },
+  "changed": {
+    "self_L": {
+      "win": 170,
+      "used": 0
+    },
+    "trust": {
+      "win": 13,
+      "used": 245
+    },
+    "revoke": {
+      "win": 129,
+      "used": 245
+    },
+    "verify": {
+      "win": 142,
+      "used": 104
+    },
+    "bridge": {
+      "win": 44,
+      "used": 189
+    }
+  },
+  "csv_sha256": "34cffaf91a63d0a593feadac17b401f2497d1be7443a6aed0b5ede90e55f0c01"
+}

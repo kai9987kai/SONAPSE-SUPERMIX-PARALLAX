@@ -1,0 +1,1686 @@
+{
+  "apex": "73400418a90b136e552723104f1265dd8ade809c475faf9e8b8ffca26e88d224",
+  "archive_sha256": "e4a66395d98a0a516b4dca3e9b42b989ae1c5df0a481e43456c85b964aa8c397",
+  "code": "a0beaac7540ac133bfc895b9aae20cbd83e653de13c95b333e257b50a08dff02",
+  "config": {
+    "B": "mapper",
+    "C": "benefit",
+    "L": "mapper",
+    "bootstrap": {
+      "alpha": 0.05,
+      "draws": 50000,
+      "family_size": 6,
+      "rule": "Bonferroni percentile lower quantile, lower order statistic. Conservative Chernoff gain-minus-loss guard for fewer than 12 net-positive or net-negative clusters.",
+      "seed": 6185903
+    },
+    "design": {
+      "column": 512,
+      "healthy": 4096,
+      "ordinary": 4096,
+      "repeats": 8,
+      "row": 256
+    },
+    "deterministic_equivalent": "benefit",
+    "diagnostics": "Stale messages to clean targets on ordinary layouts. Extra delay, missing, flicker, false_wall and mid_swap cases on one quarter of ordinary groups. Unseen maze for every fourth ordinary and healthy map, and the last repeat within each structural pair.",
+    "effect_floors_pp": [
+      5,
+      3,
+      null,
+      null,
+      null,
+      null
+    ],
+    "exclusions": "No pilot or development masks, complementary reversals or canonical layouts. Exact checkpoints and internal replication only.",
+    "groups": 14336,
+    "last_probe_tick": 7,
+    "max_probes": 2,
+    "methods": [
+      "mapper",
+      "benefit",
+      "map_check",
+      "map_hint",
+      "consistent",
+      "I1",
+      "I2",
+      "D1",
+      "D2",
+      "axis",
+      "ignorant",
+      "task_first",
+      "linear",
+      "shuffled",
+      "prior",
+      "oracle",
+      "clean",
+      "raw",
+      "empty",
+      "trust"
+    ],
+    "models": [
+      "linear",
+      "shuffled",
+      "prior"
+    ],
+    "name": "PARALLAX internal confirmation",
+    "primary": [
+      "persistent",
+      "random",
+      "structured",
+      "scene"
+    ],
+    "replication": {
+      "bootstrap_seed": 6798831,
+      "design": {
+        "column": 96,
+        "healthy": 512,
+        "ordinary": 512,
+        "repeats": 4,
+        "row": 32
+      },
+      "draws": 50000,
+      "groups": 1536,
+      "methods": [
+        "mapper",
+        "benefit",
+        "map_check",
+        "I1",
+        "I2",
+        "D1",
+        "D2"
+      ],
+      "models": [],
+      "role": "Separate internal robustness run on new layouts and masks, same code and checkpoint. Do not pool.",
+      "seed": 94175813
+    },
+    "schema": "parallax/1",
+    "sensor_clusters": "Ordinary masks each share persistent/random/scene. One independently drawn healthy map per cluster. Group the eight repeats of each structural identity. Bootstrap within family, orientation and topology allocation.",
+    "shard": 16,
+    "stopping_rule": "Exactly 14336 deployments, no interim outcome reporting or optional stopping. Score only after independent full coverage and physics audit.",
+    "strict_lower_thresholds_pp": [
+      0,
+      0,
+      -1,
+      -2,
+      -2,
+      -2
+    ],
+    "test_family": [
+      "transfer",
+      "joint",
+      "healthy",
+      "random",
+      "structured",
+      "scene"
+    ],
+    "train_seeds": [
+      167,
+      271,
+      379,
+      487,
+      593
+    ],
+    "transmission": "One normal APEX fixed east-south deployment per group. Fixed donor enters every paired joint contrast. Healthy and structured deployment pools independent of ordinary.",
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ]
+  },
+  "core": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453",
+  "digest": "348c46129174a52f266da918e1d50db5d66addf21f2063caf95492d46d8699a1",
+  "environment": {
+    "blas": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+    "numpy": "2.3.5",
+    "platform": "Windows-11-10.0.28120-SP0",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "generator": "db89ca2a3da12621f3c0a5586007bfcf4d5ac99221f0600aa6f900053cab7dfc",
+  "inputs": {
+    "reports/before-training.json": "e71c8fc38267c85075cd34a340897f4209eaa48209974dc8289bb02ff13610db",
+    "reports/power.json": "e73ea21e20799e1e0a35c7cd5ca9e2e5031f35f56fa92290e55300826b252e75",
+    "reports/selection-design.json": "6b9e0aee79a4161f6162de6cf89107677d93a200444e966fb997ecbe55c7cd8c",
+    "reports/training.json": "fe64b78335aecd55187ca6a6917a138cc6ca01c26647c3514c37c93d7f33a57c",
+    "runs/development/choices/complete.json": "fdfe616329d6c7ecc0ca6a3ad4a7f60915f12b5a8a47701ada1d0253eeed6ad0",
+    "runs/development/donors.json": "68c90adced9aae79d1f64edd5684529a381b15ccb16355828fc9d64ce82d2ab9",
+    "runs/development/external/complete.json": "32e6b2175aaec0a0df2f808e1eb91bbf918d30e41fb09752dd0f81294125c5a5",
+    "runs/development/factorial/complete.json": "cf24ec8dee402166f0b2ca88d70ec477092e1ebcefaf8186bce6664edd988140",
+    "runs/development/groups.json": "a25f61416958438be77d6b2f56a44a49844dbd4cf28221a44969bfe89f212f24",
+    "runs/development/history/complete.json": "15b30c342267c1df3da23407375901d9a32b4c9559c42ec7f5c5a902b7c6234b",
+    "runs/development/learned/complete.json": "62e33afcea12418785d6b7913ef613e4465d7dc0145a2eb67f5ebfbdaaa2903e",
+    "runs/development/local/complete.json": "944f7460914b46d5bcb00bfddcc1e522bd5be3ea9a8cf71eb286f56374a0d4bf",
+    "runs/development/rules/complete.json": "37f8eb1cf5e64ce43e3d293a96698706fef80b12eaf1424f76038ce20317b8af",
+    "runs/development/sender/complete.json": "d2533ae3e2b6b6363d02dd9ddccbeb047ce7dc7e55adb38a9331577dbefbd128",
+    "runs/fixtures.json": "d1276e8f8df8bec89f8735c964e80aebf5869d6a176ad8b2bef3b2c6fa423e84",
+    "runs/profile/groups.json": "5db760ff6bf40bcaf7eeb68f2a7e3fd33125ec7e6f003235edd9d4c8cce70ea7",
+    "runs/smoke/groups.json": "bba18863541c4c60a82d11f04335d2f073a1d6c9691ebe58c17f3f9c1bcbe4a7"
+  },
+  "pilot": "af1b37f317984d6c78f3da6c134574475c964047696dcfb1665e43e57e321531",
+  "schema": "parallax/1",
+  "scope": "internal freeze, single checkpoint",
+  "seed": 2261673779871125216,
+  "seed_commitment": "a12e95968117ce846e7379fe9e8f51585e23f7231a94fea31dde2928dafbaf45",
+  "selection": {
+    "B": "mapper",
+    "C": "benefit",
+    "L": "mapper",
+    "ranking": [
+      {
+        "bytes": 550,
+        "cells": {
+          "persistent": [
+            52,
+            0,
+            64
+          ],
+          "random": [
+            54,
+            0,
+            64
+          ],
+          "scene": [
+            54,
+            0,
+            64
+          ],
+          "structured": [
+            29,
+            0,
+            32
+          ]
+        },
+        "method": "mapper",
+        "probes": 0.0,
+        "score": 0.8515625
+      },
+      {
+        "bytes": 558,
+        "cells": {
+          "persistent": [
+            52,
+            0,
+            64
+          ],
+          "random": [
+            54,
+            0,
+            64
+          ],
+          "scene": [
+            54,
+            0,
+            64
+          ],
+          "structured": [
+            29,
+            0,
+            32
+          ]
+        },
+        "method": "map_check",
+        "probes": 0.0,
+        "score": 0.8515625
+      },
+      {
+        "bytes": 790,
+        "cells": {
+          "persistent": [
+            52,
+            0,
+            64
+          ],
+          "random": [
+            54,
+            0,
+            64
+          ],
+          "scene": [
+            54,
+            0,
+            64
+          ],
+          "structured": [
+            29,
+            0,
+            32
+          ]
+        },
+        "method": "mapped_agreement",
+        "probes": 0.0,
+        "score": 0.8515625
+      },
+      {
+        "bytes": 790,
+        "cells": {
+          "persistent": [
+            53,
+            0,
+            64
+          ],
+          "random": [
+            53,
+            0,
+            64
+          ],
+          "scene": [
+            54,
+            0,
+            64
+          ],
+          "structured": [
+            29,
+            0,
+            32
+          ]
+        },
+        "method": "prior",
+        "probes": 0.0,
+        "score": 0.8515625
+      },
+      {
+        "bytes": 790,
+        "cells": {
+          "persistent": [
+            53,
+            0,
+            64
+          ],
+          "random": [
+            53,
+            1,
+            64
+          ],
+          "scene": [
+            54,
+            0,
+            64
+          ],
+          "structured": [
+            29,
+            0,
+            32
+          ]
+        },
+        "method": "shuffled",
+        "probes": 0.00390625,
+        "score": 0.8515625
+      },
+      {
+        "bytes": 790,
+        "cells": {
+          "persistent": [
+            53,
+            8,
+            64
+          ],
+          "random": [
+            54,
+            4,
+            64
+          ],
+          "scene": [
+            53,
+            8,
+            64
+          ],
+          "structured": [
+            29,
+            11,
+            32
+          ]
+        },
+        "method": "linear",
+        "probes": 0.1640625,
+        "score": 0.8515625
+      },
+      {
+        "bytes": 790,
+        "cells": {
+          "persistent": [
+            53,
+            4,
+            64
+          ],
+          "random": [
+            54,
+            4,
+            64
+          ],
+          "scene": [
+            54,
+            4,
+            64
+          ],
+          "structured": [
+            28,
+            12,
+            32
+          ]
+        },
+        "method": "benefit",
+        "probes": 0.140625,
+        "score": 0.84765625
+      },
+      {
+        "bytes": 790,
+        "cells": {
+          "persistent": [
+            53,
+            5,
+            64
+          ],
+          "random": [
+            54,
+            4,
+            64
+          ],
+          "scene": [
+            54,
+            5,
+            64
+          ],
+          "structured": [
+            28,
+            13,
+            32
+          ]
+        },
+        "method": "mapped_benefit",
+        "probes": 0.15625,
+        "score": 0.84765625
+      },
+      {
+        "bytes": 790,
+        "cells": {
+          "persistent": [
+            52,
+            19,
+            64
+          ],
+          "random": [
+            54,
+            6,
+            64
+          ],
+          "scene": [
+            53,
+            19,
+            64
+          ],
+          "structured": [
+            29,
+            20,
+            32
+          ]
+        },
+        "method": "mapped_axis",
+        "probes": 0.328125,
+        "score": 0.84765625
+      },
+      {
+        "bytes": 790,
+        "cells": {
+          "persistent": [
+            52,
+            0,
+            64
+          ],
+          "random": [
+            52,
+            0,
+            64
+          ],
+          "scene": [
+            54,
+            0,
+            64
+          ],
+          "structured": [
+            29,
+            0,
+            32
+          ]
+        },
+        "method": "agreement",
+        "probes": 0.0,
+        "score": 0.84375
+      },
+      {
+        "bytes": 790,
+        "cells": {
+          "persistent": [
+            53,
+            10,
+            64
+          ],
+          "random": [
+            54,
+            3,
+            64
+          ],
+          "scene": [
+            53,
+            10,
+            64
+          ],
+          "structured": [
+            28,
+            12,
+            32
+          ]
+        },
+        "method": "mlp",
+        "probes": 0.18359375,
+        "score": 0.84375
+      },
+      {
+        "bytes": 790,
+        "cells": {
+          "persistent": [
+            53,
+            12,
+            64
+          ],
+          "random": [
+            53,
+            9,
+            64
+          ],
+          "scene": [
+            54,
+            12,
+            64
+          ],
+          "structured": [
+            28,
+            16,
+            32
+          ]
+        },
+        "method": "axis",
+        "probes": 0.25390625,
+        "score": 0.84375
+      },
+      {
+        "bytes": 790,
+        "cells": {
+          "persistent": [
+            54,
+            18,
+            64
+          ],
+          "random": [
+            54,
+            6,
+            64
+          ],
+          "scene": [
+            55,
+            18,
+            64
+          ],
+          "structured": [
+            26,
+            21,
+            32
+          ]
+        },
+        "method": "mapped_ignorant",
+        "probes": 0.328125,
+        "score": 0.83984375
+      },
+      {
+        "bytes": 790,
+        "cells": {
+          "persistent": [
+            53,
+            4,
+            64
+          ],
+          "random": [
+            53,
+            2,
+            64
+          ],
+          "scene": [
+            54,
+            4,
+            64
+          ],
+          "structured": [
+            27,
+            4,
+            32
+          ]
+        },
+        "method": "tree",
+        "probes": 0.0703125,
+        "score": 0.8359375
+      },
+      {
+        "bytes": 558,
+        "cells": {
+          "persistent": [
+            54,
+            0,
+            64
+          ],
+          "random": [
+            53,
+            0,
+            64
+          ],
+          "scene": [
+            55,
+            0,
+            64
+          ],
+          "structured": [
+            25,
+            0,
+            32
+          ]
+        },
+        "method": "map_hint",
+        "probes": 0.0,
+        "score": 0.828125
+      },
+      {
+        "bytes": 790,
+        "cells": {
+          "persistent": [
+            53,
+            12,
+            64
+          ],
+          "random": [
+            53,
+            9,
+            64
+          ],
+          "scene": [
+            54,
+            12,
+            64
+          ],
+          "structured": [
+            26,
+            17,
+            32
+          ]
+        },
+        "method": "ignorant",
+        "probes": 0.26171875,
+        "score": 0.828125
+      },
+      {
+        "bytes": 790,
+        "cells": {
+          "persistent": [
+            53,
+            0,
+            64
+          ],
+          "random": [
+            53,
+            0,
+            64
+          ],
+          "scene": [
+            54,
+            0,
+            64
+          ],
+          "structured": [
+            23,
+            0,
+            32
+          ]
+        },
+        "method": "mapped_task_first",
+        "probes": 0.0,
+        "score": 0.8046875
+      },
+      {
+        "bytes": 790,
+        "cells": {
+          "persistent": [
+            53,
+            0,
+            64
+          ],
+          "random": [
+            53,
+            0,
+            64
+          ],
+          "scene": [
+            54,
+            0,
+            64
+          ],
+          "structured": [
+            23,
+            0,
+            32
+          ]
+        },
+        "method": "task_first",
+        "probes": 0.0,
+        "score": 0.8046875
+      },
+      {
+        "bytes": 650,
+        "cells": {
+          "persistent": [
+            40,
+            0,
+            64
+          ],
+          "random": [
+            54,
+            0,
+            64
+          ],
+          "scene": [
+            52,
+            0,
+            64
+          ],
+          "structured": [
+            29,
+            0,
+            32
+          ]
+        },
+        "method": "mapped_wait2",
+        "probes": 0.0,
+        "score": 0.796875
+      },
+      {
+        "bytes": 650,
+        "cells": {
+          "persistent": [
+            39,
+            0,
+            64
+          ],
+          "random": [
+            54,
+            0,
+            64
+          ],
+          "scene": [
+            51,
+            0,
+            64
+          ],
+          "structured": [
+            28,
+            0,
+            32
+          ]
+        },
+        "method": "mapped_D1",
+        "probes": 0.0,
+        "score": 0.78125
+      },
+      {
+        "bytes": 666,
+        "cells": {
+          "persistent": [
+            39,
+            0,
+            64
+          ],
+          "random": [
+            54,
+            0,
+            64
+          ],
+          "scene": [
+            51,
+            0,
+            64
+          ],
+          "structured": [
+            28,
+            0,
+            32
+          ]
+        },
+        "method": "mapped_compatible",
+        "probes": 0.0,
+        "score": 0.78125
+      },
+      {
+        "bytes": 762,
+        "cells": {
+          "persistent": [
+            39,
+            0,
+            64
+          ],
+          "random": [
+            54,
+            0,
+            64
+          ],
+          "scene": [
+            51,
+            0,
+            64
+          ],
+          "structured": [
+            28,
+            0,
+            32
+          ]
+        },
+        "method": "mapped_D2",
+        "probes": 0.0,
+        "score": 0.78125
+      },
+      {
+        "bytes": 650,
+        "cells": {
+          "persistent": [
+            40,
+            0,
+            64
+          ],
+          "random": [
+            54,
+            0,
+            64
+          ],
+          "scene": [
+            47,
+            0,
+            64
+          ],
+          "structured": [
+            29,
+            0,
+            32
+          ]
+        },
+        "method": "wait2",
+        "probes": 0.0,
+        "score": 0.77734375
+      },
+      {
+        "bytes": 762,
+        "cells": {
+          "persistent": [
+            38,
+            0,
+            64
+          ],
+          "random": [
+            54,
+            0,
+            64
+          ],
+          "scene": [
+            50,
+            0,
+            64
+          ],
+          "structured": [
+            28,
+            0,
+            32
+          ]
+        },
+        "method": "mapped_preactive",
+        "probes": 0.0,
+        "score": 0.7734375
+      },
+      {
+        "bytes": 650,
+        "cells": {
+          "persistent": [
+            42,
+            0,
+            64
+          ],
+          "random": [
+            53,
+            0,
+            64
+          ],
+          "scene": [
+            51,
+            0,
+            64
+          ],
+          "structured": [
+            23,
+            0,
+            32
+          ]
+        },
+        "method": "mapped_I1",
+        "probes": 0.0,
+        "score": 0.75
+      },
+      {
+        "bytes": 650,
+        "cells": {
+          "persistent": [
+            42,
+            0,
+            64
+          ],
+          "random": [
+            53,
+            0,
+            64
+          ],
+          "scene": [
+            51,
+            0,
+            64
+          ],
+          "structured": [
+            23,
+            0,
+            32
+          ]
+        },
+        "method": "mapped_reset",
+        "probes": 0.0,
+        "score": 0.75
+      },
+      {
+        "bytes": 762,
+        "cells": {
+          "persistent": [
+            42,
+            0,
+            64
+          ],
+          "random": [
+            53,
+            0,
+            64
+          ],
+          "scene": [
+            51,
+            0,
+            64
+          ],
+          "structured": [
+            23,
+            0,
+            32
+          ]
+        },
+        "method": "mapped_I2",
+        "probes": 0.0,
+        "score": 0.75
+      },
+      {
+        "bytes": 650,
+        "cells": {
+          "persistent": [
+            39,
+            0,
+            64
+          ],
+          "random": [
+            54,
+            0,
+            64
+          ],
+          "scene": [
+            42,
+            0,
+            64
+          ],
+          "structured": [
+            28,
+            0,
+            32
+          ]
+        },
+        "method": "D1",
+        "probes": 0.0,
+        "score": 0.74609375
+      },
+      {
+        "bytes": 666,
+        "cells": {
+          "persistent": [
+            39,
+            0,
+            64
+          ],
+          "random": [
+            54,
+            0,
+            64
+          ],
+          "scene": [
+            42,
+            0,
+            64
+          ],
+          "structured": [
+            28,
+            0,
+            32
+          ]
+        },
+        "method": "compatible",
+        "probes": 0.0,
+        "score": 0.74609375
+      },
+      {
+        "bytes": 762,
+        "cells": {
+          "persistent": [
+            39,
+            0,
+            64
+          ],
+          "random": [
+            54,
+            0,
+            64
+          ],
+          "scene": [
+            42,
+            0,
+            64
+          ],
+          "structured": [
+            28,
+            0,
+            32
+          ]
+        },
+        "method": "D2",
+        "probes": 0.0,
+        "score": 0.74609375
+      },
+      {
+        "bytes": 762,
+        "cells": {
+          "persistent": [
+            38,
+            0,
+            64
+          ],
+          "random": [
+            54,
+            0,
+            64
+          ],
+          "scene": [
+            42,
+            0,
+            64
+          ],
+          "structured": [
+            28,
+            0,
+            32
+          ]
+        },
+        "method": "preactive",
+        "probes": 0.0,
+        "score": 0.7421875
+      },
+      {
+        "bytes": 108,
+        "cells": {
+          "persistent": [
+            43,
+            0,
+            64
+          ],
+          "random": [
+            43,
+            0,
+            64
+          ],
+          "scene": [
+            42,
+            0,
+            64
+          ],
+          "structured": [
+            23,
+            0,
+            32
+          ]
+        },
+        "method": "consistent",
+        "probes": 0.0,
+        "score": 0.6796875
+      },
+      {
+        "bytes": 208,
+        "cells": {
+          "persistent": [
+            43,
+            0,
+            64
+          ],
+          "random": [
+            43,
+            0,
+            64
+          ],
+          "scene": [
+            42,
+            0,
+            64
+          ],
+          "structured": [
+            23,
+            0,
+            32
+          ]
+        },
+        "method": "local2",
+        "probes": 0.0,
+        "score": 0.6796875
+      },
+      {
+        "bytes": 112,
+        "cells": {
+          "persistent": [
+            42,
+            128,
+            64
+          ],
+          "random": [
+            45,
+            128,
+            64
+          ],
+          "scene": [
+            41,
+            128,
+            64
+          ],
+          "structured": [
+            23,
+            63,
+            32
+          ]
+        },
+        "method": "bounded",
+        "probes": 1.9921875,
+        "score": 0.6796875
+      },
+      {
+        "bytes": 650,
+        "cells": {
+          "persistent": [
+            42,
+            0,
+            64
+          ],
+          "random": [
+            42,
+            0,
+            64
+          ],
+          "scene": [
+            46,
+            0,
+            64
+          ],
+          "structured": [
+            20,
+            0,
+            32
+          ]
+        },
+        "method": "I1",
+        "probes": 0.0,
+        "score": 0.6640625
+      },
+      {
+        "bytes": 650,
+        "cells": {
+          "persistent": [
+            42,
+            0,
+            64
+          ],
+          "random": [
+            44,
+            0,
+            64
+          ],
+          "scene": [
+            43,
+            0,
+            64
+          ],
+          "structured": [
+            20,
+            0,
+            32
+          ]
+        },
+        "method": "reset",
+        "probes": 0.0,
+        "score": 0.66015625
+      },
+      {
+        "bytes": 762,
+        "cells": {
+          "persistent": [
+            42,
+            0,
+            64
+          ],
+          "random": [
+            42,
+            0,
+            64
+          ],
+          "scene": [
+            45,
+            0,
+            64
+          ],
+          "structured": [
+            20,
+            0,
+            32
+          ]
+        },
+        "method": "I2",
+        "probes": 0.0,
+        "score": 0.66015625
+      },
+      {
+        "bytes": 96,
+        "cells": {
+          "persistent": [
+            40,
+            128,
+            64
+          ],
+          "random": [
+            41,
+            128,
+            64
+          ],
+          "scene": [
+            42,
+            128,
+            64
+          ],
+          "structured": [
+            23,
+            64,
+            32
+          ]
+        },
+        "method": "EN",
+        "probes": 2.0,
+        "score": 0.66015625
+      },
+      {
+        "bytes": 96,
+        "cells": {
+          "persistent": [
+            42,
+            128,
+            64
+          ],
+          "random": [
+            40,
+            128,
+            64
+          ],
+          "scene": [
+            41,
+            128,
+            64
+          ],
+          "structured": [
+            22,
+            64,
+            32
+          ]
+        },
+        "method": "NW",
+        "probes": 2.0,
+        "score": 0.65234375
+      },
+      {
+        "bytes": 96,
+        "cells": {
+          "persistent": [
+            40,
+            128,
+            64
+          ],
+          "random": [
+            42,
+            128,
+            64
+          ],
+          "scene": [
+            37,
+            128,
+            64
+          ],
+          "structured": [
+            24,
+            64,
+            32
+          ]
+        },
+        "method": "SW",
+        "probes": 2.0,
+        "score": 0.65234375
+      },
+      {
+        "bytes": 96,
+        "cells": {
+          "persistent": [
+            39,
+            128,
+            64
+          ],
+          "random": [
+            43,
+            128,
+            64
+          ],
+          "scene": [
+            38,
+            128,
+            64
+          ],
+          "structured": [
+            21,
+            64,
+            32
+          ]
+        },
+        "method": "SE",
+        "probes": 2.0,
+        "score": 0.6328125
+      },
+      {
+        "bytes": 96,
+        "cells": {
+          "persistent": [
+            41,
+            128,
+            64
+          ],
+          "random": [
+            38,
+            128,
+            64
+          ],
+          "scene": [
+            39,
+            128,
+            64
+          ],
+          "structured": [
+            22,
+            64,
+            32
+          ]
+        },
+        "method": "WN",
+        "probes": 2.0,
+        "score": 0.6328125
+      },
+      {
+        "bytes": 97,
+        "cells": {
+          "persistent": [
+            41,
+            128,
+            64
+          ],
+          "random": [
+            40,
+            128,
+            64
+          ],
+          "scene": [
+            41,
+            128,
+            64
+          ],
+          "structured": [
+            19,
+            64,
+            32
+          ]
+        },
+        "method": "random_pair",
+        "probes": 2.0,
+        "score": 0.625
+      },
+      {
+        "bytes": 96,
+        "cells": {
+          "persistent": [
+            40,
+            126,
+            64
+          ],
+          "random": [
+            36,
+            128,
+            64
+          ],
+          "scene": [
+            36,
+            127,
+            64
+          ],
+          "structured": [
+            23,
+            63,
+            32
+          ]
+        },
+        "method": "seek",
+        "probes": 1.98046875,
+        "score": 0.6171875
+      },
+      {
+        "bytes": 96,
+        "cells": {
+          "persistent": [
+            39,
+            128,
+            64
+          ],
+          "random": [
+            37,
+            128,
+            64
+          ],
+          "scene": [
+            38,
+            128,
+            64
+          ],
+          "structured": [
+            22,
+            64,
+            32
+          ]
+        },
+        "method": "WS",
+        "probes": 2.0,
+        "score": 0.6171875
+      },
+      {
+        "bytes": 96,
+        "cells": {
+          "persistent": [
+            41,
+            0,
+            64
+          ],
+          "random": [
+            35,
+            0,
+            64
+          ],
+          "scene": [
+            38,
+            0,
+            64
+          ],
+          "structured": [
+            21,
+            0,
+            32
+          ]
+        },
+        "method": "passive",
+        "probes": 0.0,
+        "score": 0.609375
+      },
+      {
+        "bytes": 96,
+        "cells": {
+          "persistent": [
+            38,
+            128,
+            64
+          ],
+          "random": [
+            42,
+            128,
+            64
+          ],
+          "scene": [
+            36,
+            128,
+            64
+          ],
+          "structured": [
+            20,
+            64,
+            32
+          ]
+        },
+        "method": "NE",
+        "probes": 2.0,
+        "score": 0.609375
+      },
+      {
+        "bytes": 96,
+        "cells": {
+          "persistent": [
+            40,
+            128,
+            64
+          ],
+          "random": [
+            41,
+            128,
+            64
+          ],
+          "scene": [
+            38,
+            128,
+            64
+          ],
+          "structured": [
+            17,
+            64,
+            32
+          ]
+        },
+        "method": "ES",
+        "probes": 2.0,
+        "score": 0.59765625
+      },
+      {
+        "bytes": 650,
+        "cells": {
+          "persistent": [
+            42,
+            0,
+            64
+          ],
+          "random": [
+            5,
+            0,
+            64
+          ],
+          "scene": [
+            44,
+            0,
+            64
+          ],
+          "structured": [
+            3,
+            0,
+            32
+          ]
+        },
+        "method": "mapped_trust",
+        "probes": 0.0,
+        "score": 0.37890625
+      },
+      {
+        "bytes": 650,
+        "cells": {
+          "persistent": [
+            42,
+            0,
+            64
+          ],
+          "random": [
+            5,
+            0,
+            64
+          ],
+          "scene": [
+            44,
+            0,
+            64
+          ],
+          "structured": [
+            3,
+            0,
+            32
+          ]
+        },
+        "method": "trust",
+        "probes": 0.0,
+        "score": 0.37890625
+      },
+      {
+        "bytes": 548,
+        "cells": {
+          "persistent": [
+            12,
+            0,
+            64
+          ],
+          "random": [
+            13,
+            0,
+            64
+          ],
+          "scene": [
+            11,
+            0,
+            64
+          ],
+          "structured": [
+            10,
+            0,
+            32
+          ]
+        },
+        "method": "c548",
+        "probes": 0.0,
+        "score": 0.21875
+      },
+      {
+        "bytes": 100,
+        "cells": {
+          "persistent": [
+            0,
+            0,
+            64
+          ],
+          "random": [
+            1,
+            0,
+            64
+          ],
+          "scene": [
+            0,
+            0,
+            64
+          ],
+          "structured": [
+            3,
+            0,
+            32
+          ]
+        },
+        "method": "reactive",
+        "probes": 0.0,
+        "score": 0.02734375
+      }
+    ],
+    "rule": "benefit"
+  },
+  "source_map_generator": "ec2818a1eb1ad4a0f5e49ee5102e92dba4dc7245c56b2a6ede2b4be2f45e28a1",
+  "sources": {
+    "configs/confirm.json": "0715f4ebb1661d8678765b85c8d0e61ff1dad1975ccb029bf4f8e69d05b77eef",
+    "configs/development.json": "dedce2e8f27b742f352c54284e0b60fbef8e919c29bfbb5851f4012c6bc65da5",
+    "configs/mechanism.json": "43efcc1118ded1205b634f67a92062af4ecde498b11efad760631f955cb771d7",
+    "models/linear.px": "9599887646991a3dc730091aca568898865a638a200ae16bb5e247290d909b2a",
+    "models/mlp.px": "9764a15080c4089b104b0eb26d3819f02a29916254299156bef7c64444b350c5",
+    "models/prior.px": "b544ebd547dd72b4601cb713b51fdf7f03a586aa79449a9cfc601deb0209185b",
+    "models/shuffled.px": "68894391e27319ce02a177b8c7005ddca8a460b72c664a05a2db8c2a056f3b07",
+    "models/tree.px": "e3b59f3e808a7e4bd353f2526d915db190056163cfbc5471e64c0a63fdf74995",
+    "parallax/__init__.py": "dda3508405d302afac6e9c12d6e4dc7b28951cd8670d4a0822d289815ecd5553",
+    "parallax/adapters.py": "d53ab5e711e68067a1cddb20cc227815a6add3b5a478f211f8ec3b4ab1acfc48",
+    "parallax/audit.py": "390c246ae0cd60c6d0534c5548ed9cedc67943a84edf7a94547c26198e838ec5",
+    "parallax/campaign.py": "8b10e309e8184a87c736ee5ba2c05a0c0e7224e1619d6b3b2a6d5d50f36b5d7d",
+    "parallax/controls.py": "982054815bc2752d1b12c302b9af1ccbe9d250b54ac8599ed22c86e7783b4545",
+    "parallax/development.py": "349d051f648ddee511d0d64a7d72cffe497ce2be5cabc615360255a54933f47d",
+    "parallax/evidence.py": "c108cb9d742fb4b9ff59f9c7b402864da9fadc45c65b68f254c990fadd723893",
+    "parallax/io.py": "b9f31885d83ca3a461d3230262c4b1c26e0cd4271563df1f4c922a48bad6bb43",
+    "parallax/jobs.py": "27f6f9e0e1e0feba6a45afb249fbccce73f4623524cdc20e882599635d77b6fe",
+    "parallax/learning.py": "232be88f3a0f4e9867d8575528f249b30d194b9f2804e03496993ba28ca8f2a2",
+    "parallax/memory.py": "2431e789f85924d956def69c7de25b532638df6b49e86e3cc4d9db5d5703af63",
+    "parallax/packet.py": "62bf4e8cd8abc1c642d0e0d87cdee840effb2f95575f9d23e688088afe097944",
+    "parallax/paired.py": "fb77aaf056da3937c154ab2b1a88696350285f9a1a36647274e9a54724311026",
+    "parallax/partition.py": "db89ca2a3da12621f3c0a5586007bfcf4d5ac99221f0600aa6f900053cab7dfc",
+    "parallax/power.py": "07b4e4bb3f95fe36d46ffdfca9d332f2e033b827587ed4d37b054629d8f1edb1",
+    "parallax/protocol.py": "d461ede586d6605640d91cf104441207c2dfa79888932ea7b6fe41572a7fe446",
+    "parallax/reference.py": "7e696e61a5b90edbb015973721b72d8c4e53f986e27f3fe118aac5098df00f9f",
+    "parallax/runner.py": "5758b09953370d0a9810efaacb87a454b010d32fd6dd04099009b57b7e963445",
+    "parallax/scoring.py": "96e513421b35a07f19feaa8984260cd459d6f2555e78a83a0c595c40a7fe8dd6",
+    "parallax/selector.py": "c83b40848976531a9d3fd160e988d2bf645821878fe1397d355aede18490fdfa",
+    "parallax/statistics.py": "db018c7bf3ef5f1cb22f2d95a0ac6b76546e20be689a7b63d9c25b8dd35f20d7",
+    "parallax/suite.py": "99397a5f228b2dd21ce0e38b14668169022aed69839f370eedd2f9e0a05d91cd",
+    "parallax/training.py": "ebb242ecbcd1980e5c2704b194712d771a84770996ed04f7356aa036cf21c61b",
+    "parallax/trial.py": "ea04c8c5a622e42c9cef2aa84375d9fa630c62340f7f0e029d1582cd20fe0553",
+    "parallax/worlds.py": "ec2818a1eb1ad4a0f5e49ee5102e92dba4dc7245c56b2a6ede2b4be2f45e28a1",
+    "requirements.txt": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7",
+    "upstream/Pico2-Prometheus/subset.json": "ce6914bb23644e2ef49f968be078b8d18d2fc84f0745ec561e2909e717940ba2",
+    "upstream/SONAPSE-AXIOM/subset.json": "1f2156f8aca43eeba39c5b76fcdd2556e6b88dd3d33dc6768a178c04a3d2b66a",
+    "upstream/SONAPSE-PICO-ASCENT/subset.json": "e7bef1bf453ed5754414787261f8d8dcc8af7e4df93d45a31ab7c12c26026ac6",
+    "upstream/SONAPSE-SUPERMIX-AION/subset.json": "e931d8993b4ce8fffb2be8f5c33cd048783db6d912e379dfd7462ee6a69f18fb",
+    "upstream/SONAPSE-SUPERMIX-APEX/subset.json": "7de24c84c700870e63ccab20156c3ec15de18b270fcde60e33792c801a5dc3de"
+  },
+  "streams": [
+    "source",
+    "recipient",
+    "structural",
+    "ordinary",
+    "events",
+    "message permutation",
+    "feature bootstrap",
+    "paired cluster bootstrap"
+  ],
+  "timestamp": "2026-12-21T13:03:29+00:00"
+}

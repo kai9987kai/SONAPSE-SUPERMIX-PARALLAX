@@ -1,0 +1,14 @@
+test_main (test_research.Audit.test_main) ... ok
+test_stress (test_research.Audit.test_stress) ... ok
+test_two_row_symmetry (test_research.Audit.test_two_row_symmetry) ... ok
+test_conflict (test_research.Geometry.test_conflict) ... ok
+test_identity (test_research.Geometry.test_identity) ... ok
+test_indistinguishable_motion (test_research.Geometry.test_indistinguishable_motion) ... ok
+test_one_axis_only (test_research.Geometry.test_one_axis_only) ... ok
+test_packet (test_research.Geometry.test_packet) ... ok
+test_translated_views (test_research.Geometry.test_translated_views) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.694s
+
+OK

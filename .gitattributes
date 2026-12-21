@@ -1,0 +1,17 @@
+# Checksums cover the original bytes, including line endings, on every platform.
+* -text
+*.gz binary
+*.npz binary
+*.zip binary
+*.png binary
+*.apex binary
+*.pico binary
+*.px binary
+*.pxv binary
+*.axf binary
+*.parquet binary
+v1/runs/** linguist-generated=true
+v1/upstream/** linguist-vendored=true
+v1/supplement/axiom/** linguist-vendored=true
+v1/studio/index.html linguist-generated=true
+PARALLAX/** linguist-vendored=true

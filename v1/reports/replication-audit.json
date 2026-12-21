@@ -1,0 +1,188 @@
+{
+  "checkpoints": 1,
+  "checks": "layout, reachability, sender, command physics, coverage, budgets, fallback, factorial",
+  "costs": {
+    "D1": {
+      "agree": 0,
+      "agree_blocked": 0,
+      "blocked_probes": 0,
+      "bytes": 14848,
+      "calls": 172143,
+      "conflicts": 20600,
+      "first_calls": 172143,
+      "hits": 18681,
+      "overrides": 0,
+      "passive": 172143,
+      "probes": 0,
+      "recomputed": 0,
+      "second_calls": 0,
+      "steps": 172143,
+      "used": 58790
+    },
+    "D2": {
+      "agree": 57123,
+      "agree_blocked": 2187,
+      "blocked_probes": 0,
+      "bytes": 14848,
+      "calls": 230955,
+      "conflicts": 20600,
+      "first_calls": 172165,
+      "hits": 18682,
+      "overrides": 0,
+      "passive": 172165,
+      "probes": 0,
+      "recomputed": 0,
+      "second_calls": 58790,
+      "steps": 172165,
+      "used": 58790
+    },
+    "I1": {
+      "agree": 0,
+      "agree_blocked": 0,
+      "blocked_probes": 0,
+      "bytes": 14848,
+      "calls": 177008,
+      "conflicts": 20411,
+      "first_calls": 177008,
+      "hits": 19951,
+      "overrides": 0,
+      "passive": 177008,
+      "probes": 0,
+      "recomputed": 0,
+      "second_calls": 0,
+      "steps": 177008,
+      "used": 69348
+    },
+    "I2": {
+      "agree": 63522,
+      "agree_blocked": 4319,
+      "blocked_probes": 0,
+      "bytes": 14848,
+      "calls": 246302,
+      "conflicts": 20306,
+      "first_calls": 176954,
+      "hits": 19950,
+      "overrides": 0,
+      "passive": 176954,
+      "probes": 0,
+      "recomputed": 0,
+      "second_calls": 69348,
+      "steps": 176954,
+      "used": 69348
+    },
+    "benefit": {
+      "agree": 11466,
+      "agree_blocked": 3496,
+      "blocked_probes": 63,
+      "bytes": 14848,
+      "calls": 176004,
+      "conflicts": 20368,
+      "first_calls": 161400,
+      "hits": 16670,
+      "overrides": 317,
+      "passive": 160874,
+      "probes": 526,
+      "recomputed": 0,
+      "second_calls": 14604,
+      "steps": 161400,
+      "used": 14604
+    },
+    "map_check": {
+      "agree": 0,
+      "agree_blocked": 0,
+      "blocked_probes": 0,
+      "bytes": 14848,
+      "calls": 0,
+      "conflicts": 20762,
+      "first_calls": 0,
+      "hits": 18832,
+      "overrides": 0,
+      "passive": 161885,
+      "probes": 0,
+      "recomputed": 0,
+      "second_calls": 0,
+      "steps": 161885,
+      "used": 8240
+    },
+    "mapper": {
+      "agree": 0,
+      "agree_blocked": 0,
+      "blocked_probes": 0,
+      "bytes": 0,
+      "calls": 0,
+      "conflicts": 20762,
+      "first_calls": 0,
+      "hits": 16580,
+      "overrides": 0,
+      "passive": 161597,
+      "probes": 0,
+      "recomputed": 0,
+      "second_calls": 0,
+      "steps": 161597,
+      "used": 0
+    }
+  },
+  "donor_hits": 3682,
+  "donor_overrides": 2181,
+  "donor_probes": 3072,
+  "donor_steps": 38130,
+  "donor_wins": 1305,
+  "engineering_exceptions": [],
+  "episodes": 25984,
+  "events": {
+    "D1": {
+      "abstentions": 314,
+      "episodes": 3712,
+      "rejections": 2123,
+      "wins": 2270
+    },
+    "D2": {
+      "abstentions": 314,
+      "episodes": 3712,
+      "rejections": 2123,
+      "wins": 2271
+    },
+    "I1": {
+      "abstentions": 314,
+      "episodes": 3712,
+      "rejections": 2051,
+      "wins": 2100
+    },
+    "I2": {
+      "abstentions": 314,
+      "episodes": 3712,
+      "rejections": 2051,
+      "wins": 2103
+    },
+    "benefit": {
+      "abstentions": 314,
+      "episodes": 3712,
+      "rejections": 2109,
+      "wins": 2703
+    },
+    "map_check": {
+      "abstentions": 314,
+      "episodes": 3712,
+      "rejections": 2121,
+      "wins": 2679
+    },
+    "mapper": {
+      "abstentions": 3712,
+      "episodes": 3712,
+      "rejections": 0,
+      "wins": 2697
+    }
+  },
+  "groups": 1536,
+  "incomplete_packets": 90,
+  "lock": "348c46129174a52f266da918e1d50db5d66addf21f2063caf95492d46d8699a1",
+  "profile": "replication",
+  "scopes": [
+    "locked"
+  ],
+  "seconds": 10.781000000002678,
+  "stage_hashes": {
+    "locked": "6aaa064cb765b1ca395eeb79b63405197f26e396b891e848b3d394cb8248895a",
+    "sender": "b62ba19872984d6bfa893d70d1cfe578baa1c33336b87114a5e90310d65a1c99"
+  }
+}

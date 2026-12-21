@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "calls": 31728,
+    "conditions": 35,
+    "receivers": 700,
+    "sender_ticks": 369,
+    "senders": 16,
+    "ticks": 34875
+  },
+  "cpu_s": 17.796875,
+  "end": "2026-12-21T15:58:16+00:00",
+  "groups": [
+    7888,
+    7889,
+    7890,
+    7891,
+    7892,
+    7893,
+    7894,
+    7895,
+    7896,
+    7897,
+    7898,
+    7899,
+    7900,
+    7901,
+    7902,
+    7903
+  ],
+  "index": 493,
+  "key": "006f9a5f3727d19fba27e7de045ba3dbcaaf5e4265cf9bac31e2db1bccbdbb6a",
+  "matched": "bd2a5b6b9df963bbe0633349cf11e477a3d4b97ea6350bc56de0d51abd832ab2",
+  "seconds": 114.45299999999406,
+  "start": "2026-12-21T15:56:22+00:00"
+}

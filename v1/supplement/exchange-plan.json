@@ -1,0 +1,47 @@
+{
+  "schema": "parallax/1",
+  "stage": "Exploratory AXIOM EX1 extension after both primary studies and reverse handoff. No new promotion criterion.",
+  "population": "Fixed AXF1 released sensor pair at seed 211 per alphabet. Archived EX1 streams, raw held-out optical counts and pooled voice features. Evaluate streams 20 to 39 for each alphabet. Fit streams 0 to 19 of 0123 only. The same base item IDs recur, so this is conditional on these recognizers, human pools and generated schedules.",
+  "schedules": [
+    "drift",
+    "independent",
+    "bursts",
+    "swaps"
+  ],
+  "stream_length": 128,
+  "train_streams": 20,
+  "fit_seeds": [
+    167,
+    271,
+    379,
+    487,
+    593
+  ],
+  "frozen": [
+    "benefit",
+    "linear"
+  ],
+  "refit": "Same 20 fields, quantized ridge, five bootstrap fits averaged before rounding. Resample whole stream IDs with linked schedules, on disagreements only. Target eventual binary delivery difference from frame. No evaluation labels in fit.",
+  "actions": [
+    "uniform frame",
+    "strict EX1 proposal",
+    "buy earlier erased voice",
+    "buy later erased voice"
+  ],
+  "query": "A paid action releases one additional 104-float voice record (416 B) for the first or second erased position. Score the same two-word orbit by the extra class counts, then break a tie with strict EX1. One acquisition uses one tick before dispatch, reducing navigation budget by one. The gate clock starts at dispatch in both conditions. Preserve the same base-packet memory update. Do not pay to observe when frozen proposals agree.",
+  "cost": "Report delivery and bytes, acquisition frequency and an additional explicit four-point charge per purchased utterance for utility sensitivity. The extra fee does not affect fitting or observed delivery.",
+  "features": "No active speech or image identifier, stream ID, schedule, board, future, hidden digit, missing utterance, winner or switch marker is a selector feature. Remap differences in order, evidence support, available checks, margins, conflicts, estimate validity and costs. The domain adapter is hand designed.",
+  "baselines": [
+    "frame",
+    "strict",
+    "rank",
+    "free",
+    "joint_map",
+    "always_buy",
+    "buy_conflict",
+    "benefit",
+    "linear",
+    "refit"
+  ],
+  "twins": "Swap both unheard contents and their two wiring positions. Verify identical camera and heard voice IDs and equal paired accuracy for frame and any zero-cost strict route. Count mirror records separately from observed trips. Do not assign them a free extra observation."
+}

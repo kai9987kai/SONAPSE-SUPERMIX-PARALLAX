@@ -1,0 +1,13 @@
+{
+  "count": 16,
+  "cpu": 0.203125,
+  "end": "2026-12-21T13:05:10+00:00",
+  "first": 6656,
+  "index": 416,
+  "key": "824fffc7b4fcdd65d293c5aaca82cb222d8b184b69bb4ea199ccddcab0f80406",
+  "last": 6671,
+  "seconds": 0.26600000000325963,
+  "sha256": "0b451bc426985787b58d72ad1addb0d28cd9d82aa6bcff6ce23c052d209a0d9d",
+  "size": 728,
+  "start": "2026-12-21T13:05:10+00:00"
+}

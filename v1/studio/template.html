@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="color-scheme" content="dark">
+<title>PARALLAX · Mission evidence</title>
+<style><!--STYLE--></style>
+</head>
+<body>
+<a href="#replay" class="skip">Skip to matched replay</a>
+<header><div class="wrap top">
+  <a class="brand" href="#replay" aria-label="Parallax home">
+    <svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true">
+      <path d="m2 23 19-19 8 8-19 19z" fill="#94a6ff"/>
+      <path d="m13 30 19-19 8 8-19 19z" fill="#6bf0cb"/>
+      <path d="m13 30 16-16" stroke="#131b25" stroke-width="1.2"/>
+    </svg><span>PARALLAX</span><small>v1</small>
+  </a>
+  <nav aria-label="Sections"><a href="#replay">Replay</a><a href="#results">Results</a><a href="#projection">Projection</a></nav>
+  <div class="identity"><span class="small">SONAPSE × SUPERMIX</span><span class="muted">Offline research viewer</span></div>
+</div></header>
+<main class="wrap">
+<noscript>This local replay needs JavaScript. The complete tables are also in the reports folder.</noscript>
+<section id="replay" aria-labelledby="replaytitle">
+ <div class="sectionhead">
+  <div><div class="small over"><i></i> <span id="cohort"></span> &nbsp; / &nbsp; APEX → PICO</div>
+    <h1 id="replaytitle">Mission replay</h1>
+    <p class="sub">One map, five resources, 60 moves. Will a four-byte correction help?</p>
+  </div>
+  <div class="filters">
+    <div id="labels" class="tabs" role="group" aria-label="Jump to a matched outcome">
+      <button data-label="rescue">Rescue</button>
+      <button data-label="loss">Loss</button>
+      <button data-label="tie">Tie</button>
+    </div>
+    <label class="sr" for="case">Choose matched episode</label><select id="case"></select>
+  </div>
+ </div>
+ <div class="lab">
+ <article class="card pair" aria-label="Matched paths. Audit information only">
+  <div class="bar"><span class="small auditline"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg> Evaluator only</span>
+    <span class="mono" id="mapid"></span><label class="toggle"><input id="ghost" type="checkbox" checked> Full routes</label>
+  </div>
+  <div class="maps" id="maps">
+    <div class="lane mint">
+      <div class="lanehead"><div><span class="small">Candidate C</span><h2>Two memories</h2></div><span class="badge" id="aOutcome"></span></div>
+      <div class="board" id="aMap"></div><div class="under" id="aDetail"></div>
+    </div>
+    <div class="lane blue">
+      <div class="lanehead"><div><span class="small">Local L / B</span><h2>Mapper</h2></div><span class="badge" id="bOutcome"></span></div>
+      <div class="board" id="bMap"></div><div class="under" id="bDetail"></div>
+    </div>
+  </div>
+  <div class="legend"><span><i class="coin"></i>Resource</span><span><i class="wall"></i>Wall</span><span><i class="ring"></i>Start</span><span><i class="route"></i>Route after tick</span></div>
+  <div class="transport">
+    <div class="controls">
+      <button id="play" type="button" aria-label="Play replay" title="Play or pause (Space)"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2L16 9L4 16Z"/></svg></button>
+      <button class="step" id="prev" aria-label="Previous tick" title="Previous tick (Left arrow)">‹</button>
+      <button class="step" id="next" aria-label="Next tick" title="Next tick (Right arrow)">›</button>
+      <output for="tick" id="counter" class="mono"></output>
+      <div class="rail"><input id="tick" type="range" min="0" max="59" value="0" aria-label="Decision tick"><div id="marks"></div></div>
+      <label class="sr" for="speed">Playback speed</label><select id="speed"><option value="840">½×</option><option selected value="420">1×</option><option value="210">2×</option><option value="105">4×</option></select>
+    </div>
+    <div class="events"><button id="jump"></button><button id="revoke"></button><button id="complete"></button></div>
+  </div>
+  <div class="footnote" id="truth"></div>
+ </article>
+ <aside class="card choices" aria-labelledby="decisionTitle">
+    <div class="bar"><h2 id="decisionTitle">Controller view</h2><span class="badge" id="status"></span></div>
+    <div class="inside">
+     <div class="packet"><span class="small">Wire · 4 B</span><code id="wire"></code></div>
+     <div class="patches">
+      <figure><figcaption>Raw walls</figcaption><div class="patch" id="raw"></div></figure>
+      <figure><figcaption>Packet view</figcaption><div class="patch" id="corrected"></div></figure>
+     </div>
+     <div class="patchlegend"><span>● Agent</span><span>◆ Food</span><span>↗ Flipped cell</span></div>
+     <div class="proposals" id="proposals"></div>
+     <div class="reason" id="reason"></div>
+     <div class="budget" id="budget"></div>
+     <details><summary>Inspect the decision</summary><div id="evidence"></div></details>
+    </div>
+ </aside>
+ </div>
+ <div class="legend instruction"><span><kbd>←</kbd><kbd>→</kbd> step</span><span><kbd>Space</kbd> play or pause</span><span><kbd>Home</kbd> first</span><span><kbd>End</kbd> finish</span><span>Ticks start at zero. Positions precede the selected move.</span></div>
+ <p class="sr" id="announcer" aria-live="polite"></p>
+</section>
+<section id="results" aria-labelledby="resultsTitle">
+ <div class="sectionhead"><div><div class="small over"><i></i> Observed · full cohort</div><h2 id="resultsTitle">Does the correction help?</h2></div>
+ <div id="resultHeading" class="badge"></div></div>
+ <p id="summary"></p>
+ <div id="stats" class="card block"></div>
+ <div class="card block">
+  <div class="blockhead"><h3>Recipient outcomes</h3><span class="muted">Matched by donor, layout and exogenous events</span></div>
+  <div class="scroll" tabindex="0" aria-label="Recipient scores by condition">
+    <table id="outcomes"><thead><tr><th scope="col">Condition</th><th scope="col">Trials</th><th scope="col" class="mint">Two memories</th><th scope="col" class="blue">Mapper</th><th scope="col">Rescues</th><th scope="col">Ties</th><th scope="col">Lost wins</th><th scope="col">Δ pp</th></tr></thead><tbody></tbody></table>
+  </div>
+  <p class="note">A rescue means the candidate won where the mapper failed. A tie includes two failures. The four primary rows share equal weight. Each structured pair has the same number of layout repeats.</p>
+ </div>
+ <div id="compare" class="card block">
+  <div class="blockhead"><h3>Compare a control</h3>
+   <label class="flex" for="control">Control <select id="control"></select></label>
+  </div>
+  <p id="controlInfo" aria-live="polite"></p>
+  <div class="comparison" id="methods"></div>
+  <div id="against" class="scroll" tabindex="0" aria-label="Matched candidate and selected control"></div>
+  <p class="note">Controls are ordered by observed joint score. These comparisons are descriptive. The six decision tests always use the mapper selected on validation. Bars show the mean primary joint score on a 0–100% scale.</p>
+ </div>
+ <div id="history" class="card block"></div>
+ <div id="replica" class="card block"></div>
+</section>
+<section id="projection" aria-labelledby="projectionTitle">
+ <div class="sectionhead"><div><div class="small over amber">Projection · scenario only</div><h2 id="projectionTitle">What if the sensor stays?</h2></div></div>
+ <p class="sub">Reweight retained and replaced sensors, then share one donor mission across recipients. These scenarios use fixed observed rates.</p>
+ <div class="card mixture">
+  <div class="params">
+    <div class="flex"><label for="retention">Sensor retained</label><output for="retention" class="mono" id="percent"></output></div>
+    <input id="retention" min="0" max="100" step="25" value="50" type="range">
+    <div class="flex"><label for="alternative">Replacement</label><select id="alternative"><option value="random">Random</option><option value="structured">Structured</option></select></div>
+    <div class="flex"><label for="reuse">Recipients per donor</label><select id="reuse"><option>1</option><option>2</option><option>4</option><option>8</option></select></div>
+  </div><div id="projected" aria-live="polite"></div>
+ </div>
+</section>
+<section id="method">
+ <details class="card block"><summary>Reading the evidence</summary>
+ <p>Each APEX sender goes east and south, with both attempts charged. It sends a single little-endian word after its final normal observation. A set bit 25 marks a complete mask, while four zero bytes mean abstention. The sender then disconnects.</p>
+ <p>On the recipient side, the agent sees walls and resources within two cells, its previous command and a pickup bit. It never sees the map, its position or an executed-movement flag. When usable, the packet changes only the 25 wall bits. The mapper follows resources or explores frontiers. The candidate keeps a local recurrent history and compares it with one under the packet. The mapper follows the same factual prefix in the background.</p>
+ <p>The candidate can spend two diagnostic attempts in ticks 0–7, even if a move is blocked or identical to an ordinary task action. Raw and corrected views share the same command and pickup. Once the policy has rejected the packet, it cannot reactivate it. A later complete local solution also takes priority.</p>
+ <p>Replay examples favor visible disagreements and probes. They illustrate mechanisms. The score tables use all cases, including failed senders and abstentions. Every value is conditional on the specified checkpoints and simulators.</p>
+ <div class="receipts" id="receipts"></div></details>
+</section>
+</main>
+<footer><div class="wrap top"><span class="small">PARALLAX &nbsp; / &nbsp; CPU research archive</span><a href="#replay">Back to replay ↑</a></div></footer>
+<script type="application/json" id="data"><!--DATA--></script>
+<script><!--SCRIPT--></script>
+</body>
+</html>

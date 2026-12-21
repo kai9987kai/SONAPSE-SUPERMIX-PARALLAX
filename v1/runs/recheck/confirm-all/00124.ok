@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "calls": 28782,
+    "conditions": 31,
+    "receivers": 620,
+    "sender_ticks": 401,
+    "senders": 16,
+    "ticks": 29103
+  },
+  "cpu_s": 6.421875,
+  "end": "2026-12-21T15:12:32+00:00",
+  "groups": [
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1989,
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999
+  ],
+  "index": 124,
+  "key": "006f9a5f3727d19fba27e7de045ba3dbcaaf5e4265cf9bac31e2db1bccbdbb6a",
+  "matched": "3f5e70c64a4a0302b80c4ed2dde13d7befb8f96d72f133f5af287637eb630b17",
+  "seconds": 12.875,
+  "start": "2026-12-21T15:12:19+00:00"
+}

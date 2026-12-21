@@ -1,0 +1,17 @@
+{
+  "bytes": 440,
+  "count": 8,
+  "cpu_s": 0.09375,
+  "end": "2026-12-21T12:41:25+00:00",
+  "exceptions": [],
+  "key": "fa2f7b000e78e81f5a85ff35e777ac1fb4e85b926beb4fcf8bd9cce720204b8d",
+  "last_start": "2026-12-21T12:41:25+00:00",
+  "last_wall_s": 0.26600000000325963,
+  "schema": "parallax/1",
+  "shards": [
+    "a7e261e7f7e47ec7ca7f013f85e4fb79ebf7aa4c60ecc63feed721314b2434a7"
+  ],
+  "start": "2026-12-21T12:41:25+00:00",
+  "worker_s": 0.10899999999674037,
+  "workers_last": 1
+}

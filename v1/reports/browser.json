@@ -1,0 +1,173 @@
+{
+  "checks": [
+    {
+      "browser": "chromium",
+      "checked": [
+        "full routes",
+        "case selection",
+        "outcome jumps",
+        "tick slider",
+        "rejection",
+        "divergence",
+        "solve",
+        "playback",
+        "speed",
+        "steps",
+        "details",
+        "score table",
+        "projection inputs",
+        "sections",
+        "deep link",
+        "blocked agreement",
+        "zero marker",
+        "bound geometry"
+      ],
+      "controls": 19,
+      "errors": [],
+      "examples": 32,
+      "external_requests": [],
+      "keyboard": true,
+      "local_file": true,
+      "offline": true,
+      "pilot": {
+        "case_count": 256,
+        "controls": [
+          "twins",
+          "stress",
+          "caseId",
+          "next",
+          "prev",
+          "rate"
+        ],
+        "panels": 2
+      },
+      "projections": 40,
+      "reduced_motion": true,
+      "version": "159.0.8154.6",
+      "viewports": [
+        [
+          1400,
+          970
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          1024,
+          768
+        ],
+        [
+          901,
+          740
+        ],
+        [
+          820,
+          1080
+        ],
+        [
+          680,
+          850
+        ],
+        [
+          480,
+          850
+        ],
+        [
+          390,
+          844
+        ],
+        [
+          320,
+          680
+        ]
+      ]
+    },
+    {
+      "browser": "chrome",
+      "checked": [
+        "full routes",
+        "case selection",
+        "outcome jumps",
+        "tick slider",
+        "rejection",
+        "divergence",
+        "solve",
+        "playback",
+        "speed",
+        "steps",
+        "details",
+        "score table",
+        "projection inputs",
+        "sections",
+        "deep link",
+        "blocked agreement",
+        "zero marker",
+        "bound geometry"
+      ],
+      "controls": 19,
+      "errors": [],
+      "examples": 32,
+      "external_requests": [],
+      "keyboard": true,
+      "local_file": true,
+      "offline": true,
+      "pilot": {
+        "case_count": 256,
+        "controls": [
+          "twins",
+          "stress",
+          "caseId",
+          "next",
+          "prev",
+          "rate"
+        ],
+        "panels": 2
+      },
+      "projections": 40,
+      "reduced_motion": true,
+      "version": "159.0.8154.110",
+      "viewports": [
+        [
+          1400,
+          970
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          1024,
+          768
+        ],
+        [
+          901,
+          740
+        ],
+        [
+          820,
+          1080
+        ],
+        [
+          680,
+          850
+        ],
+        [
+          480,
+          850
+        ],
+        [
+          390,
+          844
+        ],
+        [
+          320,
+          680
+        ]
+      ]
+    }
+  ],
+  "pilot_viewer": "363907ae92c41ec12c4cc2251c4558eb807b5b307feaab663000ea772363b009",
+  "playwright": "1.65.2",
+  "viewer": "f13c98acc60e4a811c8a73b0135869c21e0658aafd9692de5ee6effcf0b91756"
+}

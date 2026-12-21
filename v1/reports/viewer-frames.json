@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "chrome": {
+      "counts": {
+        "candidate_actions": 1593,
+        "examples": 32,
+        "frames": 1830,
+        "mapper_actions": 1647,
+        "maps": 3660,
+        "sensor_cells": 91500
+      },
+      "errors": [],
+      "offline": true,
+      "version": "159.0.8154.110"
+    },
+    "chromium": {
+      "counts": {
+        "candidate_actions": 1593,
+        "examples": 32,
+        "frames": 1830,
+        "mapper_actions": 1647,
+        "maps": 3660,
+        "sensor_cells": 91500
+      },
+      "errors": [],
+      "offline": true,
+      "version": "159.0.8154.6"
+    }
+  },
+  "ended": "2026-12-21T15:20:41+00:00",
+  "index": "e75df08138e3853a9e16c2e4489386f0b88a163bfa5542db6b2a586589166cf0",
+  "playwright": "1.65.2",
+  "program": "8fe083815f913ac8b3c83bc571170a9b5131fd7babf4b007447e302d3e25a135",
+  "schema": "parallax/frames-v1",
+  "scope": "Every slider position, including terminal displays. Repeated end poses and inactive sensor cells included.",
+  "started": "2026-12-21T15:19:19+00:00",
+  "viewer": "f13c98acc60e4a811c8a73b0135869c21e0658aafd9692de5ee6effcf0b91756"
+}

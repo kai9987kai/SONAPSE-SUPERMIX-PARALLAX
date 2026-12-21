@@ -1,0 +1,1953 @@
+{
+  "examples": [
+    {
+      "group": 6517,
+      "label": "loss",
+      "regime": "delay",
+      "selection": "loss"
+    },
+    {
+      "group": 4709,
+      "label": "rescue",
+      "regime": "delay",
+      "selection": "rescue"
+    },
+    {
+      "group": 320,
+      "label": "tie",
+      "regime": "delay",
+      "selection": "tie"
+    },
+    {
+      "group": 6822,
+      "label": "loss",
+      "regime": "false_wall",
+      "selection": "loss"
+    },
+    {
+      "group": 4633,
+      "label": "rescue",
+      "regime": "false_wall",
+      "selection": "rescue"
+    },
+    {
+      "group": 320,
+      "label": "tie",
+      "regime": "false_wall",
+      "selection": "tie"
+    },
+    {
+      "group": 5684,
+      "label": "loss",
+      "regime": "flicker",
+      "selection": "loss"
+    },
+    {
+      "group": 1197,
+      "label": "rescue",
+      "regime": "flicker",
+      "selection": "rescue"
+    },
+    {
+      "group": 323,
+      "label": "tie",
+      "regime": "flicker",
+      "selection": "tie"
+    },
+    {
+      "group": 109,
+      "label": "loss",
+      "regime": "healthy",
+      "selection": "loss"
+    },
+    {
+      "group": 3931,
+      "label": "rescue",
+      "regime": "healthy",
+      "selection": "rescue"
+    },
+    {
+      "group": 3786,
+      "label": "tie",
+      "regime": "healthy",
+      "selection": "tie"
+    },
+    {
+      "group": 4273,
+      "label": "loss",
+      "regime": "mid_swap",
+      "selection": "loss"
+    },
+    {
+      "group": 2997,
+      "label": "rescue",
+      "regime": "mid_swap",
+      "selection": "rescue"
+    },
+    {
+      "group": 320,
+      "label": "tie",
+      "regime": "mid_swap",
+      "selection": "tie"
+    },
+    {
+      "group": 2997,
+      "label": "tie",
+      "regime": "missing",
+      "selection": "tie"
+    },
+    {
+      "group": 1474,
+      "label": "loss",
+      "regime": "persistent",
+      "selection": "loss"
+    },
+    {
+      "group": 320,
+      "label": "rescue",
+      "regime": "persistent",
+      "selection": "rescue"
+    },
+    {
+      "group": 494,
+      "label": "tie",
+      "regime": "persistent",
+      "selection": "tie"
+    },
+    {
+      "group": 74,
+      "label": "loss",
+      "regime": "random",
+      "selection": "loss"
+    },
+    {
+      "group": 1320,
+      "label": "rescue",
+      "regime": "random",
+      "selection": "rescue"
+    },
+    {
+      "group": 37,
+      "label": "tie",
+      "regime": "random",
+      "selection": "tie"
+    },
+    {
+      "group": 494,
+      "label": "loss",
+      "regime": "scene",
+      "selection": "loss"
+    },
+    {
+      "group": 320,
+      "label": "rescue",
+      "regime": "scene",
+      "selection": "rescue"
+    },
+    {
+      "group": 633,
+      "label": "tie",
+      "regime": "scene",
+      "selection": "tie"
+    },
+    {
+      "group": 514,
+      "label": "loss",
+      "regime": "stale_healthy",
+      "selection": "loss"
+    },
+    {
+      "group": 1320,
+      "label": "rescue",
+      "regime": "stale_healthy",
+      "selection": "rescue"
+    },
+    {
+      "group": 14,
+      "label": "tie",
+      "regime": "stale_healthy",
+      "selection": "tie"
+    },
+    {
+      "group": 2851,
+      "label": "loss",
+      "regime": "structured",
+      "selection": "blocked_agreement"
+    },
+    {
+      "group": 410,
+      "label": "loss",
+      "regime": "structured",
+      "selection": "loss"
+    },
+    {
+      "group": 259,
+      "label": "rescue",
+      "regime": "structured",
+      "selection": "rescue"
+    },
+    {
+      "group": 49,
+      "label": "tie",
+      "regime": "structured",
+      "selection": "tie"
+    }
+  ],
+  "failures": [
+    {
+      "group": 21,
+      "method": "D1",
+      "regime": "delay"
+    },
+    {
+      "group": 21,
+      "method": "D2",
+      "regime": "delay"
+    },
+    {
+      "group": 11,
+      "method": "I1",
+      "regime": "delay"
+    },
+    {
+      "group": 21,
+      "method": "I2",
+      "regime": "delay"
+    },
+    {
+      "group": 11,
+      "method": "axis",
+      "regime": "delay"
+    },
+    {
+      "group": 11,
+      "method": "benefit",
+      "regime": "delay"
+    },
+    {
+      "group": 75,
+      "method": "clean",
+      "regime": "delay"
+    },
+    {
+      "group": 21,
+      "method": "consistent",
+      "regime": "delay"
+    },
+    {
+      "group": 11,
+      "method": "empty",
+      "regime": "delay"
+    },
+    {
+      "group": 11,
+      "method": "ignorant",
+      "regime": "delay"
+    },
+    {
+      "group": 11,
+      "method": "linear",
+      "regime": "delay"
+    },
+    {
+      "group": 11,
+      "method": "map_check",
+      "regime": "delay"
+    },
+    {
+      "group": 11,
+      "method": "map_hint",
+      "regime": "delay"
+    },
+    {
+      "group": 11,
+      "method": "mapper",
+      "regime": "delay"
+    },
+    {
+      "group": 21,
+      "method": "oracle",
+      "regime": "delay"
+    },
+    {
+      "group": 11,
+      "method": "prior",
+      "regime": "delay"
+    },
+    {
+      "group": 11,
+      "method": "raw",
+      "regime": "delay"
+    },
+    {
+      "group": 11,
+      "method": "shuffled",
+      "regime": "delay"
+    },
+    {
+      "group": 11,
+      "method": "task_first",
+      "regime": "delay"
+    },
+    {
+      "group": 21,
+      "method": "trust",
+      "regime": "delay"
+    },
+    {
+      "group": 11,
+      "method": "D1",
+      "regime": "false_wall"
+    },
+    {
+      "group": 11,
+      "method": "D2",
+      "regime": "false_wall"
+    },
+    {
+      "group": 11,
+      "method": "I1",
+      "regime": "false_wall"
+    },
+    {
+      "group": 11,
+      "method": "I2",
+      "regime": "false_wall"
+    },
+    {
+      "group": 11,
+      "method": "axis",
+      "regime": "false_wall"
+    },
+    {
+      "group": 11,
+      "method": "benefit",
+      "regime": "false_wall"
+    },
+    {
+      "group": 75,
+      "method": "clean",
+      "regime": "false_wall"
+    },
+    {
+      "group": 11,
+      "method": "consistent",
+      "regime": "false_wall"
+    },
+    {
+      "group": 11,
+      "method": "empty",
+      "regime": "false_wall"
+    },
+    {
+      "group": 11,
+      "method": "ignorant",
+      "regime": "false_wall"
+    },
+    {
+      "group": 11,
+      "method": "linear",
+      "regime": "false_wall"
+    },
+    {
+      "group": 11,
+      "method": "map_check",
+      "regime": "false_wall"
+    },
+    {
+      "group": 11,
+      "method": "map_hint",
+      "regime": "false_wall"
+    },
+    {
+      "group": 11,
+      "method": "mapper",
+      "regime": "false_wall"
+    },
+    {
+      "group": 25,
+      "method": "oracle",
+      "regime": "false_wall"
+    },
+    {
+      "group": 11,
+      "method": "prior",
+      "regime": "false_wall"
+    },
+    {
+      "group": 11,
+      "method": "raw",
+      "regime": "false_wall"
+    },
+    {
+      "group": 11,
+      "method": "shuffled",
+      "regime": "false_wall"
+    },
+    {
+      "group": 11,
+      "method": "task_first",
+      "regime": "false_wall"
+    },
+    {
+      "group": 25,
+      "method": "trust",
+      "regime": "false_wall"
+    },
+    {
+      "group": 21,
+      "method": "D1",
+      "regime": "flicker"
+    },
+    {
+      "group": 21,
+      "method": "D2",
+      "regime": "flicker"
+    },
+    {
+      "group": 11,
+      "method": "I1",
+      "regime": "flicker"
+    },
+    {
+      "group": 11,
+      "method": "I2",
+      "regime": "flicker"
+    },
+    {
+      "group": 21,
+      "method": "axis",
+      "regime": "flicker"
+    },
+    {
+      "group": 21,
+      "method": "benefit",
+      "regime": "flicker"
+    },
+    {
+      "group": 75,
+      "method": "clean",
+      "regime": "flicker"
+    },
+    {
+      "group": 11,
+      "method": "consistent",
+      "regime": "flicker"
+    },
+    {
+      "group": 21,
+      "method": "empty",
+      "regime": "flicker"
+    },
+    {
+      "group": 21,
+      "method": "ignorant",
+      "regime": "flicker"
+    },
+    {
+      "group": 21,
+      "method": "linear",
+      "regime": "flicker"
+    },
+    {
+      "group": 21,
+      "method": "map_check",
+      "regime": "flicker"
+    },
+    {
+      "group": 21,
+      "method": "map_hint",
+      "regime": "flicker"
+    },
+    {
+      "group": 21,
+      "method": "mapper",
+      "regime": "flicker"
+    },
+    {
+      "group": 11,
+      "method": "oracle",
+      "regime": "flicker"
+    },
+    {
+      "group": 21,
+      "method": "prior",
+      "regime": "flicker"
+    },
+    {
+      "group": 11,
+      "method": "raw",
+      "regime": "flicker"
+    },
+    {
+      "group": 21,
+      "method": "shuffled",
+      "regime": "flicker"
+    },
+    {
+      "group": 21,
+      "method": "task_first",
+      "regime": "flicker"
+    },
+    {
+      "group": 11,
+      "method": "trust",
+      "regime": "flicker"
+    },
+    {
+      "group": 10,
+      "method": "D1",
+      "regime": "healthy"
+    },
+    {
+      "group": 10,
+      "method": "D2",
+      "regime": "healthy"
+    },
+    {
+      "group": 10,
+      "method": "I1",
+      "regime": "healthy"
+    },
+    {
+      "group": 10,
+      "method": "I2",
+      "regime": "healthy"
+    },
+    {
+      "group": 43,
+      "method": "axis",
+      "regime": "healthy"
+    },
+    {
+      "group": 43,
+      "method": "benefit",
+      "regime": "healthy"
+    },
+    {
+      "group": 10,
+      "method": "clean",
+      "regime": "healthy"
+    },
+    {
+      "group": 10,
+      "method": "consistent",
+      "regime": "healthy"
+    },
+    {
+      "group": 43,
+      "method": "empty",
+      "regime": "healthy"
+    },
+    {
+      "group": 43,
+      "method": "ignorant",
+      "regime": "healthy"
+    },
+    {
+      "group": 43,
+      "method": "linear",
+      "regime": "healthy"
+    },
+    {
+      "group": 43,
+      "method": "map_check",
+      "regime": "healthy"
+    },
+    {
+      "group": 43,
+      "method": "map_hint",
+      "regime": "healthy"
+    },
+    {
+      "group": 43,
+      "method": "mapper",
+      "regime": "healthy"
+    },
+    {
+      "group": 10,
+      "method": "oracle",
+      "regime": "healthy"
+    },
+    {
+      "group": 43,
+      "method": "prior",
+      "regime": "healthy"
+    },
+    {
+      "group": 10,
+      "method": "raw",
+      "regime": "healthy"
+    },
+    {
+      "group": 43,
+      "method": "shuffled",
+      "regime": "healthy"
+    },
+    {
+      "group": 43,
+      "method": "task_first",
+      "regime": "healthy"
+    },
+    {
+      "group": 10,
+      "method": "trust",
+      "regime": "healthy"
+    },
+    {
+      "group": 127,
+      "method": "D1",
+      "regime": "mid_swap"
+    },
+    {
+      "group": 127,
+      "method": "D2",
+      "regime": "mid_swap"
+    },
+    {
+      "group": 127,
+      "method": "I1",
+      "regime": "mid_swap"
+    },
+    {
+      "group": 127,
+      "method": "I2",
+      "regime": "mid_swap"
+    },
+    {
+      "group": 25,
+      "method": "axis",
+      "regime": "mid_swap"
+    },
+    {
+      "group": 21,
+      "method": "benefit",
+      "regime": "mid_swap"
+    },
+    {
+      "group": 75,
+      "method": "clean",
+      "regime": "mid_swap"
+    },
+    {
+      "group": 127,
+      "method": "consistent",
+      "regime": "mid_swap"
+    },
+    {
+      "group": 25,
+      "method": "empty",
+      "regime": "mid_swap"
+    },
+    {
+      "group": 25,
+      "method": "ignorant",
+      "regime": "mid_swap"
+    },
+    {
+      "group": 25,
+      "method": "linear",
+      "regime": "mid_swap"
+    },
+    {
+      "group": 25,
+      "method": "map_check",
+      "regime": "mid_swap"
+    },
+    {
+      "group": 21,
+      "method": "map_hint",
+      "regime": "mid_swap"
+    },
+    {
+      "group": 25,
+      "method": "mapper",
+      "regime": "mid_swap"
+    },
+    {
+      "group": 75,
+      "method": "oracle",
+      "regime": "mid_swap"
+    },
+    {
+      "group": 25,
+      "method": "prior",
+      "regime": "mid_swap"
+    },
+    {
+      "group": 11,
+      "method": "raw",
+      "regime": "mid_swap"
+    },
+    {
+      "group": 25,
+      "method": "shuffled",
+      "regime": "mid_swap"
+    },
+    {
+      "group": 21,
+      "method": "task_first",
+      "regime": "mid_swap"
+    },
+    {
+      "group": 11,
+      "method": "trust",
+      "regime": "mid_swap"
+    },
+    {
+      "group": 11,
+      "method": "D1",
+      "regime": "missing"
+    },
+    {
+      "group": 11,
+      "method": "D2",
+      "regime": "missing"
+    },
+    {
+      "group": 11,
+      "method": "I1",
+      "regime": "missing"
+    },
+    {
+      "group": 11,
+      "method": "I2",
+      "regime": "missing"
+    },
+    {
+      "group": 11,
+      "method": "axis",
+      "regime": "missing"
+    },
+    {
+      "group": 11,
+      "method": "benefit",
+      "regime": "missing"
+    },
+    {
+      "group": 75,
+      "method": "clean",
+      "regime": "missing"
+    },
+    {
+      "group": 11,
+      "method": "consistent",
+      "regime": "missing"
+    },
+    {
+      "group": 11,
+      "method": "empty",
+      "regime": "missing"
+    },
+    {
+      "group": 11,
+      "method": "ignorant",
+      "regime": "missing"
+    },
+    {
+      "group": 11,
+      "method": "linear",
+      "regime": "missing"
+    },
+    {
+      "group": 11,
+      "method": "map_check",
+      "regime": "missing"
+    },
+    {
+      "group": 11,
+      "method": "map_hint",
+      "regime": "missing"
+    },
+    {
+      "group": 11,
+      "method": "mapper",
+      "regime": "missing"
+    },
+    {
+      "group": 11,
+      "method": "oracle",
+      "regime": "missing"
+    },
+    {
+      "group": 11,
+      "method": "prior",
+      "regime": "missing"
+    },
+    {
+      "group": 11,
+      "method": "raw",
+      "regime": "missing"
+    },
+    {
+      "group": 11,
+      "method": "shuffled",
+      "regime": "missing"
+    },
+    {
+      "group": 11,
+      "method": "task_first",
+      "regime": "missing"
+    },
+    {
+      "group": 11,
+      "method": "trust",
+      "regime": "missing"
+    },
+    {
+      "group": 4,
+      "method": "D1",
+      "regime": "persistent"
+    },
+    {
+      "group": 4,
+      "method": "D2",
+      "regime": "persistent"
+    },
+    {
+      "group": 0,
+      "method": "I1",
+      "regime": "persistent"
+    },
+    {
+      "group": 0,
+      "method": "I2",
+      "regime": "persistent"
+    },
+    {
+      "group": 23,
+      "method": "axis",
+      "regime": "persistent"
+    },
+    {
+      "group": 21,
+      "method": "benefit",
+      "regime": "persistent"
+    },
+    {
+      "group": 0,
+      "method": "clean",
+      "regime": "persistent"
+    },
+    {
+      "group": 4,
+      "method": "consistent",
+      "regime": "persistent"
+    },
+    {
+      "group": 23,
+      "method": "empty",
+      "regime": "persistent"
+    },
+    {
+      "group": 23,
+      "method": "ignorant",
+      "regime": "persistent"
+    },
+    {
+      "group": 23,
+      "method": "linear",
+      "regime": "persistent"
+    },
+    {
+      "group": 23,
+      "method": "map_check",
+      "regime": "persistent"
+    },
+    {
+      "group": 21,
+      "method": "map_hint",
+      "regime": "persistent"
+    },
+    {
+      "group": 23,
+      "method": "mapper",
+      "regime": "persistent"
+    },
+    {
+      "group": 0,
+      "method": "oracle",
+      "regime": "persistent"
+    },
+    {
+      "group": 23,
+      "method": "prior",
+      "regime": "persistent"
+    },
+    {
+      "group": 0,
+      "method": "raw",
+      "regime": "persistent"
+    },
+    {
+      "group": 23,
+      "method": "shuffled",
+      "regime": "persistent"
+    },
+    {
+      "group": 21,
+      "method": "task_first",
+      "regime": "persistent"
+    },
+    {
+      "group": 0,
+      "method": "trust",
+      "regime": "persistent"
+    },
+    {
+      "group": 16,
+      "method": "D1",
+      "regime": "random"
+    },
+    {
+      "group": 16,
+      "method": "D2",
+      "regime": "random"
+    },
+    {
+      "group": 16,
+      "method": "I1",
+      "regime": "random"
+    },
+    {
+      "group": 16,
+      "method": "I2",
+      "regime": "random"
+    },
+    {
+      "group": 14,
+      "method": "axis",
+      "regime": "random"
+    },
+    {
+      "group": 14,
+      "method": "benefit",
+      "regime": "random"
+    },
+    {
+      "group": 0,
+      "method": "clean",
+      "regime": "random"
+    },
+    {
+      "group": 4,
+      "method": "consistent",
+      "regime": "random"
+    },
+    {
+      "group": 16,
+      "method": "empty",
+      "regime": "random"
+    },
+    {
+      "group": 14,
+      "method": "ignorant",
+      "regime": "random"
+    },
+    {
+      "group": 16,
+      "method": "linear",
+      "regime": "random"
+    },
+    {
+      "group": 16,
+      "method": "map_check",
+      "regime": "random"
+    },
+    {
+      "group": 16,
+      "method": "map_hint",
+      "regime": "random"
+    },
+    {
+      "group": 16,
+      "method": "mapper",
+      "regime": "random"
+    },
+    {
+      "group": 0,
+      "method": "oracle",
+      "regime": "random"
+    },
+    {
+      "group": 14,
+      "method": "prior",
+      "regime": "random"
+    },
+    {
+      "group": 0,
+      "method": "raw",
+      "regime": "random"
+    },
+    {
+      "group": 14,
+      "method": "shuffled",
+      "regime": "random"
+    },
+    {
+      "group": 16,
+      "method": "task_first",
+      "regime": "random"
+    },
+    {
+      "group": 0,
+      "method": "trust",
+      "regime": "random"
+    },
+    {
+      "group": 0,
+      "method": "D1",
+      "regime": "scene"
+    },
+    {
+      "group": 0,
+      "method": "D2",
+      "regime": "scene"
+    },
+    {
+      "group": 0,
+      "method": "I1",
+      "regime": "scene"
+    },
+    {
+      "group": 0,
+      "method": "I2",
+      "regime": "scene"
+    },
+    {
+      "group": 23,
+      "method": "axis",
+      "regime": "scene"
+    },
+    {
+      "group": 21,
+      "method": "benefit",
+      "regime": "scene"
+    },
+    {
+      "group": 0,
+      "method": "clean",
+      "regime": "scene"
+    },
+    {
+      "group": 0,
+      "method": "consistent",
+      "regime": "scene"
+    },
+    {
+      "group": 23,
+      "method": "empty",
+      "regime": "scene"
+    },
+    {
+      "group": 23,
+      "method": "ignorant",
+      "regime": "scene"
+    },
+    {
+      "group": 23,
+      "method": "linear",
+      "regime": "scene"
+    },
+    {
+      "group": 23,
+      "method": "map_check",
+      "regime": "scene"
+    },
+    {
+      "group": 21,
+      "method": "map_hint",
+      "regime": "scene"
+    },
+    {
+      "group": 23,
+      "method": "mapper",
+      "regime": "scene"
+    },
+    {
+      "group": 0,
+      "method": "oracle",
+      "regime": "scene"
+    },
+    {
+      "group": 23,
+      "method": "prior",
+      "regime": "scene"
+    },
+    {
+      "group": 0,
+      "method": "raw",
+      "regime": "scene"
+    },
+    {
+      "group": 23,
+      "method": "shuffled",
+      "regime": "scene"
+    },
+    {
+      "group": 21,
+      "method": "task_first",
+      "regime": "scene"
+    },
+    {
+      "group": 0,
+      "method": "trust",
+      "regime": "scene"
+    },
+    {
+      "group": 16,
+      "method": "D1",
+      "regime": "stale_healthy"
+    },
+    {
+      "group": 16,
+      "method": "D2",
+      "regime": "stale_healthy"
+    },
+    {
+      "group": 16,
+      "method": "I1",
+      "regime": "stale_healthy"
+    },
+    {
+      "group": 16,
+      "method": "I2",
+      "regime": "stale_healthy"
+    },
+    {
+      "group": 16,
+      "method": "axis",
+      "regime": "stale_healthy"
+    },
+    {
+      "group": 16,
+      "method": "benefit",
+      "regime": "stale_healthy"
+    },
+    {
+      "group": 0,
+      "method": "clean",
+      "regime": "stale_healthy"
+    },
+    {
+      "group": 0,
+      "method": "consistent",
+      "regime": "stale_healthy"
+    },
+    {
+      "group": 16,
+      "method": "empty",
+      "regime": "stale_healthy"
+    },
+    {
+      "group": 16,
+      "method": "ignorant",
+      "regime": "stale_healthy"
+    },
+    {
+      "group": 16,
+      "method": "linear",
+      "regime": "stale_healthy"
+    },
+    {
+      "group": 16,
+      "method": "map_check",
+      "regime": "stale_healthy"
+    },
+    {
+      "group": 16,
+      "method": "map_hint",
+      "regime": "stale_healthy"
+    },
+    {
+      "group": 16,
+      "method": "mapper",
+      "regime": "stale_healthy"
+    },
+    {
+      "group": 0,
+      "method": "oracle",
+      "regime": "stale_healthy"
+    },
+    {
+      "group": 16,
+      "method": "prior",
+      "regime": "stale_healthy"
+    },
+    {
+      "group": 0,
+      "method": "raw",
+      "regime": "stale_healthy"
+    },
+    {
+      "group": 16,
+      "method": "shuffled",
+      "regime": "stale_healthy"
+    },
+    {
+      "group": 16,
+      "method": "task_first",
+      "regime": "stale_healthy"
+    },
+    {
+      "group": 0,
+      "method": "trust",
+      "regime": "stale_healthy"
+    },
+    {
+      "group": 1,
+      "method": "D1",
+      "regime": "structured"
+    },
+    {
+      "group": 1,
+      "method": "D2",
+      "regime": "structured"
+    },
+    {
+      "group": 1,
+      "method": "I1",
+      "regime": "structured"
+    },
+    {
+      "group": 1,
+      "method": "I2",
+      "regime": "structured"
+    },
+    {
+      "group": 1,
+      "method": "axis",
+      "regime": "structured"
+    },
+    {
+      "group": 1,
+      "method": "benefit",
+      "regime": "structured"
+    },
+    {
+      "group": 1,
+      "method": "clean",
+      "regime": "structured"
+    },
+    {
+      "group": 1,
+      "method": "consistent",
+      "regime": "structured"
+    },
+    {
+      "group": 1,
+      "method": "empty",
+      "regime": "structured"
+    },
+    {
+      "group": 1,
+      "method": "ignorant",
+      "regime": "structured"
+    },
+    {
+      "group": 1,
+      "method": "linear",
+      "regime": "structured"
+    },
+    {
+      "group": 1,
+      "method": "map_check",
+      "regime": "structured"
+    },
+    {
+      "group": 1,
+      "method": "map_hint",
+      "regime": "structured"
+    },
+    {
+      "group": 1,
+      "method": "mapper",
+      "regime": "structured"
+    },
+    {
+      "group": 1,
+      "method": "oracle",
+      "regime": "structured"
+    },
+    {
+      "group": 1,
+      "method": "prior",
+      "regime": "structured"
+    },
+    {
+      "group": 1,
+      "method": "raw",
+      "regime": "structured"
+    },
+    {
+      "group": 1,
+      "method": "shuffled",
+      "regime": "structured"
+    },
+    {
+      "group": 1,
+      "method": "task_first",
+      "regime": "structured"
+    },
+    {
+      "group": 1,
+      "method": "trust",
+      "regime": "structured"
+    }
+  ],
+  "files": {
+    "00000-persistent-I1.agent.json.gz": "80dc37b4b11c1c4d7729dd076eba6d0e23473e54a03a3c14e6d9db35be867d82",
+    "00000-persistent-I1.audit.json.gz": "1781237bb79cbbe0b8f04685fc82114e40eb20af6da3aa84b3d2c8210bdb74c7",
+    "00000-persistent-I2.agent.json.gz": "a794c4e7f4e0ebc15d46be88c63fe3f9aa80798917362878c85d9ecaf847306f",
+    "00000-persistent-I2.audit.json.gz": "0773a08fe9cc9118e8da3106794c3c73c223d49f1f4402963eebd6dfe950a48d",
+    "00000-persistent-clean.agent.json.gz": "dd80fac976d805cc46a12126feebabdc2ffd7acb200022893b96cbf2aebb764a",
+    "00000-persistent-clean.audit.json.gz": "ba373595d86d2dbe3b05e9811828460e147a7c4bde83451d6def122f33251e80",
+    "00000-persistent-oracle.agent.json.gz": "de68bb86973884c56c88951a24504a50053968730b17cf4adad0eefed8dd1bcb",
+    "00000-persistent-oracle.audit.json.gz": "8a181a811a0fe97c047c6ecf9f40db445eab7dbc29d549643b29ae5f5248d0e4",
+    "00000-persistent-raw.agent.json.gz": "7942f371d2cd20c1aaa36a39259016e9b9b2a1a81f969a092d608f23c70253b0",
+    "00000-persistent-raw.audit.json.gz": "392f303273e07f3051d58df7ffbf5b517ee262938cd38cfbb00e28823f72c4be",
+    "00000-persistent-trust.agent.json.gz": "80dc37b4b11c1c4d7729dd076eba6d0e23473e54a03a3c14e6d9db35be867d82",
+    "00000-persistent-trust.audit.json.gz": "cb8011fb46ab7deceb6a5442c54fa1f225255f544bf7457ab197e9cf740aee7d",
+    "00000-random-clean.agent.json.gz": "dd80fac976d805cc46a12126feebabdc2ffd7acb200022893b96cbf2aebb764a",
+    "00000-random-clean.audit.json.gz": "05e0849c8573f51b3ff1411cb99bfa26db0b507bf65bc327dfaa0d28da8b60a7",
+    "00000-random-oracle.agent.json.gz": "2face0d05cdb8b18b901f9cece74d3a5250ab1b74cc03b8540eb7265bdc6d279",
+    "00000-random-oracle.audit.json.gz": "bc9d146f1deb9071bbc376f185bae4478d3fbd4ee8a354abbcf2dfc10b788a08",
+    "00000-random-raw.agent.json.gz": "0515f62c998653a3982cf526037adf7b4c6a25a348906e79b182a2a6bfbd248a",
+    "00000-random-raw.audit.json.gz": "7b1104475780c76c34c25aa7394de459f085f08a8d84eb8eb31169909b5648d9",
+    "00000-random-trust.agent.json.gz": "264fe0e128b13cf412f1f4ec47a804f583b3fceae05f35547ed607e96c14f5a7",
+    "00000-random-trust.audit.json.gz": "eac9560aed903bf191db9323e837d9951b598b35f300d07eacccd31dc5d833b3",
+    "00000-scene-D1.agent.json.gz": "a1099974c521fecc4874c48d22f7bb88241d54dfc37dc256dc998aeb74a52c4c",
+    "00000-scene-D1.audit.json.gz": "2b6388c109b4b9918f6e9c543ad0526a5010f980df9be0ac27050e3a59883bb3",
+    "00000-scene-D2.agent.json.gz": "72f75d27119f01e45eaef51a1dd401bb3f1b3ed5d7f7019c53777f59c46ca3f4",
+    "00000-scene-D2.audit.json.gz": "1643b3edee51d991b69a1ab9ba40690fb715c3224e5922fccb0240ead636dbdb",
+    "00000-scene-I1.agent.json.gz": "4d999c8a4b1b50b7c24cf2b036248045f6b0e654240281617ed904bb9be1f295",
+    "00000-scene-I1.audit.json.gz": "c1234e1d533510482651b551bbb885c2a806c2797de24ed7ed64d37d142673e8",
+    "00000-scene-I2.agent.json.gz": "0d61d0ffd769f5c4db09c6d4ea1a2640927b3d6a15b904c3793add0f584f42c0",
+    "00000-scene-I2.audit.json.gz": "adea365b2eaa0dd7a7f3b0a7d046ddccaadc5d7a1415cc2eab5f12e353be140c",
+    "00000-scene-clean.agent.json.gz": "5c9ee483684057f3c6883fc6e24e0b6b4f96bf70f0651a0d49cf64013ca9a584",
+    "00000-scene-clean.audit.json.gz": "2024ccdb2d9ae69dc4b812c22128ad932fc7f37a88554caffc0859f40165c4b9",
+    "00000-scene-consistent.agent.json.gz": "e1504c0a1bff56fb67cd714e59b639f802664b53639c167cafb93fd085a9e6d8",
+    "00000-scene-consistent.audit.json.gz": "0994b6836390ee02eec5e58d73d67cad2a550cd1dc1c0d4671b6a2bd3bac4539",
+    "00000-scene-oracle.agent.json.gz": "01491e1b969311a21aedaa715eb754459fb262848bbc9d2b9dcca074f45f6c8f",
+    "00000-scene-oracle.audit.json.gz": "90b395cc59f2e60ed7147e5c74bbb727ef8689c8f64b5f008f7d13680d869eda",
+    "00000-scene-raw.agent.json.gz": "84283286831e4e09cce5ee8d420b702fd3ee40c1e2ee9caeef5573b35f691cf7",
+    "00000-scene-raw.audit.json.gz": "daeb0862c709ef15c18f2602a7159acc1806e00bab7bd6867343cdc850076cea",
+    "00000-scene-trust.agent.json.gz": "bc8e70be10cb88f1ef224c5777191c4c22887190ef15d4d3d7791c3681c748d0",
+    "00000-scene-trust.audit.json.gz": "860c3cc71d272ef0b612ec0a19c77ec12652a0cb916988c23fea5fc2519e21b6",
+    "00000-sender.agent.json.gz": "e7d310ba71e928623967fc8c9ae6c774bfd2a03a531ee63f64b1efb8a46dfee6",
+    "00000-sender.audit.json.gz": "e885c4dad77f48619cc7c991f4cb060fc4cbc835a4b9261b1bc31c30e9b94d36",
+    "00000-stale_healthy-clean.agent.json.gz": "dd80fac976d805cc46a12126feebabdc2ffd7acb200022893b96cbf2aebb764a",
+    "00000-stale_healthy-clean.audit.json.gz": "ab9e29aba9255ecdee43c29407e9ae2e28698c6f4f4f0c466a42c132fff9594c",
+    "00000-stale_healthy-consistent.agent.json.gz": "dd80fac976d805cc46a12126feebabdc2ffd7acb200022893b96cbf2aebb764a",
+    "00000-stale_healthy-consistent.audit.json.gz": "0ff16997c57a9877164d3cd9a17efe4ae3eeeb5a31d6e84daa6966d5be829624",
+    "00000-stale_healthy-oracle.agent.json.gz": "73943e1ee60f7205d0f793e5ca3c1649a1c39e4c0739634f8362cb5075dcc6f1",
+    "00000-stale_healthy-oracle.audit.json.gz": "be2c553cacd9fda6ee608149f7e397a4f19a5e590f62dbea1174da81c68ccf01",
+    "00000-stale_healthy-raw.agent.json.gz": "dd80fac976d805cc46a12126feebabdc2ffd7acb200022893b96cbf2aebb764a",
+    "00000-stale_healthy-raw.audit.json.gz": "f03e4ce95cdbbac59a874871efb80baa9b367dccee2cd1bce02702a8defaa369",
+    "00000-stale_healthy-trust.agent.json.gz": "7684631c80892acd48149a867d30d21fc0a14c4da876ca4aa2249e50ade1cbe1",
+    "00000-stale_healthy-trust.audit.json.gz": "33a7a0d73e0312c5b2dcd548e488ae0a370d114c65cc79ad13855e7d568403fc",
+    "00001-sender.agent.json.gz": "b9be2950dd0aaa387aeda7ce5ab33f4dd72858af22d3897d74de9cf7a093084c",
+    "00001-sender.audit.json.gz": "9e63c94354041274523aaf8f6a7d5b811a95d1042aed8e5f3a4a0f8e6e2145ec",
+    "00001-structured-D1.agent.json.gz": "1c74fe012077fcbbfda48db26e2a0396142c1c7ed0d37541057ea11992331d99",
+    "00001-structured-D1.audit.json.gz": "fad73fb5878b488014a95e71803a820269acdc6b4223f3b44538c1c0c9c42afd",
+    "00001-structured-D2.agent.json.gz": "1c74fe012077fcbbfda48db26e2a0396142c1c7ed0d37541057ea11992331d99",
+    "00001-structured-D2.audit.json.gz": "5de0adaaa1b4d6eba68c5b13227c1ad3fbf426ed2421d0efc30dad72c2eceec3",
+    "00001-structured-I1.agent.json.gz": "99f52c31d0e6589acc3924cdcd01e3ad4b05b3ce4db56ea68efa6a8fe3822c70",
+    "00001-structured-I1.audit.json.gz": "92f665246a5561f544a1c8a556eef233d5e8200aa28a282e778e6ff55684b734",
+    "00001-structured-I2.agent.json.gz": "3c2af8c59336892a9a0bff69a923b9b6016fca46791f40a0e5a876da76c413aa",
+    "00001-structured-I2.audit.json.gz": "6922c646d17549a0fb1021651e244b35cfffdab19aae3402d58d79f2bc2add69",
+    "00001-structured-axis.agent.json.gz": "83194acbd563c7d7e2dfad889e784d562693e8c2ef094bcca3aa156590108f83",
+    "00001-structured-axis.audit.json.gz": "68e427dcfc872e4510566a403c803600161c4230cc7ac1e98686473a2e393e62",
+    "00001-structured-benefit.agent.json.gz": "46058222a092bd2995893e9d6a29da9ee371eb0d4fdee5d852bbc87db88af0a3",
+    "00001-structured-benefit.audit.json.gz": "1d2534636731bb7675030f91bb39df9bd86d0891b610166831e13c9e0bbfca79",
+    "00001-structured-clean.agent.json.gz": "2f2a235766c8b43fa336666a8f24820ad31b1bf568985cffdeded0f7c5c49bab",
+    "00001-structured-clean.audit.json.gz": "a5be6077cae29ab69b23b50b7925121027b01f29595e8fd4eb3ec0007934086c",
+    "00001-structured-consistent.agent.json.gz": "bcd33fd3cd93c2a5eba98cfe7eabc882c3e4874a8eb843b34b91b0ed970712a3",
+    "00001-structured-consistent.audit.json.gz": "4f9592d66b8e305a0d45669c1d9eb14b188c9126808a76984394c248adba90fb",
+    "00001-structured-empty.agent.json.gz": "84b8f2d85c6b7c3e56e9dc4cb01b322cefc7bef968735ab109806345672ab2c0",
+    "00001-structured-empty.audit.json.gz": "27113cfddf34a3367a506692ba0d7a0db6a6a68f510ba44e56360b6b65132aa3",
+    "00001-structured-ignorant.agent.json.gz": "f742760ee391a1b539f24a82c11c684fbb37882372308cdb7e8ff3da8e585f78",
+    "00001-structured-ignorant.audit.json.gz": "678094f7d4ad58c13dd65c0633cf40c48a84a1d21965162312cd4206f296c2ec",
+    "00001-structured-linear.agent.json.gz": "8241106e4858f3b436f929bdec94d4ef4a05a864128fb844e7e0e207e700fd45",
+    "00001-structured-linear.audit.json.gz": "441660c8dcddc467950e0da8701a409eeec489544639a74d0700c3f1bdc1ec11",
+    "00001-structured-map_check.agent.json.gz": "94575993f69a362dd6636cf21ba5d471f309934f753173a52ca38cd80bb23ad6",
+    "00001-structured-map_check.audit.json.gz": "728b30f164e9e0a0edb3d335067f837158a4c2ec431cd4a6b3fd79ef668078fe",
+    "00001-structured-map_hint.agent.json.gz": "3dddabfef6969b199557cb4f851fddfbd5b2023473d63cd9ab334a32bffecea3",
+    "00001-structured-map_hint.audit.json.gz": "db24d4934457b8ef3b94d3dab30dedbcfb7b586e11d60dd9d40b0b36e988bd46",
+    "00001-structured-mapper.agent.json.gz": "c62ec0d43113f4f4af4fd34952a6b80dfadcd9ec0c25d86de93dcb67c4a532c0",
+    "00001-structured-mapper.audit.json.gz": "a12661b7ab78c666b07670631652250c4e4ddff1a7e3be3aa5d77a3e5b0f8886",
+    "00001-structured-oracle.agent.json.gz": "7f5fdcda57262c8bf6bc1190f6d667be405eb8ddad4465619f3fd5085a2fdd72",
+    "00001-structured-oracle.audit.json.gz": "be85bb15d0331063c0a6e29ae2a9f3ec11fcb03dae9622e9b132e20c84ba33c4",
+    "00001-structured-prior.agent.json.gz": "7327dbfe7d6acb5508f4d76f0df5dd62905e1759800c243579f908015ab83806",
+    "00001-structured-prior.audit.json.gz": "53f9bae28099869ffc413c50c76d6c3d3b9552ad2873c6b2b4bb051b75ce9c48",
+    "00001-structured-raw.agent.json.gz": "bcd33fd3cd93c2a5eba98cfe7eabc882c3e4874a8eb843b34b91b0ed970712a3",
+    "00001-structured-raw.audit.json.gz": "c1a8945b51000798736448d7d53104d1257bf1730bca990c8b3877a14eb5d020",
+    "00001-structured-shuffled.agent.json.gz": "c1ddfc71694de00872c5b3e9881aee52585924dd6e6cc1fe042eebb8c629db20",
+    "00001-structured-shuffled.audit.json.gz": "cc72c985dc26306284b9157a89bfc319e8a7b16d9fca7c7ac5502d9364ef3b33",
+    "00001-structured-task_first.agent.json.gz": "d09d5e06fe2c3943a39fbcb0dbb7f61b8995c3bce545fba1d151ea0b1ed2b2bd",
+    "00001-structured-task_first.audit.json.gz": "7ae2ff5ad8fee0d886b572fc2b5690aa42c93295c8706d6fa5c930d356efe2d1",
+    "00001-structured-trust.agent.json.gz": "99f52c31d0e6589acc3924cdcd01e3ad4b05b3ce4db56ea68efa6a8fe3822c70",
+    "00001-structured-trust.audit.json.gz": "fb381011962ca8bc5e3c22c87b76dfc115a453219f4c169b2cec8e9bd6c250c5",
+    "00004-persistent-D1.agent.json.gz": "a39a365364ba47b0bb8b22a009e3959072b83515b63bae4fdd6aab788120b962",
+    "00004-persistent-D1.audit.json.gz": "674815ff81bb9aadd9b85415fb7ff5ac6f74ece0f49a59cc3065b68b837020cb",
+    "00004-persistent-D2.agent.json.gz": "5af31fcdf10599e99317a892ccc10364ea90f0e870f280b453d3138f69ac7dc6",
+    "00004-persistent-D2.audit.json.gz": "64ab37ad30994f87b07908bab253a84e4eaeccac0be670f6ecb7aba23e2a914f",
+    "00004-persistent-consistent.agent.json.gz": "acbf37ebebe9d600d0a982bf8b6be0d846ba4f08222950a3dd3328605a3852e1",
+    "00004-persistent-consistent.audit.json.gz": "b4cca30e36514691bfd2e370aff6aa36fdf91868d9184e86ecf2c88bbf50fc17",
+    "00004-random-consistent.agent.json.gz": "ce4ffe03ff3c0efdd9cdc9ec10940f806ae26fd14eb6a57b403effe75d56bc14",
+    "00004-random-consistent.audit.json.gz": "15227f171cfb31f61208b554ce1889d090d899c010f9cc9145a906189adbe635",
+    "00004-sender.agent.json.gz": "1b6e7bffaa8c2e0cfda9b2228fa71bd9c109d075f9ebf259971c52adfb973b1f",
+    "00004-sender.audit.json.gz": "717a10f11d9f26ade69c33e23af993c94250ce3cdb7aca0094d7af96e6dba2e7",
+    "00010-healthy-D1.agent.json.gz": "ad8dc12af40849e151e981670870ade64d2c6218ede6540e963f4936d63a274a",
+    "00010-healthy-D1.audit.json.gz": "c0d118e6ecf2d5a14107b908632364bd8dc10b5481b273748e303a048ac51efe",
+    "00010-healthy-D2.agent.json.gz": "04f36e7a9dd89f83be2e04ea0584013b57dcffaba6ca9fc2c154b5d25d8f08fc",
+    "00010-healthy-D2.audit.json.gz": "973b319c87da3bd9281ca1d8b2a87957ab932842fe27d80219b0e06e09b0d7f0",
+    "00010-healthy-I1.agent.json.gz": "eebe007e8b1d280097fcddcad3274bfbeda651b02def8c833b65d71c06642d84",
+    "00010-healthy-I1.audit.json.gz": "5134f5314f4cb3794ee365ed87874caf3e74ca3ff5d988b2505ae9e702ff5f4f",
+    "00010-healthy-I2.agent.json.gz": "1445817e1270b0d40fe27af533f14adf871d613d18e85ea468e5857bd40608ae",
+    "00010-healthy-I2.audit.json.gz": "927de39c96b2963171ad85f5fae77d4fea4157f3bec993762be8ec62b3016f30",
+    "00010-healthy-clean.agent.json.gz": "2ec1cd7adbab571aef7312f98643aa3ff920a80930a90ff485f38a76094ccc9f",
+    "00010-healthy-clean.audit.json.gz": "1c2255bf5db5e312025ac1a9ad2c35ed7d0dac8de60598d0eb0b303e657b8cf9",
+    "00010-healthy-consistent.agent.json.gz": "2ec1cd7adbab571aef7312f98643aa3ff920a80930a90ff485f38a76094ccc9f",
+    "00010-healthy-consistent.audit.json.gz": "bac257af13821a2eb93d516ecde817ba63990898c247c84065a026d94f1853d5",
+    "00010-healthy-oracle.agent.json.gz": "df67b82ccd80638fc8752feebf953d93e3c68c37f8ca055213a2e66e43d752bf",
+    "00010-healthy-oracle.audit.json.gz": "67822cbd1e279ca4d05365bc5f2c1cfdac2030c92d82e16ba2a36df4ba7c11cc",
+    "00010-healthy-raw.agent.json.gz": "2ec1cd7adbab571aef7312f98643aa3ff920a80930a90ff485f38a76094ccc9f",
+    "00010-healthy-raw.audit.json.gz": "11195b68d61e4afd0b7c0dbba6cd792ff5c61bac75aee5d05e0ed294589f5bac",
+    "00010-healthy-trust.agent.json.gz": "eebe007e8b1d280097fcddcad3274bfbeda651b02def8c833b65d71c06642d84",
+    "00010-healthy-trust.audit.json.gz": "445f120dfd2135d5d6946a58fb91ce6826612e34fb1ab4d59fe10c32f38714fc",
+    "00010-sender.agent.json.gz": "117383baddcb89167a7be067262b58d56949ec4bfc5031818787fa6bae117453",
+    "00010-sender.audit.json.gz": "11bd418642b6043c6dcee42b8ec105f0b2261970c7856571e49fe04280140017",
+    "00011-delay-I1.agent.json.gz": "51b4d67ae78cd0e0f9bf0949f924af7f1eb02a9f3a58d4c94a27454f26ecc2fe",
+    "00011-delay-I1.audit.json.gz": "bfe7e0f51edd02996c09f115eabf2d4ab1799bc6f3186bc04e4c75d0a20ca11e",
+    "00011-delay-axis.agent.json.gz": "cbf139a6612957a11b6792750459187d7559c52252101633c68e9b016e85f661",
+    "00011-delay-axis.audit.json.gz": "a6636661154b8445bef99ea75b4d5cb722e002e706e03c03123b2c7d1372af4c",
+    "00011-delay-benefit.agent.json.gz": "cbf139a6612957a11b6792750459187d7559c52252101633c68e9b016e85f661",
+    "00011-delay-benefit.audit.json.gz": "9dac1696c513104a84bd4b3ee949e45bb3090ed90151de1918fc21da74e7d1c8",
+    "00011-delay-empty.agent.json.gz": "6ce0c4293e92e393177098e01a7c9cde02caf2b335d3366562a02da85b90eabf",
+    "00011-delay-empty.audit.json.gz": "e64e0d59c0968d86096cf2ee687cd3d51c10717785ad7543625624a88e270239",
+    "00011-delay-ignorant.agent.json.gz": "cbf139a6612957a11b6792750459187d7559c52252101633c68e9b016e85f661",
+    "00011-delay-ignorant.audit.json.gz": "2a447c768da4223e0518882586e33e97e2a3ed0462334db76ec5bba1048aaf11",
+    "00011-delay-linear.agent.json.gz": "cbf139a6612957a11b6792750459187d7559c52252101633c68e9b016e85f661",
+    "00011-delay-linear.audit.json.gz": "7f6e98169df3e912397eb905a4393d8067057c691f1c6f8c3bbf6dec71bb5540",
+    "00011-delay-map_check.agent.json.gz": "a48b5c9b8ad0c34150cd899afa0b559f09c0788f2213cdfbc0a70ac3e4d777e2",
+    "00011-delay-map_check.audit.json.gz": "8411ba8dde61aabe2c03bd47e0cc613f66effefcb8e2a70b644953615e2ba4de",
+    "00011-delay-map_hint.agent.json.gz": "92e595f5be78262d6ef7a8b02dc6986add0278437c0b649844f27b3e85c6cf4e",
+    "00011-delay-map_hint.audit.json.gz": "9fc2b857946567f18ea7ce6b48bdfcf0cbde029317913b764069380dc4752b05",
+    "00011-delay-mapper.agent.json.gz": "7784c260150e23e686ba9b78ddde0913327ffd0ac8f2f407bf3df9b5354722b8",
+    "00011-delay-mapper.audit.json.gz": "1579680634cbca6e3bcd76300ba2fbb7fa7aee820d4e7b93c72baac6fa6d1d45",
+    "00011-delay-prior.agent.json.gz": "cbf139a6612957a11b6792750459187d7559c52252101633c68e9b016e85f661",
+    "00011-delay-prior.audit.json.gz": "ce5586dcafdbd88c8e4a567da0e4b18a9436ac1826cf1ba60e57b0f422ce5c0b",
+    "00011-delay-raw.agent.json.gz": "8e6034e178c2def9e793a331a46348861eb8577e3c01410cdb2cf1b05d010fea",
+    "00011-delay-raw.audit.json.gz": "d86b2665d015e4d69df9d0a6b13532e1d47d1bc63fa066f5bcd57f350d1a03df",
+    "00011-delay-shuffled.agent.json.gz": "cbf139a6612957a11b6792750459187d7559c52252101633c68e9b016e85f661",
+    "00011-delay-shuffled.audit.json.gz": "76c2c0d372242c37e577ae31737bd46eeaddae4e3770059db207ad01e291142b",
+    "00011-delay-task_first.agent.json.gz": "cbf139a6612957a11b6792750459187d7559c52252101633c68e9b016e85f661",
+    "00011-delay-task_first.audit.json.gz": "4d84a0d5ba7e3ac821ce23c812a87b0ec2fd8af8413e2796d47273eafa446e17",
+    "00011-false_wall-D1.agent.json.gz": "6ffa2f7b7957445458e252df53d5024b75fd52e4b6237df4ba3be131b3c61bca",
+    "00011-false_wall-D1.audit.json.gz": "3ccdfafd263c9e0250fc8e40193f4b183813f9d323705b77574a3e996f58cbbe",
+    "00011-false_wall-D2.agent.json.gz": "6ffa2f7b7957445458e252df53d5024b75fd52e4b6237df4ba3be131b3c61bca",
+    "00011-false_wall-D2.audit.json.gz": "ba7cc71def3ab432f56e0126393e83a27ff5ef001d98317ddc4a0e3f77449732",
+    "00011-false_wall-I1.agent.json.gz": "71298c3607b41a70f8e61dc601e63c0a80fbecec4d3d6ae862469ee310245b52",
+    "00011-false_wall-I1.audit.json.gz": "987e28c6a9ef9d0a926866b13f8ef03a73d9fbafe17a525a7e47dc647b4f233b",
+    "00011-false_wall-I2.agent.json.gz": "1b639779f65d228b6f88012e41611f3dba3420f8a9299a5b2fadaa98ddeccc1c",
+    "00011-false_wall-I2.audit.json.gz": "44c72fcd240d9208f7999e1bb809daa0b3869505b0bbb0daa5f414caa3a8c726",
+    "00011-false_wall-axis.agent.json.gz": "65acb397033e6f32f43d0dbfff6dad468101ec480c648b8a939b0e41cf49a150",
+    "00011-false_wall-axis.audit.json.gz": "a09675328c940ecd673a270ca77834172625a8052f36b75b5b96f245d354263e",
+    "00011-false_wall-benefit.agent.json.gz": "65acb397033e6f32f43d0dbfff6dad468101ec480c648b8a939b0e41cf49a150",
+    "00011-false_wall-benefit.audit.json.gz": "28ed2c86e905588afac1de9b32d5f047dd8e1eb5334c3858c579727f4ecb3bc4",
+    "00011-false_wall-consistent.agent.json.gz": "8b48c5d52838f922fa042f610b2e58fca735393d0357cbb52d31d36c5855e77f",
+    "00011-false_wall-consistent.audit.json.gz": "b03f78ea1e4cc7410a623449f014412a3eeff6f4ac3ae495eecfce66d93a1f37",
+    "00011-false_wall-empty.agent.json.gz": "053a86f9c36c433391e89dffbe15290ba09e096b5792d63a625a58c74888b4fd",
+    "00011-false_wall-empty.audit.json.gz": "1120af01466109b993983b4b5a4ca74f1a1ec42ee4dd57ee454bced2ca0c58d0",
+    "00011-false_wall-ignorant.agent.json.gz": "65acb397033e6f32f43d0dbfff6dad468101ec480c648b8a939b0e41cf49a150",
+    "00011-false_wall-ignorant.audit.json.gz": "5c57c27529331da063309509807b1aaa9829e5231b38cfe1688fea21ac8b01e5",
+    "00011-false_wall-linear.agent.json.gz": "65acb397033e6f32f43d0dbfff6dad468101ec480c648b8a939b0e41cf49a150",
+    "00011-false_wall-linear.audit.json.gz": "7f756a7fc26e1732072a70581abe178b9cf2b5a48be01eea22b8d5f4a1d5b1c9",
+    "00011-false_wall-map_check.agent.json.gz": "acf00fba9bc7c3d9053d235cd87f07a910baf54cc5e57734ca8e46cfa1f3f2bd",
+    "00011-false_wall-map_check.audit.json.gz": "539a4f9e0f678eae20049f7e998ee93ecf333dd7982042bb040593bc8bd8849c",
+    "00011-false_wall-map_hint.agent.json.gz": "6d49b124ba64366d596cd36526167841902f5bed9710f6d4b33097d2d169ec3b",
+    "00011-false_wall-map_hint.audit.json.gz": "c1839d21739cbe34a20e559849972823ef583b09a53508e469a02904fffa1724",
+    "00011-false_wall-mapper.agent.json.gz": "bbc9d22b08748873cf9a4f15109383ec3542c6c76bec87e25e9e548e8b2fce60",
+    "00011-false_wall-mapper.audit.json.gz": "470e25d3d4d122d4c660fe09e814e8e575d5c5fb70727f1caf46e4c7ff366e98",
+    "00011-false_wall-prior.agent.json.gz": "65acb397033e6f32f43d0dbfff6dad468101ec480c648b8a939b0e41cf49a150",
+    "00011-false_wall-prior.audit.json.gz": "7b8b97e54b8bb555d0547d9bf4b814a46e5c911da2140cd1a7411f3ea9a68b52",
+    "00011-false_wall-raw.agent.json.gz": "735e680ac0392d49227491a382e6deee6d10d3bad27dc20049b3dd355abde889",
+    "00011-false_wall-raw.audit.json.gz": "0de5ba24c88c90b80b7c6fd6abdf77181f3850afa114785d252fcae132c101a2",
+    "00011-false_wall-shuffled.agent.json.gz": "65acb397033e6f32f43d0dbfff6dad468101ec480c648b8a939b0e41cf49a150",
+    "00011-false_wall-shuffled.audit.json.gz": "d27e83d6305c170f557e0c9581b8681cd292a5cb608abca0b65eeaa77a7a8972",
+    "00011-false_wall-task_first.agent.json.gz": "65acb397033e6f32f43d0dbfff6dad468101ec480c648b8a939b0e41cf49a150",
+    "00011-false_wall-task_first.audit.json.gz": "e4a850f617b38cd66822292ce22374396a47db3a70db06f4f610b6d50f645cfd",
+    "00011-flicker-I1.agent.json.gz": "d0582b0bd6ad594f1697ba537ad535d50e9f84fe2d5882e125a1941788d9884e",
+    "00011-flicker-I1.audit.json.gz": "49479e8468290f2f53f1fea59cc90f04d0f4ba8b3e6f27b482d5ea815e96d279",
+    "00011-flicker-I2.agent.json.gz": "797359216a92399a98a88b58ecb80083b2dca503b4310b62e34b9a50c29f2db6",
+    "00011-flicker-I2.audit.json.gz": "428cdeca155a2de26b7d2fd6eb90808988ab483cf3e8629af67801456c30439f",
+    "00011-flicker-consistent.agent.json.gz": "8a0df8cbb8400cd34aef6adcfd48281594df0877cc0205991dca4b9869f9ee16",
+    "00011-flicker-consistent.audit.json.gz": "5fd8fa0d805c9c80cc6f447c68a1901e8be2c9f34043140d7bb9b1a148e56060",
+    "00011-flicker-oracle.agent.json.gz": "66b69951bde9aa354879ba6a0b4d73f24c4edec586d05534a055a8ebe3e84203",
+    "00011-flicker-oracle.audit.json.gz": "2cd350a8c8d6448a12f18df6476694af49eb444bef5c791dc5e0ad6cedee201a",
+    "00011-flicker-raw.agent.json.gz": "181089226ec8ec7d828f1b249d2ee1819faed2247bbf6e42facc46fc33b2bf40",
+    "00011-flicker-raw.audit.json.gz": "70c78bce3e14e3dd2836fe9bdeeb2b9e560c187ac7fec842ae7643269de7b3a8",
+    "00011-flicker-trust.agent.json.gz": "084ff3746b5d882604f4b53ed0b2f801023a2ed2b99f1d907dff59b55d2833cd",
+    "00011-flicker-trust.audit.json.gz": "9dc2c2c53a55e45daa4c35e2399810836d2118239e3241fbd2e21fffad766776",
+    "00011-mid_swap-raw.agent.json.gz": "3d75a554c20fa3462d3aa92632997d65243f94ee961e78d42f25a8c196787298",
+    "00011-mid_swap-raw.audit.json.gz": "263498edc13694eeb6ba36376f28a646d7227dace9332eb74d2e35c07d423e3d",
+    "00011-mid_swap-trust.agent.json.gz": "74fd9ef339977d081a7b70e5cba4b5022ce9cd28bc39c41ecbb90d88b7fa080d",
+    "00011-mid_swap-trust.audit.json.gz": "9acfe00edc32518c7f59744a0222213c9a68b983f570e006626a3b24b7d2fa2b",
+    "00011-missing-D1.agent.json.gz": "9e3bb595bf48b273d1834fe899985543891ba8f7088c318aedb85a63c0b4d93c",
+    "00011-missing-D1.audit.json.gz": "b7d31345b57a30831f9669476db1a20c0d15ae22270ec3ceda6cf717c8721183",
+    "00011-missing-D2.agent.json.gz": "9e3bb595bf48b273d1834fe899985543891ba8f7088c318aedb85a63c0b4d93c",
+    "00011-missing-D2.audit.json.gz": "ef959c8aeb0142ef07b11c060c3ff85f9ea73c0ff1232a41dc188567893bd3f8",
+    "00011-missing-I1.agent.json.gz": "9e3bb595bf48b273d1834fe899985543891ba8f7088c318aedb85a63c0b4d93c",
+    "00011-missing-I1.audit.json.gz": "8a52d6a6209664f0a313222aa91b956887789cd68a1a5ac436b5be2b13480d51",
+    "00011-missing-I2.agent.json.gz": "9e3bb595bf48b273d1834fe899985543891ba8f7088c318aedb85a63c0b4d93c",
+    "00011-missing-I2.audit.json.gz": "443e73fa06ae92dc0d905b2e3589cef35625c3849b1e73281f455ffd7fa9143a",
+    "00011-missing-axis.agent.json.gz": "9e3bb595bf48b273d1834fe899985543891ba8f7088c318aedb85a63c0b4d93c",
+    "00011-missing-axis.audit.json.gz": "32376f05527c516605d43db221b4b18e9e9c73ebf8962f746196c263c9010805",
+    "00011-missing-benefit.agent.json.gz": "9e3bb595bf48b273d1834fe899985543891ba8f7088c318aedb85a63c0b4d93c",
+    "00011-missing-benefit.audit.json.gz": "5443d2b8fb2d2bebd064e04e77e587bff9e6204f3f91e6af38ea85252e2654e3",
+    "00011-missing-consistent.agent.json.gz": "5481d00b1dd069998256cfcd8268394276228d61dee4cdf9c04d4f5d374d53e3",
+    "00011-missing-consistent.audit.json.gz": "dab4348061c7c30aedca26e049b9b3cb10b6b412d8024ab1ae16ae32d63f58ec",
+    "00011-missing-empty.agent.json.gz": "4b218ea136dba3a349ac99d34443e769bc7b6fd2c1076ca6a2a906c552af245f",
+    "00011-missing-empty.audit.json.gz": "2365af85312dd99c4145cde38e420a022d50a85ebd5a28962e2bbd5a99716513",
+    "00011-missing-ignorant.agent.json.gz": "9e3bb595bf48b273d1834fe899985543891ba8f7088c318aedb85a63c0b4d93c",
+    "00011-missing-ignorant.audit.json.gz": "48723f7f728aefc4d3baea4fe7d67de8b3e33fea65692dd3d1c27496c0f839f6",
+    "00011-missing-linear.agent.json.gz": "9e3bb595bf48b273d1834fe899985543891ba8f7088c318aedb85a63c0b4d93c",
+    "00011-missing-linear.audit.json.gz": "f7db31219ae1b62f8db2d7cda74364352581b5626ca4557679037823c9b96f03",
+    "00011-missing-map_check.agent.json.gz": "43cc1e3f2c6dd570d945978e3fa4e50c79e45793c974ef7a1c3eb16c881db31a",
+    "00011-missing-map_check.audit.json.gz": "f41ba55eff7eeb9c59d1487a69d8be1b671f5887becdf95f624c4d4bd059bc81",
+    "00011-missing-map_hint.agent.json.gz": "43cc1e3f2c6dd570d945978e3fa4e50c79e45793c974ef7a1c3eb16c881db31a",
+    "00011-missing-map_hint.audit.json.gz": "5dcadce2ef61ed756c9682881929f4686d8e2b66ba87544e56f07d548f5e1949",
+    "00011-missing-mapper.agent.json.gz": "028c1557525d583aa5c91fc64b413eb643dd572fae4621d26a79a4a3971a39c6",
+    "00011-missing-mapper.audit.json.gz": "1e64c26eb9048c5483d0f3ec294fae94696ebe8ad4bbd7253851151cbf00c7b0",
+    "00011-missing-oracle.agent.json.gz": "ea097b665dfb531eb2a81dd7e5d43f4d3ad424f6e20991126b31f58296925338",
+    "00011-missing-oracle.audit.json.gz": "c13720a090ee4ceeb58605860e96c0cc0966536dac1a6c1af6d2f26838e5f6ca",
+    "00011-missing-prior.agent.json.gz": "9e3bb595bf48b273d1834fe899985543891ba8f7088c318aedb85a63c0b4d93c",
+    "00011-missing-prior.audit.json.gz": "aac4891aed842dfad3c98e4638fa687ffda2ce37dbc35c7c9f0be9a117dd9745",
+    "00011-missing-raw.agent.json.gz": "1e0450e042807f2306a111d301a841d203e14ed7ed41fa5927f4be78f9b39326",
+    "00011-missing-raw.audit.json.gz": "38bd11f95a669ff653ae2dc70ab744bcb7904bc572ab6cb10fcc0e1e5a65e888",
+    "00011-missing-shuffled.agent.json.gz": "9e3bb595bf48b273d1834fe899985543891ba8f7088c318aedb85a63c0b4d93c",
+    "00011-missing-shuffled.audit.json.gz": "f479817fcd972d1a2861c029b92c3f27ede4337b198f3b4c9b5a3bd1728305dc",
+    "00011-missing-task_first.agent.json.gz": "9e3bb595bf48b273d1834fe899985543891ba8f7088c318aedb85a63c0b4d93c",
+    "00011-missing-task_first.audit.json.gz": "bc139b0f1f126055a44c6cdabc51c44a3ae2a4580a709ffc7e5487e95ebd69cf",
+    "00011-missing-trust.agent.json.gz": "c7a39c67ead22686182ba2a87c145fcdedd6bc759c0b3089c31a1b07c52c009a",
+    "00011-missing-trust.audit.json.gz": "3ece2dccb1f48abce2d865d74f0cd7984b308ae169810fdab924fc46c915e0d3",
+    "00011-sender.agent.json.gz": "cd9f78303f3862b8e80229c6875a319c57084bd3c2a10e25ec792286b2be58da",
+    "00011-sender.audit.json.gz": "e198422087da492659d5b1435e0d0d8e22999908449b818ad316f2324316d15d",
+    "00014-random-axis.agent.json.gz": "42a4cb8fdbd43eebfe7acc67b2753f1c9e2435d0ac8eb84ef8fd140f701b1300",
+    "00014-random-axis.audit.json.gz": "82ac4af2e7f3f747da62145aa0285da89ecb84f5287144c6eaa67db3382c24b5",
+    "00014-random-benefit.agent.json.gz": "9c4e0d2ca1b2758a0377f57f6734cf1bc836fbbffe939465f48f461f2e45d90e",
+    "00014-random-benefit.audit.json.gz": "c8d41ca31ef4695f883c1fc8629c59b0235a3b336882294c837305d479cb6629",
+    "00014-random-ignorant.agent.json.gz": "31507d335fb74f17123c67bcb42a25ff3f9f4cf7d47b9122374145fc9a8288e1",
+    "00014-random-ignorant.audit.json.gz": "030e164c62c08fc476dbcd5376faa0ab8e6560b400a890cd84687a521504d353",
+    "00014-random-mapper.agent.json.gz": "b00e81e9d2cd086bb98079736e712a554500047aad9972d2634e098b646b68d0",
+    "00014-random-mapper.audit.json.gz": "0823306625321e0037421d996281baa2e72fad63c67a726b5176cd330a8b5291",
+    "00014-random-prior.agent.json.gz": "c91ebcd5a0190e48e3a2ee00e5079f478572f3630c64773bf0891071a9569b1e",
+    "00014-random-prior.audit.json.gz": "35b635758bb6bc0c953455270673a6bf0856852eb4a1a55a4af4647775ca1c39",
+    "00014-random-shuffled.agent.json.gz": "4433582eb328518a34fc87a62d07054ff46c73f9d8057ca827ac224c7bc79ff1",
+    "00014-random-shuffled.audit.json.gz": "54529765e9bc3e18b44b01cb5836e9c8b9a09a1e31e09a34e9695847cda7c1a9",
+    "00014-sender.agent.json.gz": "722810fd5e876ab818e83f0ce89e93ee6ed22f57e70867d939cd5a59fd2f9b87",
+    "00014-sender.audit.json.gz": "61c257c11d236121eea052947e2be96ffa39e1abcdc6d5f4797063d97fc56a4d",
+    "00014-stale_healthy-benefit.agent.json.gz": "d065070de95d7e66d9a20aa4ee3206bb57bc35df9ee44618f9966ab7fc3c3df0",
+    "00014-stale_healthy-benefit.audit.json.gz": "4120b1944254cd26ce9819dc8d93f7123485df0fcaef1ab6df5a897d93d1168f",
+    "00014-stale_healthy-mapper.agent.json.gz": "0376507eca6e265f2c356e4065e8c8286480b12c2e926bb9928498a6f36182bc",
+    "00014-stale_healthy-mapper.audit.json.gz": "77ef37a723106eab1cb5a0cf5bc01fee8abdd57b3634830a71be429ea4102cfa",
+    "00016-random-D1.agent.json.gz": "43686619ec9ac7fbe8693f7c5124405f1fa52ee937919400fc5540b8a0af46b7",
+    "00016-random-D1.audit.json.gz": "2e9ec916b691ca92d8b860ec5863fe2d9f46bfad2066ec5e5fcc079e9a55700f",
+    "00016-random-D2.agent.json.gz": "43686619ec9ac7fbe8693f7c5124405f1fa52ee937919400fc5540b8a0af46b7",
+    "00016-random-D2.audit.json.gz": "927ae31ba3f3072b7fc32ed57bd30b89e544d943d6b44f3ffdd130d5e65c8785",
+    "00016-random-I1.agent.json.gz": "43686619ec9ac7fbe8693f7c5124405f1fa52ee937919400fc5540b8a0af46b7",
+    "00016-random-I1.audit.json.gz": "9f41da95074960c4948e70df241c5f75b201719d4fd0b989ad3cb70f86957f95",
+    "00016-random-I2.agent.json.gz": "43686619ec9ac7fbe8693f7c5124405f1fa52ee937919400fc5540b8a0af46b7",
+    "00016-random-I2.audit.json.gz": "7f7e2d15b9a640f6162da0635a303bde010f831a1d3c6c078eef689d19a14972",
+    "00016-random-empty.agent.json.gz": "43686619ec9ac7fbe8693f7c5124405f1fa52ee937919400fc5540b8a0af46b7",
+    "00016-random-empty.audit.json.gz": "7bdafb55317783f0606e8eebd6ea97cb6d823d9cbd82323fb17b5d86f1c155d8",
+    "00016-random-linear.agent.json.gz": "43686619ec9ac7fbe8693f7c5124405f1fa52ee937919400fc5540b8a0af46b7",
+    "00016-random-linear.audit.json.gz": "e85a298ce7fde0a93e52a92e3ef89d81d40e0ae8b31b613800f9f1482f535f9d",
+    "00016-random-map_check.agent.json.gz": "59e41a68a7eaaac15f306c6a5fef2a25ef58231b7d5475ec6e313ef8e8f51999",
+    "00016-random-map_check.audit.json.gz": "dd15e62efb56e70ae3d0da6a69042dbeb442c2e50180834520bd35bdd2ee1ecc",
+    "00016-random-map_hint.agent.json.gz": "59e41a68a7eaaac15f306c6a5fef2a25ef58231b7d5475ec6e313ef8e8f51999",
+    "00016-random-map_hint.audit.json.gz": "c124db834161a2237e4e23b7643ca1bd1a7290ad0df1f9a19c35a3a5ea8bf831",
+    "00016-random-mapper.agent.json.gz": "c50382053b16900d9e01bdd4009f9d7e52ca444d4f2f317d0c725ce6e7fc151e",
+    "00016-random-mapper.audit.json.gz": "f92bee7d3b04c1742db36018ecd273cd790a0e55c781a277e5a10bfb87af2bcc",
+    "00016-random-task_first.agent.json.gz": "43686619ec9ac7fbe8693f7c5124405f1fa52ee937919400fc5540b8a0af46b7",
+    "00016-random-task_first.audit.json.gz": "d2868f147230751068813690866b4955e1d2ca42885d730432069958d54e095b",
+    "00016-sender.agent.json.gz": "43b0bd5c6a5d40f35050b941ebfa0a830b2e39707801e7c78ce5c6b092b72aed",
+    "00016-sender.audit.json.gz": "2fa157ff45f55004ca69d2583a9b945517f0a53216084a7904d052503690ce11",
+    "00016-stale_healthy-D1.agent.json.gz": "d22762f69b7400e8b8ca53ee9f28310a7a20dab1e9c1c5547ab05d1663e97a57",
+    "00016-stale_healthy-D1.audit.json.gz": "3eab4c81ef1beda16d5d5dcdc2f4f2d9def3c40bc7c70d22d93fe41a87500ced",
+    "00016-stale_healthy-D2.agent.json.gz": "d22762f69b7400e8b8ca53ee9f28310a7a20dab1e9c1c5547ab05d1663e97a57",
+    "00016-stale_healthy-D2.audit.json.gz": "95054b67fe1fe80dfdcc7c21e8025c085c1ca24af1955563ed6c43f17257caf3",
+    "00016-stale_healthy-I1.agent.json.gz": "d22762f69b7400e8b8ca53ee9f28310a7a20dab1e9c1c5547ab05d1663e97a57",
+    "00016-stale_healthy-I1.audit.json.gz": "6703d257438cec307af7e2bb3a83a6bb877375b6083de37b7b5892ddc6bfb731",
+    "00016-stale_healthy-I2.agent.json.gz": "d22762f69b7400e8b8ca53ee9f28310a7a20dab1e9c1c5547ab05d1663e97a57",
+    "00016-stale_healthy-I2.audit.json.gz": "91d29cee50bdc7fa695637fdba404618f68df48ed6b73ee0b4698a6cd2bc3662",
+    "00016-stale_healthy-axis.agent.json.gz": "d22762f69b7400e8b8ca53ee9f28310a7a20dab1e9c1c5547ab05d1663e97a57",
+    "00016-stale_healthy-axis.audit.json.gz": "574c02b2853839727e62afcaa05964ed0692677a98cb371da89f5a312b5cbfb1",
+    "00016-stale_healthy-benefit.agent.json.gz": "d22762f69b7400e8b8ca53ee9f28310a7a20dab1e9c1c5547ab05d1663e97a57",
+    "00016-stale_healthy-benefit.audit.json.gz": "46bebab34e5a3d4303e9cdc62a37abfa0839d4a65544d208fa0abb84798c3625",
+    "00016-stale_healthy-empty.agent.json.gz": "d22762f69b7400e8b8ca53ee9f28310a7a20dab1e9c1c5547ab05d1663e97a57",
+    "00016-stale_healthy-empty.audit.json.gz": "2e487f68b246d82b46e5a848db9ed5a67f109fbfa6ed78512a8e8de7ffd59935",
+    "00016-stale_healthy-ignorant.agent.json.gz": "d22762f69b7400e8b8ca53ee9f28310a7a20dab1e9c1c5547ab05d1663e97a57",
+    "00016-stale_healthy-ignorant.audit.json.gz": "26165a4d3cd29d71921a4f1b937e3f5492bfc1a24be74273ae05f19adf3700d3",
+    "00016-stale_healthy-linear.agent.json.gz": "d22762f69b7400e8b8ca53ee9f28310a7a20dab1e9c1c5547ab05d1663e97a57",
+    "00016-stale_healthy-linear.audit.json.gz": "a4055cf856a299b2c6c9d878f74bb3fb04552cabf4452e9847f59477692a57ac",
+    "00016-stale_healthy-map_check.agent.json.gz": "6afe354a5c31b93e2cdc71db64ed46031ceeaf4465ce6a59093241ec627c7b17",
+    "00016-stale_healthy-map_check.audit.json.gz": "99bb02d69f3eb5bde1171b23e96ae9a07a7dcb18ee3442ae255f53ea654c70e4",
+    "00016-stale_healthy-map_hint.agent.json.gz": "6afe354a5c31b93e2cdc71db64ed46031ceeaf4465ce6a59093241ec627c7b17",
+    "00016-stale_healthy-map_hint.audit.json.gz": "80c2a3c62d1e0bd7707a0b16840e94e318cface0e9fff8bfae5b0181115bdab4",
+    "00016-stale_healthy-mapper.agent.json.gz": "e4e2a7b6d8b29c68c797b0248a37395621ab565b77e9df7117b7ab4dc8c610c4",
+    "00016-stale_healthy-mapper.audit.json.gz": "603b6ee0e62ad0422802816cf63c38232cacd36d858d35e1dc00bfcebb077ed0",
+    "00016-stale_healthy-prior.agent.json.gz": "d22762f69b7400e8b8ca53ee9f28310a7a20dab1e9c1c5547ab05d1663e97a57",
+    "00016-stale_healthy-prior.audit.json.gz": "0e0e54cbc9d92914d104dbbcd9a1b95167b76f78dddcf121e0c6fe20d902becc",
+    "00016-stale_healthy-shuffled.agent.json.gz": "d22762f69b7400e8b8ca53ee9f28310a7a20dab1e9c1c5547ab05d1663e97a57",
+    "00016-stale_healthy-shuffled.audit.json.gz": "2670c19ce2e1d3f0d745f1ac1d2f9b0ab89a0add650f3b7510d8d6d712a4ca73",
+    "00016-stale_healthy-task_first.agent.json.gz": "d22762f69b7400e8b8ca53ee9f28310a7a20dab1e9c1c5547ab05d1663e97a57",
+    "00016-stale_healthy-task_first.audit.json.gz": "789a1f23fff1c5c0a0a7968e4b4b5c2fc9d34c5f192834d7accc7e3177d2718d",
+    "00021-delay-D1.agent.json.gz": "dc4335d2ab971c9d5a0a57873570b11e240812968eea7f36945f95e20ad45c39",
+    "00021-delay-D1.audit.json.gz": "05eee05536ba0ae4fc50f5005cf7af04847d792c6f8b90a5090ea15293d19fd3",
+    "00021-delay-D2.agent.json.gz": "3b8fa2207bb0af72ac0d012195aa106448c8c77e1606bd11a5924e85ed0f1ab6",
+    "00021-delay-D2.audit.json.gz": "a532a7cfd3604acbbb3767f7a1b6ccdb178d558f1912e39bfa87319262573985",
+    "00021-delay-I2.agent.json.gz": "bbffd525067dd65b89fa2f8ee15388de8272471dfd7a47b285af50934515b6cf",
+    "00021-delay-I2.audit.json.gz": "93345a9027d5a87e6f02b04a4923022e43fcf59122a4f26bfdb795abd72ab0e3",
+    "00021-delay-consistent.agent.json.gz": "dec95a30b0d8f47b37446363b86dc629429589a5be79ebc555fca523aeb50fbb",
+    "00021-delay-consistent.audit.json.gz": "83947cf62d11d85a4d71f1a295fc3a0e7aa9aafbee9b9aebcd68e43f6ea76e87",
+    "00021-delay-oracle.agent.json.gz": "45d07b93f9d611ed50be49589b02bf02330ff3421433b637393e4b07c5d8e1f7",
+    "00021-delay-oracle.audit.json.gz": "7c62b6e9f638de9d438d8ed2657fa5b6cd137d3cd164f71355a8753b89d0433b",
+    "00021-delay-trust.agent.json.gz": "d85e785c8140fc0e62bbf9e39d8d447cc916878a0be1426b930bebfbcc894e73",
+    "00021-delay-trust.audit.json.gz": "8c5d74f13fec3d3369ca8354969ac70e5d5825f27707b0dd5929b375684a10a5",
+    "00021-flicker-D1.agent.json.gz": "16fc36bb58d2cccf0adda9f5ccc7f40c0289e55f23a364c03e696550fb65829b",
+    "00021-flicker-D1.audit.json.gz": "7fb4112899a16c281d99749f900e52670a6663fbc6938c0a6cd8a12a7559eae0",
+    "00021-flicker-D2.agent.json.gz": "16fc36bb58d2cccf0adda9f5ccc7f40c0289e55f23a364c03e696550fb65829b",
+    "00021-flicker-D2.audit.json.gz": "f7d88b1e50d25b9797f481c9c5ec4464064282465b88b60b4ae3808f63ed1a49",
+    "00021-flicker-axis.agent.json.gz": "2b0a02da7ec78025cebc534ad4f8be1a18141d50d50bf84c031f29c100089268",
+    "00021-flicker-axis.audit.json.gz": "9473eb51d100824bd9aa0efc94c4f5d50d1959331e02f43d09e96e45ea94a1bb",
+    "00021-flicker-benefit.agent.json.gz": "f9ffaa9dba1b30c83171d0145b146e808d7cd6db8e33910623ecb5892aa57b6d",
+    "00021-flicker-benefit.audit.json.gz": "b2319964687a02e2979804f20970235eae0d11b73c7f0f50f0ca1cabe022214f",
+    "00021-flicker-empty.agent.json.gz": "6e7eda79dd4ffb2e7b427d05e4e7964b118886f113d33a65d7ab40fb9ee1f358",
+    "00021-flicker-empty.audit.json.gz": "b3e5cfde135b5f6e1f05e0268e38c215e6751b4f6527d4a1b6630c4d8d9ed0fa",
+    "00021-flicker-ignorant.agent.json.gz": "d6ba1c39f1573eb9ec99b71c0361348dc4ec0370ab7ca172af41eb1ca946f025",
+    "00021-flicker-ignorant.audit.json.gz": "79be82ba7d0a56b9df292e1a06d2611d1acf7168221a18c92f8cb1353c3f9a59",
+    "00021-flicker-linear.agent.json.gz": "195d0f4afe4a1106ecd8e5e0d732f0a76cb789b80693008d3c89fab51ee779e1",
+    "00021-flicker-linear.audit.json.gz": "fdabd3899dc9b99c7eb01fc7f7bdefcacf010cdb78ff6fb7e986cd536cefc24e",
+    "00021-flicker-map_check.agent.json.gz": "135b4c992f9c94ec978244450911b9f5547d30db09e7da2cee69a58a252e3377",
+    "00021-flicker-map_check.audit.json.gz": "c070eece7e24ebcb614cc8bf804865cb00a446effeff1a611677b32e4266e1cd",
+    "00021-flicker-map_hint.agent.json.gz": "7087e40fa624cd33d15222f650fc81ae16dc5572932f809458ea089a40db932e",
+    "00021-flicker-map_hint.audit.json.gz": "ec7d4d7c10c2f1b010dca39e3607e2f1b8d936206f97165fed5c74b9b6eb9f40",
+    "00021-flicker-mapper.agent.json.gz": "33aa9ca2a3be184c5ec1d941ecc246d451c638ad36374c1b989083500e418ee9",
+    "00021-flicker-mapper.audit.json.gz": "1926e8d5b39860edf6d3d468963a9894cf2ac0190c82b65190499b957673cc0d",
+    "00021-flicker-prior.agent.json.gz": "4c8638a1922acea3d6c3ea396ab8217ad31d52b6a0bde83bb53d365fa5bc8301",
+    "00021-flicker-prior.audit.json.gz": "d1927d21b26d497d201a587783462cb4619fd2fd194f9fe0c80595671ddb37e7",
+    "00021-flicker-shuffled.agent.json.gz": "e7f46a7820c24d848dc10f2601ec24bd7efd4703256e99ec2d00a0c4cc5bfa1f",
+    "00021-flicker-shuffled.audit.json.gz": "c1c6875a7363e827ad23de0d401bbc5178f04af7808a021ae01dd1d9f3f1712e",
+    "00021-flicker-task_first.agent.json.gz": "f9ffaa9dba1b30c83171d0145b146e808d7cd6db8e33910623ecb5892aa57b6d",
+    "00021-flicker-task_first.audit.json.gz": "dc3158f8ca70319215dfaf435d4c434cec3470d9711e5f0b4291f5aa37a46c22",
+    "00021-mid_swap-benefit.agent.json.gz": "9800ccba00d2ed61f8220767df9f6e992068e5d90302ed018a4a5b0b4c106d7d",
+    "00021-mid_swap-benefit.audit.json.gz": "b289b1ae86fa737cbb42fdf4039cdbb0edc956992c5fb01ac036daddd02a8262",
+    "00021-mid_swap-map_hint.agent.json.gz": "926015338642def09a6013e4a10e062f4ec2da228fa30591cf3a5e2f1468a6fe",
+    "00021-mid_swap-map_hint.audit.json.gz": "40060d04eeff1d168deb19860f1c8b58e7ef4f3c3f9fb7de01f4a2d988d8c3d5",
+    "00021-mid_swap-mapper.agent.json.gz": "ec31d5e5671640b5d5023fa001ce52cc8bad8076cfe275019584d6b490409c15",
+    "00021-mid_swap-mapper.audit.json.gz": "35e493c96618248701b3a792976c62e04b9c2c4eaf7c5cbf126caf54f32c0968",
+    "00021-mid_swap-task_first.agent.json.gz": "9800ccba00d2ed61f8220767df9f6e992068e5d90302ed018a4a5b0b4c106d7d",
+    "00021-mid_swap-task_first.audit.json.gz": "52133465735cd3377492435c5c8008c5ef5201dd11f138b006f7801edaba3d80",
+    "00021-persistent-benefit.agent.json.gz": "783dc3ff8079aeb54408ffeec2a99e664769ac77d914815ac94621a4c6d0caea",
+    "00021-persistent-benefit.audit.json.gz": "8bb43a9e2ef0803bbf5a9a5c1f8796b5b1e3e7666caf970ddbe5ac85bc418350",
+    "00021-persistent-map_hint.agent.json.gz": "c6a1e6f6095b3be057d8f6c372ad1ea8988b2f0760cb7e5b81392aa13ae1a6a0",
+    "00021-persistent-map_hint.audit.json.gz": "59cf3d1dd3576283c4fbce88d00e824448f4d305230e2acb1c59219aada4bed0",
+    "00021-persistent-mapper.agent.json.gz": "06f6e42fc10ee951581e3ea3f7043f0b5fab6fde9b3ca34c77253b5082862637",
+    "00021-persistent-mapper.audit.json.gz": "054828533992c1b7b6c89410b1ea93406d140009bffb06fd68d36b0e396603ee",
+    "00021-persistent-task_first.agent.json.gz": "783dc3ff8079aeb54408ffeec2a99e664769ac77d914815ac94621a4c6d0caea",
+    "00021-persistent-task_first.audit.json.gz": "2fd84908e332fe2dd074d4f5ef7a86d34fab2c4cc558dcd0044fde8172a5bba5",
+    "00021-scene-benefit.agent.json.gz": "6800013b00e26b25cbad8ed1d58c0b19d62e0c9772a72f7bc24efe5fbf948f10",
+    "00021-scene-benefit.audit.json.gz": "2f9687a78954f5529b625ea1cb20e6993fdcf3ad371c085b40eed3e28d257136",
+    "00021-scene-map_hint.agent.json.gz": "7d04279ad5f445d917fa5f969434e317344f7e6f836d9739af2723099e26da61",
+    "00021-scene-map_hint.audit.json.gz": "0d6b4df6ba9492c63bd53fb8a5e11b40eb78387df21cb7d01f1a8f9fe2eba1ed",
+    "00021-scene-mapper.agent.json.gz": "a8e1765e3db8275d8c8004cbc319af624d2012cc2db0c2490a92eaf98042240e",
+    "00021-scene-mapper.audit.json.gz": "4ae5efe977574edab9ee32900091491c565950932596ccb5a808bf917aa56450",
+    "00021-scene-task_first.agent.json.gz": "6800013b00e26b25cbad8ed1d58c0b19d62e0c9772a72f7bc24efe5fbf948f10",
+    "00021-scene-task_first.audit.json.gz": "d7fef99abd5d7571e015032bf81b743c4d72fcb9df2650494b8d37fb0a72354f",
+    "00021-sender.agent.json.gz": "a1241d8f11ba582e32d13de483553f6821a410a2a8f28453f4739945a00441c8",
+    "00021-sender.audit.json.gz": "9498c3f36a51d7806ae8b8b4b479214d5d5dd3958bbf68ef3f1121fffd524ab0",
+    "00023-persistent-axis.agent.json.gz": "60eea037608420c7f358fd209be2f2ae6053c495eedd2c15850734be439f4fbc",
+    "00023-persistent-axis.audit.json.gz": "c7a9e37632d342735d9425dc4a80373baf8f6180787e5eae612010f8643712d8",
+    "00023-persistent-empty.agent.json.gz": "21d59b85033d39b98ba191059987e83081659ebeddbd6ff0b4ec7387f59cf770",
+    "00023-persistent-empty.audit.json.gz": "67d9d8caf2524e31b22963e1abcec2dec03b781db4cabc0f89aac634394bd041",
+    "00023-persistent-ignorant.agent.json.gz": "60eea037608420c7f358fd209be2f2ae6053c495eedd2c15850734be439f4fbc",
+    "00023-persistent-ignorant.audit.json.gz": "a80e251205a01cfd141fcb74de5ee6b50723505a0cbbf7c09b1f7a6292b4b701",
+    "00023-persistent-linear.agent.json.gz": "60eea037608420c7f358fd209be2f2ae6053c495eedd2c15850734be439f4fbc",
+    "00023-persistent-linear.audit.json.gz": "2eb7053c6f19e3a21650128f5099ae226ae468941fa27d1dc4c4acd61dc9e2cc",
+    "00023-persistent-map_check.agent.json.gz": "3ea563b5d3e756f130daaff830d82fa506ecf2176abd5c61e6f008cf7f044b9e",
+    "00023-persistent-map_check.audit.json.gz": "ed7b135f2d0df4aca57e0a836ece3e03ffbe0b8b10e2757a3d6834122924e0b9",
+    "00023-persistent-mapper.agent.json.gz": "4938304eb197b1e3c58df46bf9bcbaa44c92dc056909773567428b876755c13b",
+    "00023-persistent-mapper.audit.json.gz": "a9d4e6b8c0db6c44948a8a638b62b69db87f5f5df404efd4d57fce1812754afa",
+    "00023-persistent-prior.agent.json.gz": "60eea037608420c7f358fd209be2f2ae6053c495eedd2c15850734be439f4fbc",
+    "00023-persistent-prior.audit.json.gz": "10f61daaeb00c7642d68ea6327a75d94c40a89b4b3904a62d61fa4cd0bbff054",
+    "00023-persistent-shuffled.agent.json.gz": "60eea037608420c7f358fd209be2f2ae6053c495eedd2c15850734be439f4fbc",
+    "00023-persistent-shuffled.audit.json.gz": "6a9154b36bd0a05e480d171420c1e6c8e24c9795ae34ced433b39205202c7657",
+    "00023-scene-axis.agent.json.gz": "bd76f2da08deeb253e12fca43a8650826b8784559ea838fdf91a43fdef23bd5b",
+    "00023-scene-axis.audit.json.gz": "4c4027d31742daa8c629faf554d8e8d3573049ce22d1f073b79d2f071e95767b",
+    "00023-scene-empty.agent.json.gz": "fbb3b4af0eeb7927ff79e1dee6eb5315426b33a200e2e12802c95b9095872f8e",
+    "00023-scene-empty.audit.json.gz": "70efd0a7d29026230dbdf59b6ea83aab18d4ecdab2281f5a050c89a699b76b75",
+    "00023-scene-ignorant.agent.json.gz": "bd76f2da08deeb253e12fca43a8650826b8784559ea838fdf91a43fdef23bd5b",
+    "00023-scene-ignorant.audit.json.gz": "d314f7c26190433d580a0d5e7faa542de2b0a00114645f9c56d202d6cea8a2d5",
+    "00023-scene-linear.agent.json.gz": "bd76f2da08deeb253e12fca43a8650826b8784559ea838fdf91a43fdef23bd5b",
+    "00023-scene-linear.audit.json.gz": "0292708dc73bbae650aa1dd6b2dfd9a6a37bbaf545629a5cdb3eba2b0d961943",
+    "00023-scene-map_check.agent.json.gz": "01b644051e92233df5a9d99e93285145da7f34a7dc696932336c94cd30ba743e",
+    "00023-scene-map_check.audit.json.gz": "3aeccc4b7f91d954ce99e7adf3ee5079553ea5c8800973566072bd5ca3793783",
+    "00023-scene-mapper.agent.json.gz": "30b70d33f1df372e44492991137ee1b60f751f65284ae6fcaccddb671ab40b78",
+    "00023-scene-mapper.audit.json.gz": "7124f7ac34bee344781a775f3dc97edae8125fdfb39b3cdfc596b31e09116189",
+    "00023-scene-prior.agent.json.gz": "bd76f2da08deeb253e12fca43a8650826b8784559ea838fdf91a43fdef23bd5b",
+    "00023-scene-prior.audit.json.gz": "8edabbb701ddf2b65021f69f36a4ed78c40e2bd1e39cd63f0f198ad163cc97cd",
+    "00023-scene-shuffled.agent.json.gz": "bd76f2da08deeb253e12fca43a8650826b8784559ea838fdf91a43fdef23bd5b",
+    "00023-scene-shuffled.audit.json.gz": "ba10ebf535f9867ae0af6c20ac26a5cb95794aaeac3110ccfb5d8eec8f92fddb",
+    "00023-sender.agent.json.gz": "c81159a191f5d2e54ecf6ee51ee47f598d984d15fa4cbe5f76ad634695b545d5",
+    "00023-sender.audit.json.gz": "ea1831a35e2c9a76cdb7773c856706768dd7ddead1e3b774002e0c34e1fa0e96",
+    "00025-false_wall-oracle.agent.json.gz": "2fb6a464847d25c913604d1f5f0205adcd21db12fe3f129c359936df2839c380",
+    "00025-false_wall-oracle.audit.json.gz": "88a0fb73961cb974e21ce598e7a81d45346e6152253f240b413cd6938e61ac0c",
+    "00025-false_wall-trust.agent.json.gz": "5e1161ac6826cf93cd660f54537c9b9804d46ac5b60e85eefdc206a465264923",
+    "00025-false_wall-trust.audit.json.gz": "bafc405dcde794dcf97f96ff53064c72508fd60b44a5de3919ace2946f641d00",
+    "00025-mid_swap-axis.agent.json.gz": "939e528ff0daa22a3663ba7f01993de0b968a499731d7cb66301f9d7a4b8e1cf",
+    "00025-mid_swap-axis.audit.json.gz": "30403f0b0e4a75ed2e0a2ad47442316bfa4ea2df6ce9da3333b36943b84b44bf",
+    "00025-mid_swap-empty.agent.json.gz": "28745aec137912d65c30942674f147d66dad0959f204359fee0830ff1f11b078",
+    "00025-mid_swap-empty.audit.json.gz": "b7ec83807b8bbcd3003b21c96f6d323bc0dd32bd377b26491b443dc4f132f079",
+    "00025-mid_swap-ignorant.agent.json.gz": "939e528ff0daa22a3663ba7f01993de0b968a499731d7cb66301f9d7a4b8e1cf",
+    "00025-mid_swap-ignorant.audit.json.gz": "7d98e943f933354acafcf008710f0589f17c7b8772da4135b3670f9269fd2dcb",
+    "00025-mid_swap-linear.agent.json.gz": "939e528ff0daa22a3663ba7f01993de0b968a499731d7cb66301f9d7a4b8e1cf",
+    "00025-mid_swap-linear.audit.json.gz": "117c7483fb3695a33ac124ffbc4619b05f29fe5d4f3ded7aeecb8268806c351e",
+    "00025-mid_swap-map_check.agent.json.gz": "5c06987562d4f4718d13b514851bb81a66ee7024e1390710f4beedabf9c3e960",
+    "00025-mid_swap-map_check.audit.json.gz": "dabbef5280f50f367a62ea1db7cfdb0747ed45c473d4d5f25466e005a5b611fb",
+    "00025-mid_swap-mapper.agent.json.gz": "bacac53b21e173c8d6a5d014643f8c4f0a6d8e76bfd9414fef9aefd47e4f75dc",
+    "00025-mid_swap-mapper.audit.json.gz": "4c6057f7efe83b72a5190d0f6111b990b38700658fc6f8a912ed69e9e7d71a5a",
+    "00025-mid_swap-prior.agent.json.gz": "939e528ff0daa22a3663ba7f01993de0b968a499731d7cb66301f9d7a4b8e1cf",
+    "00025-mid_swap-prior.audit.json.gz": "85835b8928852955b35bf287d46929b77f464ad7b1b4075a0c544462b5c7ad12",
+    "00025-mid_swap-shuffled.agent.json.gz": "939e528ff0daa22a3663ba7f01993de0b968a499731d7cb66301f9d7a4b8e1cf",
+    "00025-mid_swap-shuffled.audit.json.gz": "1c98e4bd79e17fbca382b97329ed8b4d4710ebcdf215c1f5a290f22efafcdc9b",
+    "00025-sender.agent.json.gz": "30270e446f50a8d8185b47575b21137e263a8e8b9e0f84d46b82cd4893a8afac",
+    "00025-sender.audit.json.gz": "49d7db55473a3a28f4e56549228502def25dd41c4e335cddccd372a615b35940",
+    "00037-random-benefit.agent.json.gz": "464d129c640106e8bc61f2d32e4f8b397ce18dcb4b88143b623d49d633ffe281",
+    "00037-random-benefit.audit.json.gz": "b2d074853b2c4f006a400c211967261374514d22acae9d09fbe3c702f3aacc74",
+    "00037-random-mapper.agent.json.gz": "635f695364ded49a66e67d5e94e18fe45f53368c7869c8cd20c01ba0a8f781fc",
+    "00037-random-mapper.audit.json.gz": "ed7460d30210a5c4ae6f76ad354655cca1aa22aa556a712037b982f1cc982f85",
+    "00037-sender.agent.json.gz": "13f2ebad04d2b86c449176e1de776416cb344da3fb4c31e7bbccae5c8a6d332d",
+    "00037-sender.audit.json.gz": "10ba97a805c18bf0b95cd97792742aad979b2293875d06a0029e398e1e7c9e40",
+    "00043-healthy-axis.agent.json.gz": "5e69ecc544be47e58557abdabae97ecf5ca9cb593f9aa4bce92b0876e49fbe93",
+    "00043-healthy-axis.audit.json.gz": "26a17b4fb67c6a1312c24e54efc6716bec19c0a9cad647cd55ccc2da88f8118f",
+    "00043-healthy-benefit.agent.json.gz": "5e69ecc544be47e58557abdabae97ecf5ca9cb593f9aa4bce92b0876e49fbe93",
+    "00043-healthy-benefit.audit.json.gz": "851f7787e42827c39c36d0ab9dbdfbad2520a5cd1724d0c94c9eda166f74e982",
+    "00043-healthy-empty.agent.json.gz": "b2dbfb6610a51ba4de20129655df120c80dada17ba82345f507a6601a735aa32",
+    "00043-healthy-empty.audit.json.gz": "67f0a584edb169f97773271195d9debd870e90a658296fca80f87ff3fb0fde50",
+    "00043-healthy-ignorant.agent.json.gz": "5e69ecc544be47e58557abdabae97ecf5ca9cb593f9aa4bce92b0876e49fbe93",
+    "00043-healthy-ignorant.audit.json.gz": "0d78188f02ac92c74a1739b8fbebf711c4830629da65d7e051852f01a126a17c",
+    "00043-healthy-linear.agent.json.gz": "5e69ecc544be47e58557abdabae97ecf5ca9cb593f9aa4bce92b0876e49fbe93",
+    "00043-healthy-linear.audit.json.gz": "6187a1ddafc59a24cc34d1827e24d4dedf476adf83810fb995d845aa7208161e",
+    "00043-healthy-map_check.agent.json.gz": "c3dd70bd0813535212ee6dacb396825be28df2f281bcd87b52e4c8a5e6f43d4d",
+    "00043-healthy-map_check.audit.json.gz": "8bb7c1fc62e54c6a3a9bef7b545c4f0848e5869072e7401df2b39b84e7b072f4",
+    "00043-healthy-map_hint.agent.json.gz": "89896272940ba2f0681730bfa52968840543caf020be0fa090ef043d77bcba50",
+    "00043-healthy-map_hint.audit.json.gz": "f65580b9ac13f1e8e025af9ca7b0b5f2116140824ccbcf5940f40db65abae312",
+    "00043-healthy-mapper.agent.json.gz": "ef941d9d216cbe0874f0ab66f4d7d72acb2ae9dddcb2c3d41ee977f03962dd9b",
+    "00043-healthy-mapper.audit.json.gz": "41ccbf511d68fb28f41547e603b196664918cc8370962f677a408c25b09a927d",
+    "00043-healthy-prior.agent.json.gz": "5e69ecc544be47e58557abdabae97ecf5ca9cb593f9aa4bce92b0876e49fbe93",
+    "00043-healthy-prior.audit.json.gz": "301faa1bf3937456afbb702795426e843a7fac898bdbfd2c59ec8def6b3f7c2e",
+    "00043-healthy-shuffled.agent.json.gz": "5e69ecc544be47e58557abdabae97ecf5ca9cb593f9aa4bce92b0876e49fbe93",
+    "00043-healthy-shuffled.audit.json.gz": "081619fc53e2cd5c5624007559a5d967b32de524c6f3b7957116f2c0fe3c37f8",
+    "00043-healthy-task_first.agent.json.gz": "5e69ecc544be47e58557abdabae97ecf5ca9cb593f9aa4bce92b0876e49fbe93",
+    "00043-healthy-task_first.audit.json.gz": "dfc62b3aee96fd96b967cc2e3a1d659f940f612215195d9672fe3100ca7f5409",
+    "00043-sender.agent.json.gz": "e029425c616abd529af45318b47a76173ee4cdcd7012837346f358bbd3f7d76c",
+    "00043-sender.audit.json.gz": "b98d55fb5ca212def0cdd0881e0e127f5f7d920f1270ae031f51198b9e8016c9",
+    "00049-sender.agent.json.gz": "1baef0258b5fd907938e707b392b8c86fdc222500358d2adbe8e81ff00c65067",
+    "00049-sender.audit.json.gz": "ac3f635132b93a53dfb38adf3be0c48dfbc476b1e3b1cf2e4df6ce69ed3a9a93",
+    "00049-structured-benefit.agent.json.gz": "1fcf3a674e6bdaddb6905de8fb2093fd437d39658438f6118b360830e4a6f389",
+    "00049-structured-benefit.audit.json.gz": "ba9aee98aef723e1541b6da43fac21137d09cb7cb5295a3e061d40f3a8094fcc",
+    "00049-structured-mapper.agent.json.gz": "1bad5cb86a7014613bd723981a4ebc346000a3c5317df1cb80b65f4232c03599",
+    "00049-structured-mapper.audit.json.gz": "a677c41b5234cb9c2e6cb4de8ceea361fa6bd209565e54d33b770cebe96cbbfb",
+    "00074-random-benefit.agent.json.gz": "bc8b855e521c835a04e7d05d15134d8cb0730a2509bfeb1d5595102cf0671ce5",
+    "00074-random-benefit.audit.json.gz": "f3a0bc56441acc868ccb44f646a27555318d32c52106b3c8d8de1eb04165f26f",
+    "00074-random-mapper.agent.json.gz": "120aca94391584aa359584133c60dbb9fb29b3740af7a2c6c0785a7a90c4e9d5",
+    "00074-random-mapper.audit.json.gz": "147168186ff907e7653051709d144f8e54e7a514e168d5d0d2e28ddf8b205dcb",
+    "00074-sender.agent.json.gz": "51b347cd46d863c9203ddebe912e75442eb0d5191c82b6454c92f7ca4eeefe93",
+    "00074-sender.audit.json.gz": "87f581313eb61d911d55baf982c79336e6608a8567b53aa537ebdda129ff435e",
+    "00075-delay-clean.agent.json.gz": "8c3469167a53b45861b282586cc699e413fcd7dde180c57bb81380a2bb38870c",
+    "00075-delay-clean.audit.json.gz": "53f42bd3184286cf31efbc471c3066d72319e04547e4dfee457401e81ae010da",
+    "00075-false_wall-clean.agent.json.gz": "8c3469167a53b45861b282586cc699e413fcd7dde180c57bb81380a2bb38870c",
+    "00075-false_wall-clean.audit.json.gz": "3d0d062f628de85d126325e4da9294327edb8f732aacb95e5fd016b916961387",
+    "00075-flicker-clean.agent.json.gz": "8c3469167a53b45861b282586cc699e413fcd7dde180c57bb81380a2bb38870c",
+    "00075-flicker-clean.audit.json.gz": "b68ed222aea537ff07a24c1cf9bfa5e4448720538c770421621fbc82271f79ec",
+    "00075-mid_swap-clean.agent.json.gz": "8c3469167a53b45861b282586cc699e413fcd7dde180c57bb81380a2bb38870c",
+    "00075-mid_swap-clean.audit.json.gz": "4969a1c2bdef80926ade6bfe2407c8da44470eee1bbe6b1eba7f3f67a028344e",
+    "00075-mid_swap-oracle.agent.json.gz": "f7b68a696cb83779801d97f50f2cc4c356d321d837b3fd56fd6eb460103dfecd",
+    "00075-mid_swap-oracle.audit.json.gz": "fcd9331ab106e23ea952666669a2beb445550eb1ad8c5701f6ebf88edccd41f4",
+    "00075-missing-clean.agent.json.gz": "8c3469167a53b45861b282586cc699e413fcd7dde180c57bb81380a2bb38870c",
+    "00075-missing-clean.audit.json.gz": "3e55e01ef8bc596c9ff97aa37ae446cdc3ef07d4cea24ce5dd78b9dbc6e4db78",
+    "00075-sender.agent.json.gz": "7fb01197ec3332776416d84907b16f2f12e78341840bed12a943e554b4a8392f",
+    "00075-sender.audit.json.gz": "ed2461806fd1190f4b25464c737911c2e74f88f02f4bcd81645832527186a7ee",
+    "00109-healthy-benefit.agent.json.gz": "fcd3d0cf9997d13dd9ff0b27a95d7912a95abf66ffae8fe2a8e9d168995d2ce1",
+    "00109-healthy-benefit.audit.json.gz": "54e2f813a03b0eac658ba66e7e56ddf8dc26191f870bed397503dcc09b8840e9",
+    "00109-healthy-mapper.agent.json.gz": "83aaefa98d1acc3d0400da97fff011e35097ca416dccf1413a6e2340fe055d42",
+    "00109-healthy-mapper.audit.json.gz": "0ae15c356bcce14568242dde9a5f6ab810f967b479223e86c05f18311b9feb50",
+    "00109-sender.agent.json.gz": "f050ecdb77009dd1dfe35dab57f0b0141562f38907dd8d22c14960eed778dced",
+    "00109-sender.audit.json.gz": "4b909db017a2485b5e525555605f0c21fbd6e23e9d0009aede1ae4259446d8bc",
+    "00127-mid_swap-D1.agent.json.gz": "4f56107ae0c40321b6b0dcb8420756f227c1a25b05685d9e0d63ee9d9f7215f4",
+    "00127-mid_swap-D1.audit.json.gz": "9d53361dbdabfe7ee582f803f24d79ff7b06a54baf8228d2e0c7a8d942678c6c",
+    "00127-mid_swap-D2.agent.json.gz": "b2485d53755428f6535a91298e1def89f170bbeb5b5612223e93eec82f7f39bc",
+    "00127-mid_swap-D2.audit.json.gz": "916eeffd938c0cf3b685d7d730f60b50a3f9d1d705cffccef6d29d9a5848106c",
+    "00127-mid_swap-I1.agent.json.gz": "bb4f6e102a8f58e5ab6973e0d5d1158bdbb3768c5011177e739222d034bbc500",
+    "00127-mid_swap-I1.audit.json.gz": "03128f73bb07bf7e2172ae2cefaa6b6230bedc4b50027b190b154dfa03b3fe4a",
+    "00127-mid_swap-I2.agent.json.gz": "a5649ef8b5dcf8697e6019d7351fc01d180b6d210656cbe404746e7272712304",
+    "00127-mid_swap-I2.audit.json.gz": "ac2c6881064bb36b53d030c9e652a3a4438ccf726f685061b81e00dc7ed99f51",
+    "00127-mid_swap-consistent.agent.json.gz": "ed30503623fd04fb35913c7f92f2a7b9ccc7628cd48632ef22fd14a1a5d10e1a",
+    "00127-mid_swap-consistent.audit.json.gz": "4649615953ba745616ecaee498f3fec4c5e2db4936799d1b01e20405e4eb7d9b",
+    "00127-sender.agent.json.gz": "1e5a532759b05b4217bfb23342b6f80b5f5eae4570efa60d245137ebadea93d2",
+    "00127-sender.audit.json.gz": "9c27faab302d8e0af9cfdff5e1d091dcb3881472ea94bd3eca5f0482c71af08d",
+    "00259-sender.agent.json.gz": "1d687e1d718bc5b9384cb696e87cd72393ab09915168b5cdb7d1d075d1cf32cb",
+    "00259-sender.audit.json.gz": "bc2d856fbd4e9693a801bc13b12d7a0166765b9d6e4b2c11163633d142b1863a",
+    "00259-structured-benefit.agent.json.gz": "cbdfb33c6e6938eebb16d0e89f9e12347b358b93bb174041d8edbf7789becf8a",
+    "00259-structured-benefit.audit.json.gz": "9a8d85b4a49bc835d93ef6b4113a4edd997f97652c82d2a7ce0b74fb67285bcf",
+    "00259-structured-mapper.agent.json.gz": "46e0c6dbbed68720245bb7b83232e84613ade8f5b2cd3e44932a21e12f270b5f",
+    "00259-structured-mapper.audit.json.gz": "b391809e53f8a0a11fe134f52947e3bba34e1748dbad235a273443164709f77b",
+    "00320-delay-benefit.agent.json.gz": "9672642cd5700816adf4c68383b0e6856a572bfa18d407883579f2439b206431",
+    "00320-delay-benefit.audit.json.gz": "1ebb346c7c70957aa97a19d415a880a554e3ede70f0351ec9c2d075b71f5f42e",
+    "00320-delay-mapper.agent.json.gz": "90674749867bc21bfdfa5434c275c31e6cb28e5a311346f8c9f100b17396e7fd",
+    "00320-delay-mapper.audit.json.gz": "a4daef53af361d5c0282a89086c9e66aa135cc465b1401ff8925b13f879564c1",
+    "00320-false_wall-benefit.agent.json.gz": "a2e2a6d8f9644c9e89352bf26c43604a2346c48128ac746195dcc7c4b73ee289",
+    "00320-false_wall-benefit.audit.json.gz": "a7f3726f414f3c6327784616926cee8841017b431de6d7c51a69016f0d6972fd",
+    "00320-false_wall-mapper.agent.json.gz": "25f441c4ec5d4e3db14886314117e1ed29b0bb60c5417727a345e2a81d64178f",
+    "00320-false_wall-mapper.audit.json.gz": "dc15632242930b5f0d62e36eac7434d18affbc15dd4e3f8e7d4ddc37ec0df769",
+    "00320-mid_swap-benefit.agent.json.gz": "c77be4353ffcd59f0d7318885534386e22bf0049c7d5858b8de6d31f24b24eea",
+    "00320-mid_swap-benefit.audit.json.gz": "8c0e442492ba4d4bbebf70506fddbf1e6ebf486dceea866afcd14d450bb355a0",
+    "00320-mid_swap-mapper.agent.json.gz": "e4a46b2af604d9e9acce59b48353a1beea60dfff13bd81a84c776fb515bf5e6f",
+    "00320-mid_swap-mapper.audit.json.gz": "09f4c8b2187bd13cbf37f3420b77a2cca0ae8189f2fb12466052eb0a7d765329",
+    "00320-persistent-benefit.agent.json.gz": "92c0ba7d81117380644e6a5c15ccec4dc913dabe090e226d8244a6c0272cb918",
+    "00320-persistent-benefit.audit.json.gz": "e7a77f1f2b4f83fdd4819b037a861a74364c2aaf70e2c65bd4978464ede4c620",
+    "00320-persistent-mapper.agent.json.gz": "90674749867bc21bfdfa5434c275c31e6cb28e5a311346f8c9f100b17396e7fd",
+    "00320-persistent-mapper.audit.json.gz": "e18e9ea4145c8bc91ad018ae486781eca11b89fb2a127cbdfa203b2faf164b2b",
+    "00320-scene-benefit.agent.json.gz": "6cbff5801c58c50db721674caa2435c76bf8cac375ce66928cd8e3e4caeb6af0",
+    "00320-scene-benefit.audit.json.gz": "9af69c59a540fd47a4a534f09a651fb31b988d79ff28294fbff85d3dee2b7f0a",
+    "00320-scene-mapper.agent.json.gz": "90674749867bc21bfdfa5434c275c31e6cb28e5a311346f8c9f100b17396e7fd",
+    "00320-scene-mapper.audit.json.gz": "09af630215d30530e6555a8e5c4257f651741c91a2c6c59fbc9179fe26d7ffb9",
+    "00320-sender.agent.json.gz": "921785f3287d1e17d7984dc2e1bd3afe5c2a5719b226c3106ac6cff96e7330ac",
+    "00320-sender.audit.json.gz": "95eeb64e234b9af51727a2cf9af38cf5025f92881672fa2127d6a34cc35dea89",
+    "00323-flicker-benefit.agent.json.gz": "9f984a9ec4b00bd54a98b3b9a29e289cb760a180ed3b7bca96ef1795180d9a0c",
+    "00323-flicker-benefit.audit.json.gz": "dfadb7f085f4ba377d8ec79a8ff905566b4ba4583157f7c48124bc4276a447e4",
+    "00323-flicker-mapper.agent.json.gz": "b3a15074d5038efafb1d7e9cad39f5c2cb69ba9a6de0f39dd9dd5927bf050292",
+    "00323-flicker-mapper.audit.json.gz": "53b3ef0da8d0f7d0512550e87b239d666c3deaed1af029ea2abfb996318baac8",
+    "00323-sender.agent.json.gz": "6fcfd1c49e8673a3fbe8f7fdfac54aa3142e04314bc36b3596733cb6b0dabfe0",
+    "00323-sender.audit.json.gz": "1a5b5f3795ae9dcbaba6d7675c0d28717d1008921ed7919fe4dc23a2962864e1",
+    "00410-sender.agent.json.gz": "c2af5b18717ddd7a8e439116a7171a65386dc5b711dc0a62d4fc8d92b46c04de",
+    "00410-sender.audit.json.gz": "129391ab0f052967cdb16390d26d23c6eb65e43e22707fa2b17eff512cb2042e",
+    "00410-structured-benefit.agent.json.gz": "b9edba65845df623b57ba8d1eb9296133fc6dc1406812a7adb60061ef7f0654d",
+    "00410-structured-benefit.audit.json.gz": "150d580c52e3029451be791851ee647a5e5f001c76a76eda346d14d7f12d1547",
+    "00410-structured-mapper.agent.json.gz": "9238c428675cd7c77b46218748ee50f690ee6772617fe3b1c91e91ddad102bb0",
+    "00410-structured-mapper.audit.json.gz": "23eed5b3cea359aecb3b8279f5d454e4c94b97a84c81e7f1609d4eda29dd487a",
+    "00494-persistent-benefit.agent.json.gz": "dd41a01e7887eab1f12669526f820d51d4969070f4d91da7895ee6d0e0881b18",
+    "00494-persistent-benefit.audit.json.gz": "2e431d3d067fb67b91df53e52f17451b3d6fb74a62f36ca27fd03a1ef874edea",
+    "00494-persistent-mapper.agent.json.gz": "e89c28242bc819c7bbdee05db6e6462ee4f56a8aa08fb3d4a44cea78cb210ff8",
+    "00494-persistent-mapper.audit.json.gz": "461846f3fcc7e2a51d3214044fa6d8cd946d71e6287fc8aeb6961fb99a4338cb",
+    "00494-scene-benefit.agent.json.gz": "05deb9498aef6edc26a8175b3ef5f609e83bdd3c0e2599c052aace48f6c9f265",
+    "00494-scene-benefit.audit.json.gz": "49a4672bb92386c35d281e8f8913a1faf47fc39700472633d741425aeee33c77",
+    "00494-scene-mapper.agent.json.gz": "e89c28242bc819c7bbdee05db6e6462ee4f56a8aa08fb3d4a44cea78cb210ff8",
+    "00494-scene-mapper.audit.json.gz": "8eb24545898198ff9ce1b8050085dc279c479c98417f172b02fd067c05763444",
+    "00494-sender.agent.json.gz": "b2f3f82adcc26d5d00177d43bc4904710ab8ef48efd84e492a1ff25d60130d75",
+    "00494-sender.audit.json.gz": "1028d9a834b6627d11915f3dfff8a6aff4fc4ee6bf18733c00faa59a967e9b68",
+    "00514-sender.agent.json.gz": "b2f4ee8be63050b5f70186a9842d98c3146bbec6f757c1bdefba71db2441666d",
+    "00514-sender.audit.json.gz": "e2bd21afc2a45f11799534d2bca7111c0eeec2e24147e2cfcc82231b80becaff",
+    "00514-stale_healthy-benefit.agent.json.gz": "9ca2268bba0fdd98b517831bf9b3d1c1d2cbcf6cc73a7d00baac1da1771fee00",
+    "00514-stale_healthy-benefit.audit.json.gz": "96f3726399b08b9d0be718a64efe39686a2e48ba32d53ad5dee01411e95a50d4",
+    "00514-stale_healthy-mapper.agent.json.gz": "fb9db14a9a65b94789eb5975c37d02426a0c08643053429cfdc8548025e356dc",
+    "00514-stale_healthy-mapper.audit.json.gz": "553e4f798bbb38013d0a843cfa73858c35a93ca1b16c653ff2a27e4bab098595",
+    "00633-scene-benefit.agent.json.gz": "317b316ad2f4301623b8c41375f725d39e316158b9ac7f13616a823c10a7d9a7",
+    "00633-scene-benefit.audit.json.gz": "1deac7cb11f9470fac0e4b3cb45b8b3fe068716208f4363ff2d5a7b00e3ab885",
+    "00633-scene-mapper.agent.json.gz": "68f838906e985bd6bf5b25761156e3b2d728cf32bb1e0e3ef2ada2065da3ef5e",
+    "00633-scene-mapper.audit.json.gz": "a1ae505cc1d7f2464e4a1cf11f795719c4e803e541fd89ffc38d1348e8498484",
+    "00633-sender.agent.json.gz": "d35317d7c2e6d1e7903f9627c5d76b662cdd2112e5419463eb8ce6694a9098b3",
+    "00633-sender.audit.json.gz": "de7eaf0f0f9739d10d2a4a8646cf458051e0c9b402355d8518d65195f8cc779e",
+    "01197-flicker-benefit.agent.json.gz": "73e3ceb4d8be212ff9811fee7ec36b7293e1670d06f95d99540b890c94a870f8",
+    "01197-flicker-benefit.audit.json.gz": "f9cabb235994dc27d421c8943ae085ef4bffd53d607252ad4dd337344a716338",
+    "01197-flicker-mapper.agent.json.gz": "74a114eddc3fcdb11aa9d8d8f521f538f1cd2ecc3c9a24a2e8268aa7679ab7aa",
+    "01197-flicker-mapper.audit.json.gz": "5f524b43ba06eede14fa28d9c843108c5e674d8ecee01c310ccb9e5b9edf17f0",
+    "01197-sender.agent.json.gz": "d8e189bad18d0dfd2b30fb14a8cd0899e67cd2b7d66b046eb5c4d6bfd87ba383",
+    "01197-sender.audit.json.gz": "c5fc39baffa5ee4e470e21285ebb9ede379b1514f9db4ffb20415d9179da0305",
+    "01320-random-benefit.agent.json.gz": "ddb4ff364d009dd7d93b5f205f11fcdef276d96d1a1346baf94759b595e8cf16",
+    "01320-random-benefit.audit.json.gz": "62a7c7202b8dc3f8822b93b8393029ccb44880ca9e96f1c71f82849f1ebf8670",
+    "01320-random-mapper.agent.json.gz": "9cd23f5d5622878ba7ab4c60d0307401332044ad967ee8a2bf1b19c048878c9f",
+    "01320-random-mapper.audit.json.gz": "511c29861828211a6d4453f966d1bef717038b7e29090b5faedfb22bb9a5815f",
+    "01320-sender.agent.json.gz": "6985521b7e553f24eef066a5631c37d578629c92c2f83c669b989a0d45f5925c",
+    "01320-sender.audit.json.gz": "fb23a5e80c8f4e661fb43a0e5cae6b0542253b7aa9ae873ff4208d74de2b431b",
+    "01320-stale_healthy-benefit.agent.json.gz": "a6aa971fea6ae492d6c269fcafcb056442276c8d7f05d279537ed20ddf180665",
+    "01320-stale_healthy-benefit.audit.json.gz": "f20c32fc9b083665bfe8abbe2cb5bc8cc6e015422f464b2355683a2ac514436b",
+    "01320-stale_healthy-mapper.agent.json.gz": "8ae3224002ba464b1a6acd099cd1c15fe439f1bcf4ee6ece4a207040f82812f6",
+    "01320-stale_healthy-mapper.audit.json.gz": "480e67a75dfaa43ed6b46755afdcfb8b1455678ef266526dcd41ae9b9fa132b3",
+    "01474-persistent-benefit.agent.json.gz": "cf192ee96aa06db9548541515434ce6dd52780330f256a82d3da542d1c7698a8",
+    "01474-persistent-benefit.audit.json.gz": "64981a3f550fc2b3f144fccb1ea0b515c63ff1b6fda526377436966c3c331eae",
+    "01474-persistent-mapper.agent.json.gz": "6fc59670c8449d2fd960907cbc610e27eb4c0c960f8dd0459f8751756bb59a67",
+    "01474-persistent-mapper.audit.json.gz": "8dc5e6dfd621c08b1439cf276d99ef6810a3baa8dde73c182d17cbfbfef2e4ca",
+    "01474-sender.agent.json.gz": "6b131e3f6bf5762be7812dc471e74aa8fb6da0ba64a60343b00a3d334c1fda1d",
+    "01474-sender.audit.json.gz": "518391c7f7ab0c8c6e31ef679567960257f3cf7568b3e6d5d8d5bb75e74b7ca3",
+    "02851-sender.agent.json.gz": "0941d8e2345591a8459c6562862596711af164aae72a4b5fcf7d7902a292c4ee",
+    "02851-sender.audit.json.gz": "ecb7e48b8a703fa9a2b255683ebb00f220bd07fe7199850e4f5dc0da69ba8e13",
+    "02851-structured-benefit.agent.json.gz": "f5d9304281f33db9a95626b10008d778bc1b66a5f20443a7984cc44b14f6a22b",
+    "02851-structured-benefit.audit.json.gz": "9982703faf9eb3bf79888eb87e263e618bbc0568f62ec3c00f3b9908b80732b1",
+    "02851-structured-mapper.agent.json.gz": "4769d59fe6b2208f1347cab163b4882953534b6dd63117e2a5238c87ed941808",
+    "02851-structured-mapper.audit.json.gz": "d6c640c28cbe15b20e5b9a3b582516c2c9d06902a59b6e00b03fa410556e3faf",
+    "02997-mid_swap-benefit.agent.json.gz": "b79a22115fe534109cd584d53ae58132a08561258728d00faa38b263a7ed825c",
+    "02997-mid_swap-benefit.audit.json.gz": "8241e1489bcf3fed0ab7fc2f837a120fbd0c7b2af05264914c32329f3617d46d",
+    "02997-mid_swap-mapper.agent.json.gz": "cbb25a3c2c2e73edec8d3086da01f86add40543a4597b2a9aa9351524ca453d4",
+    "02997-mid_swap-mapper.audit.json.gz": "29069560b8ab727fe41a6a14c6dab58e681d900fd9db9b91d56347b1bb2585d8",
+    "02997-missing-benefit.agent.json.gz": "74a0775bdecd207e9ad0cfa2cd7950fcbde4625199aef22f0a57f8ea13835e22",
+    "02997-missing-benefit.audit.json.gz": "96fa31cb4e5f3cb7d862574041838ad0ddbf807a53ebfe4a653cce0b6408565a",
+    "02997-missing-mapper.agent.json.gz": "b3f223bc57ab649033b61050c8c865170105eb0d0a6d6c13f74cd819582c63f7",
+    "02997-missing-mapper.audit.json.gz": "cd6aeb45aaa9780939d0390677801b3c83851d0ea6e94fa4035522413ac9aa48",
+    "02997-sender.agent.json.gz": "557a6806cafdb5d0b03c3ccfbc4e3dd811c115e92da8ba3151af1ea2f1344b0c",
+    "02997-sender.audit.json.gz": "6ff1d877adfcd7d566d311aae75971ba7aa8c2d08d01924b895eb07667a1639f",
+    "03786-healthy-benefit.agent.json.gz": "4c39d17a2ea3c153fa153757355c9c57ab8426978ba6527079898e332f2efb27",
+    "03786-healthy-benefit.audit.json.gz": "98ee7819a372a283e782c5acbd0e9fd0de543e43bb123d0112cd036e8a6c1cda",
+    "03786-healthy-mapper.agent.json.gz": "df5bc30233eca160a4c52d2e2ba738028b346d4926fa96441b8c0ae136321489",
+    "03786-healthy-mapper.audit.json.gz": "f39ce7c1086c89b9444a758998e1f61c7a8b49273bd06b670afb3dd42d77123c",
+    "03786-sender.agent.json.gz": "5f732f6bfb5be6406777e80d1256528f234d839fe62d26353d31d104150364f8",
+    "03786-sender.audit.json.gz": "7717b75e30b13da5d98fd7de71026c173b6049e6e6609555e9be0780ae5a202e",
+    "03931-healthy-benefit.agent.json.gz": "bf60b8cfdd39dffc43f5f13b3b3240c6c9cf538fd30280b7cab8cc5b30cb3286",
+    "03931-healthy-benefit.audit.json.gz": "b58bfb777c2d09dc9605d0852d11654e3d840e1a78f670d69164d2ed190ae79f",
+    "03931-healthy-mapper.agent.json.gz": "352e08954ed5d57e997a7b66165a7732409f1cc8271be24a696897a5ce86c156",
+    "03931-healthy-mapper.audit.json.gz": "e4b6682478502944b66447a9617007880d6cf00d98495a4544b97cf15bbc037c",
+    "03931-sender.agent.json.gz": "c4ba73386e2e04b2e2d9bb40e958876ea08e6bd59389229bb5bb82ac70b8e291",
+    "03931-sender.audit.json.gz": "329b722e90f48726aeaf6e11fc6eda533ed9eb8976d5b05fc26ea2f32ff3b2c0",
+    "04273-mid_swap-benefit.agent.json.gz": "034a64fc15fe87471005a6f3e2afba15b8ba8e27c7e5a8dbe6f2d4916e3a0cb3",
+    "04273-mid_swap-benefit.audit.json.gz": "b74e9127ed7f1874bd40029cef79d4582270dc787fba1eb6f83117c095e7ab5b",
+    "04273-mid_swap-mapper.agent.json.gz": "a3372f96fb4e89a4acbedb43da411b0c03b1c2e4f9f758be41d04dfc81c8fda7",
+    "04273-mid_swap-mapper.audit.json.gz": "445d7fba4e2f92da4af38f337836944aae5753ee7e6bba89c6002d6b3587bd84",
+    "04273-sender.agent.json.gz": "a471d56081dd1873cf12a3535093f0d387c505778bbedff32fe016411fda94ea",
+    "04273-sender.audit.json.gz": "0fc7e437ccb277add033e7c7ecf5b9470f0a3fe52483f9165f3d765d58141892",
+    "04633-false_wall-benefit.agent.json.gz": "ee638cc6bfb68295e08679347fdd0eca3b9c6fd3804552efb46d7ba407980a42",
+    "04633-false_wall-benefit.audit.json.gz": "6f0ac1c185783a7ec3059e3c9dd1e0da15d7a7f01c0f8b4d2679e4d5765cd795",
+    "04633-false_wall-mapper.agent.json.gz": "a9f8b132c754028f2ab61910926a81f2b8d8bccb09ee8a1e92d307708a00b8eb",
+    "04633-false_wall-mapper.audit.json.gz": "b107fdc0abd1c2d550e5b9e1040b33ca6c3d9277e74d97aedb06e4cca8348e5e",
+    "04633-sender.agent.json.gz": "85607a23ff6c9c31ccd13dc2da4f939dc57052ddc10d36acae8dc3a061c4d1f9",
+    "04633-sender.audit.json.gz": "206fbc12bdc381223e8d1f16efefd1449e1c034c80c0dc863a261639a7a5b440",
+    "04709-delay-benefit.agent.json.gz": "fe4e71f2bccb2822ec7d78f3503be36f865fbd71dd35a19d2e2c4c8ec2dfc1b2",
+    "04709-delay-benefit.audit.json.gz": "660ecb99463ead9ab27ad61d6759ee55db9314c2aa161040df4685825b6689cb",
+    "04709-delay-mapper.agent.json.gz": "3e6e04a8cabdb600913cf8164236be54bef359a2afc715d36cecd2a1d6188216",
+    "04709-delay-mapper.audit.json.gz": "3e6c30029cbf31c8e09478df318a2f3fb7185bf1616d1b3c221da0aaf80f29a6",
+    "04709-sender.agent.json.gz": "a4395bbc7894a1ee2825d9c82d8afbef6fd7454248940db8ac2d0e6c2eefbed1",
+    "04709-sender.audit.json.gz": "47274e895ca0d62c4b1d09463e09547af29a2bb447b90bd4fa36c65e35a79b40",
+    "05684-flicker-benefit.agent.json.gz": "94016db0c0821e24ffac2469f8242632a8d1cb4d7095f6258c834e972a3aebe7",
+    "05684-flicker-benefit.audit.json.gz": "d7f6924fd5ccb315be181c71ce036e017e95874937147e6e308ad3db8392de56",
+    "05684-flicker-mapper.agent.json.gz": "c5f005e9b930b301d67e456e52c7a44240e5f4a9afdf2d6a9595f6c3fdf15973",
+    "05684-flicker-mapper.audit.json.gz": "9fdcada02c1642b614e6f82ba4b610d33a4be64f08881af4d5abe7b5bb83c7e9",
+    "05684-sender.agent.json.gz": "24208aeb16047a5fabe11521db9cbab0ee4c4a37543a3137677c8ad5bae38a2f",
+    "05684-sender.audit.json.gz": "dd73fe23248dab92f83f9c782eb1074ba3e6284f48812dfc30534fb7459c5376",
+    "06517-delay-benefit.agent.json.gz": "17b59f2b8e5e5245234819ddc258fb8760bd52fe8b22f3c4131121fd1a3dfb2f",
+    "06517-delay-benefit.audit.json.gz": "ac28a08a4332ee86d355e986ceb1f504e50f163882430626fdf1164c5fa36a42",
+    "06517-delay-mapper.agent.json.gz": "5d31a2057991bdd26c284bda2c577d425af9ae421f15ec81328acd814ec19526",
+    "06517-delay-mapper.audit.json.gz": "35d8994276b13361a39b208688a82d17704fd76d396b292b2991cffd74f851d0",
+    "06517-sender.agent.json.gz": "54537afee742aa6a22413c8a6318b88a1aa572324d0d47ecf90ebd78e2a2eaaa",
+    "06517-sender.audit.json.gz": "3bbe6a52bacbdfb33e90767393e3fc88c60de04691da5b8a5475d836b9685f23",
+    "06822-false_wall-benefit.agent.json.gz": "2023092e7d1b7e9468ecc2b2efe7b6bbecff858ae5bd3a70e925d87d0ae929dd",
+    "06822-false_wall-benefit.audit.json.gz": "8dcd24e745c7a2a956a78294df257f8ae519dfd1a87c383be105fb558b6692e9",
+    "06822-false_wall-mapper.agent.json.gz": "5b2d6cf7c3f7b2dee9ff197dc32c1e44a8dd0ca86a1bdac7299197a0487827bc",
+    "06822-false_wall-mapper.audit.json.gz": "983f0644b99412b4597112fbe845bed1f6b307618a4e83d923e4d298ebd5ddd3",
+    "06822-sender.agent.json.gz": "835fa81bf4b9b91ebeca77f216dd78acc905336d52a14d074315bee28414cd00",
+    "06822-sender.audit.json.gz": "94041e63d1e3bbe80db21618387006d0c2447a33144c16b9d1711d0b4c4e9164"
+  },
+  "note": "Examples prefer a divergent tick, visible branch disagreement and diagnostic movement. Break remaining ties by post-move rejection, use, then earliest group. An additional illustrative structured loss maximizes excess collisions among cases with a blocked agreement. Break ties by blocked agreements, then earliest group.",
+  "profile": "confirm",
+  "report": "5b1ad2d313b113f36b51cb456a9c82dfa37e1a459d06189b31f0850211c404a7"
+}

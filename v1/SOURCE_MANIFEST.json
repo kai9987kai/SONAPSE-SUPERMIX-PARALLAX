@@ -1,0 +1,1220 @@
+{
+  "fixture": {
+    "assembly": {
+      "README.md": "README (1).md",
+      "SONAPSE-SUPERMIX-PARALLAX.md": "SONAPSE-SUPERMIX-PARALLAX.md",
+      "SOURCES.json": "SOURCES.json",
+      "apex/LICENSE": "LICENSE",
+      "apex/__init__.py": null,
+      "apex/memory.py": "memory.py",
+      "apex/runtime.py": "runtime.py",
+      "apex/w4.apex": "w4.apex",
+      "apex/world.py": "world.py",
+      "ascent/LICENSE": "LICENSE (1)",
+      "ascent/__init__.py": null,
+      "ascent/core28_v1.pico": "core28_v1.pico",
+      "ascent/env.py": "env.py",
+      "ascent/pico.py": "pico.py",
+      "ascent/policy.py": "policy.py",
+      "bridge.py": "bridge.py",
+      "bridge/episodes.csv": "episodes.csv",
+      "bridge/summary.json": "summary.json",
+      "challenge.py": "challenge.py",
+      "evidence/episodes.csv": "episodes (3).csv",
+      "evidence/summary.json": "summary (4).json",
+      "explore.html": "explore.html",
+      "pilot.py": "pilot.py",
+      "portfolio.csv": "portfolio.csv",
+      "reproduce.py": "reproduce.py",
+      "reproduction.log": "reproduction.log",
+      "requirements.txt": "requirements (1).txt",
+      "stress/episodes.csv": "episodes (5).csv",
+      "stress/summary.json": "summary (6).json",
+      "test_research.py": "test_research.py",
+      "twins.py": "twins.py",
+      "twins/episodes.csv": "episodes (7).csv",
+      "twins/summary.json": "summary (8).json"
+    },
+    "checksums": {
+      "README.md": "c54f1112ec29759d2b5c417f47cc8f3500344894f3271f664cc8015bad4a0bad",
+      "SONAPSE-SUPERMIX-PARALLAX.md": "e1688aaa2748149d9b5b5e78283482a79c84cc9d5521f5b3b4c60781f25057cc",
+      "SOURCES.json": "92582438ee6f6c841aab665b80cd02cd36fc51991cd328937b77725b2ae6653c",
+      "apex/LICENSE": "4ed0c45ad96f7c4ac3c75ae9057f34fbfdb9fe6d23929c4a65da03d7172ac8ba",
+      "apex/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "apex/memory.py": "1517c9619561f929d23b3de30bee9a076e3ff137fa779b7f58e3ffe977eef347",
+      "apex/runtime.py": "80cb1e7286011e2851e25f3b9134da83f2856ec3e8148c05453cf1f029c46602",
+      "apex/w4.apex": "73400418a90b136e552723104f1265dd8ade809c475faf9e8b8ffca26e88d224",
+      "apex/world.py": "422020adb94f02af32d3585bbf2b6e66256fe9f2c6eb64bdd10bdfb79210c69b",
+      "ascent/LICENSE": "902f669d9a849fbba13d8e38e6b57320501796294ec983c318d83216b422600e",
+      "ascent/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ascent/core28_v1.pico": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453",
+      "ascent/env.py": "2a34fbe373154d9783747b69d6fbb0c2b6eb7cc1e36783a2282a51d7729b6c2d",
+      "ascent/pico.py": "c29fe78377a5b9352a10ea4484e2228c1b6da4847a672b1794cf1f2fd5619a79",
+      "ascent/policy.py": "af388364a6e106e7af0409371f000b41edccde5992a11c14fd7132665c71bd37",
+      "bridge.py": "fea471ab66f63568cd5107d27905388897417c4ca8bd790a1f5b155d9183efb3",
+      "bridge/episodes.csv": "0e7c210a646234c5715d77aa18e396ca4dfcacf30814c687315102ee306c26e0",
+      "bridge/summary.json": "2ed6c0551fae2a44382b8b5b142e100b11774593b016378a685d7e3dc0e8a2b0",
+      "challenge.py": "aa1c7b18ba915ddf6aee2327a0d99ffe3d04d3cff7b6c757fe291cea77372d37",
+      "evidence/episodes.csv": "94bc6445bb5e6d86a42ed743767790d9d5c6179726d7fbbad820f076e1cc7834",
+      "evidence/summary.json": "653111660d376d7926a8b65fefcae30ed1768e93b71d74abd611eb5fedc26e2a",
+      "explore.html": "363907ae92c41ec12c4cc2251c4558eb807b5b307feaab663000ea772363b009",
+      "pilot.py": "6240dad4d2eb996482b19635566ee486de32fe3489ad71c4d11fc69b66273e57",
+      "portfolio.csv": "610991ea29ed1fe9af15fe0e9c36480d75dcfcfcfbfb278cde1a7da3c3e75a81",
+      "reproduce.py": "04c38475143a1efd010bd3728611568bae71e0ecd060b4f6ace99f8c7167e2a9",
+      "reproduction.log": "b8dc67f7db1d1e3e7913565795f43a6727d5c41ec5439f60122faead71a832c5",
+      "requirements.txt": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7",
+      "stress/episodes.csv": "8d09cf38107217ee80d134b104b4758fe8bded844047f59809b087ec3b82b79e",
+      "stress/summary.json": "1757be59d6191a1ac5e1cda1f355efe89b6ac3537a3360487ae8535de382df86",
+      "test_research.py": "9395dfeb9c307eaaad6af9c85e88ca0097f2b602bb116fb11ce236746c6196b9",
+      "twins.py": "7e227e5e541fc8646f27a92c3357314b56664c10441fcdcf89dabe159ea52d48",
+      "twins/episodes.csv": "34cffaf91a63d0a593feadac17b401f2497d1be7443a6aed0b5ede90e55f0c01",
+      "twins/summary.json": "3536edda65499b99621b0fa826019de6babd9dbc40ae3317c51843aa8826f632"
+    },
+    "directory": "../PARALLAX",
+    "git_blobs": 10,
+    "listed": 33,
+    "manifest": "af1b37f317984d6c78f3da6c134574475c964047696dcfb1665e43e57e321531",
+    "models": {
+      "apex/w4.apex": {
+        "bytes": 5008,
+        "sha256": "73400418a90b136e552723104f1265dd8ade809c475faf9e8b8ffca26e88d224"
+      },
+      "ascent/core28_v1.pico": {
+        "bytes": 4888,
+        "sha256": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453"
+      }
+    },
+    "upstream": [
+      {
+        "path": "LICENSE",
+        "ref": "9c710e9fd63c5dfece9331b2651b203eb7893839",
+        "repo": "SONAPSE-SUPERMIX-APEX",
+        "sha": "e9a59ed6c929f087ebcf6b48f6c4dafb86983490",
+        "sha256": "4ed0c45ad96f7c4ac3c75ae9057f34fbfdb9fe6d23929c4a65da03d7172ac8ba",
+        "src": "apex/LICENSE",
+        "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-APEX/blob/9c710e9fd63c5dfece9331b2651b203eb7893839/LICENSE"
+      },
+      {
+        "path": "apex/memory.py",
+        "ref": "9c710e9fd63c5dfece9331b2651b203eb7893839",
+        "repo": "SONAPSE-SUPERMIX-APEX",
+        "sha": "e853bbd72d222b9bf32727f16db6844f249a74e7",
+        "sha256": "1517c9619561f929d23b3de30bee9a076e3ff137fa779b7f58e3ffe977eef347",
+        "src": "apex/memory.py",
+        "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-APEX/blob/9c710e9fd63c5dfece9331b2651b203eb7893839/apex/memory.py"
+      },
+      {
+        "path": "apex/runtime.py",
+        "ref": "9c710e9fd63c5dfece9331b2651b203eb7893839",
+        "repo": "SONAPSE-SUPERMIX-APEX",
+        "sha": "e0ed0bb598cfebf939a0dabd9b9d314d3847abff",
+        "sha256": "80cb1e7286011e2851e25f3b9134da83f2856ec3e8148c05453cf1f029c46602",
+        "src": "apex/runtime.py",
+        "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-APEX/blob/9c710e9fd63c5dfece9331b2651b203eb7893839/apex/runtime.py"
+      },
+      {
+        "path": "models/gru-11/w4.apex",
+        "ref": "9c710e9fd63c5dfece9331b2651b203eb7893839",
+        "repo": "SONAPSE-SUPERMIX-APEX",
+        "sha": "35eebe406d30ad5d2fcd07cf9e85efdaf29bbfc1",
+        "sha256": "73400418a90b136e552723104f1265dd8ade809c475faf9e8b8ffca26e88d224",
+        "src": "apex/w4.apex",
+        "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-APEX/blob/9c710e9fd63c5dfece9331b2651b203eb7893839/models/gru-11/w4.apex"
+      },
+      {
+        "path": "apex/world.py",
+        "ref": "9c710e9fd63c5dfece9331b2651b203eb7893839",
+        "repo": "SONAPSE-SUPERMIX-APEX",
+        "sha": "12516501e0e04830feef7b14af20afa245426f91",
+        "sha256": "422020adb94f02af32d3585bbf2b6e66256fe9f2c6eb64bdd10bdfb79210c69b",
+        "src": "apex/world.py",
+        "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-APEX/blob/9c710e9fd63c5dfece9331b2651b203eb7893839/apex/world.py"
+      },
+      {
+        "path": "models/students/core28_v1.pico",
+        "ref": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+        "repo": "SONAPSE-PICO-ASCENT",
+        "sha": "0b0c05183f4b898ae35896927f1bd0f8dbf051de",
+        "sha256": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453",
+        "src": "ascent/core28_v1.pico",
+        "url": "https://github.com/kai9987kai/SONAPSE-PICO-ASCENT/blob/81e0e51669c0667c80bf7016ff7dccf004269fb9/models/students/core28_v1.pico"
+      },
+      {
+        "path": "src/ascent/env.py",
+        "ref": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+        "repo": "SONAPSE-PICO-ASCENT",
+        "sha": "e981679947bfe19bde3a8213837121136e743ae8",
+        "sha256": "2a34fbe373154d9783747b69d6fbb0c2b6eb7cc1e36783a2282a51d7729b6c2d",
+        "src": "ascent/env.py",
+        "url": "https://github.com/kai9987kai/SONAPSE-PICO-ASCENT/blob/81e0e51669c0667c80bf7016ff7dccf004269fb9/src/ascent/env.py"
+      },
+      {
+        "path": "LICENSE",
+        "ref": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+        "repo": "SONAPSE-PICO-ASCENT",
+        "sha": "45cc0fd239f84c34324b69e94a9fcab9f7c7cf0a",
+        "sha256": "902f669d9a849fbba13d8e38e6b57320501796294ec983c318d83216b422600e",
+        "src": "ascent/LICENSE",
+        "url": "https://github.com/kai9987kai/SONAPSE-PICO-ASCENT/blob/81e0e51669c0667c80bf7016ff7dccf004269fb9/LICENSE"
+      },
+      {
+        "path": "src/ascent/pico.py",
+        "ref": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+        "repo": "SONAPSE-PICO-ASCENT",
+        "sha": "161fae1c12d01cff35cd24996df7c5043957fa8a",
+        "sha256": "c29fe78377a5b9352a10ea4484e2228c1b6da4847a672b1794cf1f2fd5619a79",
+        "src": "ascent/pico.py",
+        "url": "https://github.com/kai9987kai/SONAPSE-PICO-ASCENT/blob/81e0e51669c0667c80bf7016ff7dccf004269fb9/src/ascent/pico.py"
+      },
+      {
+        "path": "src/ascent/policy.py",
+        "ref": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+        "repo": "SONAPSE-PICO-ASCENT",
+        "sha": "67c879fb9e5e75ff310b95b4d2562c1592540b30",
+        "sha256": "af388364a6e106e7af0409371f000b41edccde5992a11c14fd7132665c71bd37",
+        "src": "ascent/policy.py",
+        "url": "https://github.com/kai9987kai/SONAPSE-PICO-ASCENT/blob/81e0e51669c0667c80bf7016ff7dccf004269fb9/src/ascent/policy.py"
+      }
+    ]
+  },
+  "freeze": {
+    "archive_sha256": "e4a66395d98a0a516b4dca3e9b42b989ae1c5df0a481e43456c85b964aa8c397",
+    "body": "348c46129174a52f266da918e1d50db5d66addf21f2063caf95492d46d8699a1",
+    "candidate": "benefit",
+    "comparator": "mapper",
+    "files": {
+      "configs/confirm.json": "0715f4ebb1661d8678765b85c8d0e61ff1dad1975ccb029bf4f8e69d05b77eef",
+      "configs/development.json": "dedce2e8f27b742f352c54284e0b60fbef8e919c29bfbb5851f4012c6bc65da5",
+      "configs/mechanism.json": "43efcc1118ded1205b634f67a92062af4ecde498b11efad760631f955cb771d7",
+      "models/linear.px": "9599887646991a3dc730091aca568898865a638a200ae16bb5e247290d909b2a",
+      "models/mlp.px": "9764a15080c4089b104b0eb26d3819f02a29916254299156bef7c64444b350c5",
+      "models/prior.px": "b544ebd547dd72b4601cb713b51fdf7f03a586aa79449a9cfc601deb0209185b",
+      "models/shuffled.px": "68894391e27319ce02a177b8c7005ddca8a460b72c664a05a2db8c2a056f3b07",
+      "models/tree.px": "e3b59f3e808a7e4bd353f2526d915db190056163cfbc5471e64c0a63fdf74995",
+      "parallax/__init__.py": "dda3508405d302afac6e9c12d6e4dc7b28951cd8670d4a0822d289815ecd5553",
+      "parallax/adapters.py": "d53ab5e711e68067a1cddb20cc227815a6add3b5a478f211f8ec3b4ab1acfc48",
+      "parallax/audit.py": "390c246ae0cd60c6d0534c5548ed9cedc67943a84edf7a94547c26198e838ec5",
+      "parallax/campaign.py": "8b10e309e8184a87c736ee5ba2c05a0c0e7224e1619d6b3b2a6d5d50f36b5d7d",
+      "parallax/controls.py": "982054815bc2752d1b12c302b9af1ccbe9d250b54ac8599ed22c86e7783b4545",
+      "parallax/development.py": "349d051f648ddee511d0d64a7d72cffe497ce2be5cabc615360255a54933f47d",
+      "parallax/evidence.py": "c108cb9d742fb4b9ff59f9c7b402864da9fadc45c65b68f254c990fadd723893",
+      "parallax/io.py": "b9f31885d83ca3a461d3230262c4b1c26e0cd4271563df1f4c922a48bad6bb43",
+      "parallax/jobs.py": "27f6f9e0e1e0feba6a45afb249fbccce73f4623524cdc20e882599635d77b6fe",
+      "parallax/learning.py": "232be88f3a0f4e9867d8575528f249b30d194b9f2804e03496993ba28ca8f2a2",
+      "parallax/memory.py": "2431e789f85924d956def69c7de25b532638df6b49e86e3cc4d9db5d5703af63",
+      "parallax/packet.py": "62bf4e8cd8abc1c642d0e0d87cdee840effb2f95575f9d23e688088afe097944",
+      "parallax/paired.py": "fb77aaf056da3937c154ab2b1a88696350285f9a1a36647274e9a54724311026",
+      "parallax/partition.py": "db89ca2a3da12621f3c0a5586007bfcf4d5ac99221f0600aa6f900053cab7dfc",
+      "parallax/power.py": "07b4e4bb3f95fe36d46ffdfca9d332f2e033b827587ed4d37b054629d8f1edb1",
+      "parallax/protocol.py": "d461ede586d6605640d91cf104441207c2dfa79888932ea7b6fe41572a7fe446",
+      "parallax/reference.py": "7e696e61a5b90edbb015973721b72d8c4e53f986e27f3fe118aac5098df00f9f",
+      "parallax/runner.py": "5758b09953370d0a9810efaacb87a454b010d32fd6dd04099009b57b7e963445",
+      "parallax/scoring.py": "96e513421b35a07f19feaa8984260cd459d6f2555e78a83a0c595c40a7fe8dd6",
+      "parallax/selector.py": "c83b40848976531a9d3fd160e988d2bf645821878fe1397d355aede18490fdfa",
+      "parallax/statistics.py": "db018c7bf3ef5f1cb22f2d95a0ac6b76546e20be689a7b63d9c25b8dd35f20d7",
+      "parallax/suite.py": "99397a5f228b2dd21ce0e38b14668169022aed69839f370eedd2f9e0a05d91cd",
+      "parallax/training.py": "ebb242ecbcd1980e5c2704b194712d771a84770996ed04f7356aa036cf21c61b",
+      "parallax/trial.py": "ea04c8c5a622e42c9cef2aa84375d9fa630c62340f7f0e029d1582cd20fe0553",
+      "parallax/worlds.py": "ec2818a1eb1ad4a0f5e49ee5102e92dba4dc7245c56b2a6ede2b4be2f45e28a1",
+      "requirements.txt": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7",
+      "upstream/Pico2-Prometheus/subset.json": "ce6914bb23644e2ef49f968be078b8d18d2fc84f0745ec561e2909e717940ba2",
+      "upstream/SONAPSE-AXIOM/subset.json": "1f2156f8aca43eeba39c5b76fcdd2556e6b88dd3d33dc6768a178c04a3d2b66a",
+      "upstream/SONAPSE-PICO-ASCENT/subset.json": "e7bef1bf453ed5754414787261f8d8dcc8af7e4df93d45a31ab7c12c26026ac6",
+      "upstream/SONAPSE-SUPERMIX-AION/subset.json": "e931d8993b4ce8fffb2be8f5c33cd048783db6d912e379dfd7462ee6a69f18fb",
+      "upstream/SONAPSE-SUPERMIX-APEX/subset.json": "7de24c84c700870e63ccab20156c3ec15de18b270fcde60e33792c801a5dc3de"
+    },
+    "inputs": {
+      "reports/before-training.json": "e71c8fc38267c85075cd34a340897f4209eaa48209974dc8289bb02ff13610db",
+      "reports/power.json": "e73ea21e20799e1e0a35c7cd5ca9e2e5031f35f56fa92290e55300826b252e75",
+      "reports/selection-design.json": "6b9e0aee79a4161f6162de6cf89107677d93a200444e966fb997ecbe55c7cd8c",
+      "reports/training.json": "fe64b78335aecd55187ca6a6917a138cc6ca01c26647c3514c37c93d7f33a57c",
+      "runs/development/choices/complete.json": "fdfe616329d6c7ecc0ca6a3ad4a7f60915f12b5a8a47701ada1d0253eeed6ad0",
+      "runs/development/donors.json": "68c90adced9aae79d1f64edd5684529a381b15ccb16355828fc9d64ce82d2ab9",
+      "runs/development/external/complete.json": "32e6b2175aaec0a0df2f808e1eb91bbf918d30e41fb09752dd0f81294125c5a5",
+      "runs/development/factorial/complete.json": "cf24ec8dee402166f0b2ca88d70ec477092e1ebcefaf8186bce6664edd988140",
+      "runs/development/groups.json": "a25f61416958438be77d6b2f56a44a49844dbd4cf28221a44969bfe89f212f24",
+      "runs/development/history/complete.json": "15b30c342267c1df3da23407375901d9a32b4c9559c42ec7f5c5a902b7c6234b",
+      "runs/development/learned/complete.json": "62e33afcea12418785d6b7913ef613e4465d7dc0145a2eb67f5ebfbdaaa2903e",
+      "runs/development/local/complete.json": "944f7460914b46d5bcb00bfddcc1e522bd5be3ea9a8cf71eb286f56374a0d4bf",
+      "runs/development/rules/complete.json": "37f8eb1cf5e64ce43e3d293a96698706fef80b12eaf1424f76038ce20317b8af",
+      "runs/development/sender/complete.json": "d2533ae3e2b6b6363d02dd9ddccbeb047ce7dc7e55adb38a9331577dbefbd128",
+      "runs/fixtures.json": "d1276e8f8df8bec89f8735c964e80aebf5869d6a176ad8b2bef3b2c6fa423e84",
+      "runs/profile/groups.json": "5db760ff6bf40bcaf7eeb68f2a7e3fd33125ec7e6f003235edd9d4c8cce70ea7",
+      "runs/smoke/groups.json": "bba18863541c4c60a82d11f04335d2f073a1d6c9691ebe58c17f3f9c1bcbe4a7"
+    },
+    "local": "mapper",
+    "protocol": {
+      "bytes": 35576,
+      "sha256": "f6b62116b87f86b6214ce4c3a52df3faa889568f94708fce47f3bf81f6ad5e86"
+    },
+    "seed_commitment": "a12e95968117ce846e7379fe9e8f51585e23f7231a94fea31dde2928dafbaf45",
+    "selection_design": {
+      "bytes": 2550,
+      "sha256": "6b9e0aee79a4161f6162de6cf89107677d93a200444e966fb997ecbe55c7cd8c"
+    },
+    "source_map": "a0beaac7540ac133bfc895b9aae20cbd83e653de13c95b333e257b50a08dff02",
+    "timestamp": "2026-12-21T13:03:29+00:00"
+  },
+  "local_files": {
+    "configs/confirm.json": {
+      "bytes": 2979,
+      "sha256": "0715f4ebb1661d8678765b85c8d0e61ff1dad1975ccb029bf4f8e69d05b77eef"
+    },
+    "configs/development.json": {
+      "bytes": 2174,
+      "sha256": "dedce2e8f27b742f352c54284e0b60fbef8e919c29bfbb5851f4012c6bc65da5"
+    },
+    "configs/mechanism.json": {
+      "bytes": 1058,
+      "sha256": "43efcc1118ded1205b634f67a92062af4ecde498b11efad760631f955cb771d7"
+    },
+    "export/c99/LICENSE-apex": {
+      "bytes": 1091,
+      "sha256": "4ed0c45ad96f7c4ac3c75ae9057f34fbfdb9fe6d23929c4a65da03d7172ac8ba"
+    },
+    "export/c99/LICENSE-ascent": {
+      "bytes": 1396,
+      "sha256": "902f669d9a849fbba13d8e38e6b57320501796294ec983c318d83216b422600e"
+    },
+    "export/c99/bench.c": {
+      "bytes": 1686,
+      "sha256": "a6d5aa53765b4b902ba87120a9a8d401d6a17a37110fc4c8977abf7fb0b7cc10"
+    },
+    "export/c99/core28_v1.pico": {
+      "bytes": 4888,
+      "sha256": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453"
+    },
+    "export/c99/manifest.json": {
+      "bytes": 603,
+      "sha256": "4e79dee089bafa8fb05a0094a8fbac45d21bde9a08e9a7776aa0626004b01934"
+    },
+    "export/c99/parallax.c": {
+      "bytes": 14492,
+      "sha256": "a54dfaaf34c97d8acc5c63bf437e40103963b2f7c2b7ec5e257f49a00cab8893"
+    },
+    "export/c99/parallax.h": {
+      "bytes": 2065,
+      "sha256": "d4060e40b18450eac93d0086a82f198c9043b0e30527e401300fa490a46a81d8"
+    },
+    "export/c99/tolerances.json": {
+      "bytes": 735,
+      "sha256": "57910c5c1ede1f40d1fa52fc7b9b59c9528bb5b359404299b5e9190207d327ab"
+    },
+    "export/c99/verify/README.md": {
+      "bytes": 3153,
+      "sha256": "87cb7346b43db1f1a89f529d843d3841726052c205af0919b29aa6dcb1628efc"
+    },
+    "export/c99/verify/replay.c": {
+      "bytes": 4636,
+      "sha256": "b43cc6ae68a8dfa0bba5e4e1b8b73172df22253970e03568601d7724dd88f668"
+    },
+    "export/c99/verify/replay.pxv": {
+      "bytes": 91285,
+      "sha256": "d7ce72dccde5547394c545f0fb8ea2bb4dc7e1118d1fbde6720fb1ea692d1d08"
+    },
+    "export/c99/verify/vectors.json": {
+      "bytes": 10549,
+      "sha256": "c895e7c2d6ffec293e3b1a95bed2696ff499835d90a8d974efdad79520196dd6"
+    },
+    "models/linear.px": {
+      "bytes": 48,
+      "sha256": "9599887646991a3dc730091aca568898865a638a200ae16bb5e247290d909b2a"
+    },
+    "models/mlp.px": {
+      "bytes": 671,
+      "sha256": "9764a15080c4089b104b0eb26d3819f02a29916254299156bef7c64444b350c5"
+    },
+    "models/prior.px": {
+      "bytes": 6,
+      "sha256": "b544ebd547dd72b4601cb713b51fdf7f03a586aa79449a9cfc601deb0209185b"
+    },
+    "models/shuffled.px": {
+      "bytes": 48,
+      "sha256": "68894391e27319ce02a177b8c7005ddca8a460b72c664a05a2db8c2a056f3b07"
+    },
+    "models/tree.px": {
+      "bytes": 116,
+      "sha256": "e3b59f3e808a7e4bd353f2526d915db190056163cfbc5471e64c0a63fdf74995"
+    },
+    "native/README.md": {
+      "bytes": 12642,
+      "sha256": "39f051139eab9818a7d27a850d980cdb181ff593118494d5821591e8142631cc"
+    },
+    "native/bench.c": {
+      "bytes": 1686,
+      "sha256": "a6d5aa53765b4b902ba87120a9a8d401d6a17a37110fc4c8977abf7fb0b7cc10"
+    },
+    "native/parallax.c": {
+      "bytes": 14492,
+      "sha256": "a54dfaaf34c97d8acc5c63bf437e40103963b2f7c2b7ec5e257f49a00cab8893"
+    },
+    "native/parallax.h": {
+      "bytes": 2065,
+      "sha256": "d4060e40b18450eac93d0086a82f198c9043b0e30527e401300fa490a46a81d8"
+    },
+    "native/tolerances.json": {
+      "bytes": 735,
+      "sha256": "57910c5c1ede1f40d1fa52fc7b9b59c9528bb5b359404299b5e9190207d327ab"
+    },
+    "native/windows_probe.c": {
+      "bytes": 4174,
+      "sha256": "66055b78b5450a25b57ed4afbe277c8944683967b4bf934b9588aa1f9e08aeb7"
+    },
+    "parallax/__init__.py": {
+      "bytes": 284,
+      "sha256": "dda3508405d302afac6e9c12d6e4dc7b28951cd8670d4a0822d289815ecd5553"
+    },
+    "parallax/__main__.py": {
+      "bytes": 5056,
+      "sha256": "c1a63f4f7112de223c05f3a73e8722914bf2ecc294313c296f0b5cd806a8c483"
+    },
+    "parallax/adapters.py": {
+      "bytes": 4534,
+      "sha256": "d53ab5e711e68067a1cddb20cc227815a6add3b5a478f211f8ec3b4ab1acfc48"
+    },
+    "parallax/arm64_build.py": {
+      "bytes": 5802,
+      "sha256": "fd77bd1f66bb691a8048a3a442cf6ff5bf539ab1f1fa8801fe04f64da622bba1"
+    },
+    "parallax/audit.py": {
+      "bytes": 12369,
+      "sha256": "390c246ae0cd60c6d0534c5548ed9cedc67943a84edf7a94547c26198e838ec5"
+    },
+    "parallax/campaign.py": {
+      "bytes": 3217,
+      "sha256": "8b10e309e8184a87c736ee5ba2c05a0c0e7224e1619d6b3b2a6d5d50f36b5d7d"
+    },
+    "parallax/controls.py": {
+      "bytes": 7371,
+      "sha256": "982054815bc2752d1b12c302b9af1ccbe9d250b54ac8599ed22c86e7783b4545"
+    },
+    "parallax/cost.py": {
+      "bytes": 1639,
+      "sha256": "8f549c955517191c690d404bf9d2b71e7cea8cf04a9f8327ca8f829cd3ff7bb5"
+    },
+    "parallax/coverage.py": {
+      "bytes": 3109,
+      "sha256": "09b235e55adf974c6a83876406f45c368e880c0a29ce730cc65e9de584152f96"
+    },
+    "parallax/development.py": {
+      "bytes": 4920,
+      "sha256": "349d051f648ddee511d0d64a7d72cffe497ce2be5cabc615360255a54933f47d"
+    },
+    "parallax/device_timing.py": {
+      "bytes": 4300,
+      "sha256": "b398ffd31dc4c350405f74a253d19091345fb90e9fd12ed03de5f2fde4eae091"
+    },
+    "parallax/diagnostics.py": {
+      "bytes": 10131,
+      "sha256": "5281fad3372810a37558c64f73df5cc1f38b1671b74d7277dc37ffbc452dfc88"
+    },
+    "parallax/erasure.py": {
+      "bytes": 7833,
+      "sha256": "4df45131304d53670588db79f0f8726792d5a3413f7bcddd33d6a6eca07223ec"
+    },
+    "parallax/evidence.py": {
+      "bytes": 6180,
+      "sha256": "c108cb9d742fb4b9ff59f9c7b402864da9fadc45c65b68f254c990fadd723893"
+    },
+    "parallax/exchange.py": {
+      "bytes": 15734,
+      "sha256": "702b94d86c0755eeea2b26f81ba585360f649374bc673a6f1a2dc259a45dba42"
+    },
+    "parallax/exchange_policy.py": {
+      "bytes": 4952,
+      "sha256": "9edafc5ed900b24f2b6a346ed97b4c9bdc7d85c6711f3894fde9a35c85aad8d2"
+    },
+    "parallax/exporter.py": {
+      "bytes": 6578,
+      "sha256": "f4feb7debfcc75a80ea7879e1aa3e8ca37daf23d31268b66c4f181fa33c0acb7"
+    },
+    "parallax/followup.py": {
+      "bytes": 3768,
+      "sha256": "60f63fa58d8223995f70963ddd9abbb364baf47c2a50bd78948aef526dd8376d"
+    },
+    "parallax/io.py": {
+      "bytes": 4850,
+      "sha256": "b9f31885d83ca3a461d3230262c4b1c26e0cd4271563df1f4c922a48bad6bb43"
+    },
+    "parallax/jobs.py": {
+      "bytes": 7463,
+      "sha256": "27f6f9e0e1e0feba6a45afb249fbccce73f4623524cdc20e882599635d77b6fe"
+    },
+    "parallax/learning.py": {
+      "bytes": 5914,
+      "sha256": "232be88f3a0f4e9867d8575528f249b30d194b9f2804e03496993ba28ca8f2a2"
+    },
+    "parallax/legacy.py": {
+      "bytes": 7350,
+      "sha256": "41bf1892f8f72b8884abec386bed1a7bc2052de65e3575f4088b493d2454d34a"
+    },
+    "parallax/lineage.py": {
+      "bytes": 7698,
+      "sha256": "e22a56f515f1943721ac74324a2a4541a953bf24dd27012dd687ff2e0da3495a"
+    },
+    "parallax/memory.py": {
+      "bytes": 6618,
+      "sha256": "2431e789f85924d956def69c7de25b532638df6b49e86e3cc4d9db5d5703af63"
+    },
+    "parallax/messages.py": {
+      "bytes": 5135,
+      "sha256": "fc79c3c9721aded92d0b194532ccb6666f61036942569033db8ad42a16ab700e"
+    },
+    "parallax/native_build.py": {
+      "bytes": 4846,
+      "sha256": "a34b6a0adbba17bd46943435a1586748cadec015ab1d622cc6d65f5017616497"
+    },
+    "parallax/native_check.py": {
+      "bytes": 11679,
+      "sha256": "a575e5f25c40c2808f6a8d913594223db7601dedd1fffe3886d7cf82473d6b54"
+    },
+    "parallax/native_sweep.py": {
+      "bytes": 10065,
+      "sha256": "4e4379310198c775ae72192c2c598ae9d213c37fc1b8287ad2fa58e76485e579"
+    },
+    "parallax/packet.py": {
+      "bytes": 1918,
+      "sha256": "62bf4e8cd8abc1c642d0e0d87cdee840effb2f95575f9d23e688088afe097944"
+    },
+    "parallax/paired.py": {
+      "bytes": 4674,
+      "sha256": "fb77aaf056da3937c154ab2b1a88696350285f9a1a36647274e9a54724311026"
+    },
+    "parallax/partition.py": {
+      "bytes": 8113,
+      "sha256": "db89ca2a3da12621f3c0a5586007bfcf4d5ac99221f0600aa6f900053cab7dfc"
+    },
+    "parallax/power.py": {
+      "bytes": 5690,
+      "sha256": "07b4e4bb3f95fe36d46ffdfca9d332f2e033b827587ed4d37b054629d8f1edb1"
+    },
+    "parallax/protocol.py": {
+      "bytes": 10715,
+      "sha256": "d461ede586d6605640d91cf104441207c2dfa79888932ea7b6fe41572a7fe446"
+    },
+    "parallax/reference.py": {
+      "bytes": 2270,
+      "sha256": "7e696e61a5b90edbb015973721b72d8c4e53f986e27f3fe118aac5098df00f9f"
+    },
+    "parallax/reproduce.py": {
+      "bytes": 2161,
+      "sha256": "7b34e36ad75deaae5a164562d13b20f42768fe89ddb18d9fe48165d8a2fa6406"
+    },
+    "parallax/reverse.py": {
+      "bytes": 10691,
+      "sha256": "b653203a9f83f16c6ba1e413fdd3883907b066a2358dacb3691d0f993face66c"
+    },
+    "parallax/reverse_policy.py": {
+      "bytes": 5494,
+      "sha256": "7da94d07a59ef4b8eeb6cdb94241cf04e8b46bc0f09e32cb3efa2a247e81f1cc"
+    },
+    "parallax/runner.py": {
+      "bytes": 8498,
+      "sha256": "5758b09953370d0a9810efaacb87a454b010d32fd6dd04099009b57b7e963445"
+    },
+    "parallax/scoring.py": {
+      "bytes": 6111,
+      "sha256": "96e513421b35a07f19feaa8984260cd459d6f2555e78a83a0c595c40a7fe8dd6"
+    },
+    "parallax/selector.py": {
+      "bytes": 3404,
+      "sha256": "c83b40848976531a9d3fd160e988d2bf645821878fe1397d355aede18490fdfa"
+    },
+    "parallax/statistics.py": {
+      "bytes": 9531,
+      "sha256": "db018c7bf3ef5f1cb22f2d95a0ac6b76546e20be689a7b63d9c25b8dd35f20d7"
+    },
+    "parallax/studio.py": {
+      "bytes": 3368,
+      "sha256": "e7717b9cf34d947271b4b915c623249698b41965e2f8a30f4be753470e7a6a81"
+    },
+    "parallax/suite.py": {
+      "bytes": 5689,
+      "sha256": "99397a5f228b2dd21ce0e38b14668169022aed69839f370eedd2f9e0a05d91cd"
+    },
+    "parallax/traces.py": {
+      "bytes": 10711,
+      "sha256": "84bbd0d05b355e6d087a4b441f4e9ca2181ecb7d9acb16b712dfc8e1bd0d1513"
+    },
+    "parallax/training.py": {
+      "bytes": 7987,
+      "sha256": "ebb242ecbcd1980e5c2704b194712d771a84770996ed04f7356aa036cf21c61b"
+    },
+    "parallax/trial.py": {
+      "bytes": 3886,
+      "sha256": "ea04c8c5a622e42c9cef2aa84375d9fa630c62340f7f0e029d1582cd20fe0553"
+    },
+    "parallax/worlds.py": {
+      "bytes": 5193,
+      "sha256": "ec2818a1eb1ad4a0f5e49ee5102e92dba4dc7245c56b2a6ede2b4be2f45e28a1"
+    },
+    "requirements.txt": {
+      "bytes": 13,
+      "sha256": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7"
+    },
+    "studio/studio.css": {
+      "bytes": 16742,
+      "sha256": "f71cb3f8e4734278543c0959e70e07bddbbf23176dbc41d55ab4018d3f40a9d3"
+    },
+    "studio/studio.js": {
+      "bytes": 23345,
+      "sha256": "a125a721a05be12e7c8a6d756b6c66502ba7e29736b786bd8b3c62ac2da4e026"
+    },
+    "studio/template.html": {
+      "bytes": 10200,
+      "sha256": "79272e374969fb0e9955bb79e49012ae5d5ddf1bb8c3c5bf4102ff8df658a4f9"
+    },
+    "supplement/erasure-plan.json": {
+      "bytes": 1586,
+      "sha256": "e3d285ba9de460bb6baf8a0990b7e496fd6ab16ffa66f4475d5d5dd6a0135d14"
+    },
+    "supplement/exchange-plan.json": {
+      "bytes": 2550,
+      "sha256": "c6b39d26df4380939a5e60a7fc3d32e6d268817931e4d26aa0ba63b04d61af2d"
+    },
+    "supplement/message-plan.json": {
+      "bytes": 1556,
+      "sha256": "b177ae217f761981b082210473493a29a4e8fac1a95ed3331fc7a44b3d5397ad"
+    },
+    "supplement/reverse-plan.json": {
+      "bytes": 1078,
+      "sha256": "ed38eb80126f40664c45771765485b9563bc18d0e878f3f56157572cb55a2f9a"
+    },
+    "tests/test_controller.py": {
+      "bytes": 8221,
+      "sha256": "74c4221b1ae4a94d9b251a22897198a9d85475e87657a019e42ede47ae462811"
+    },
+    "tests/test_counterfactual.py": {
+      "bytes": 4641,
+      "sha256": "0c23afc921460be5146eaed3601913b6bfa7eda22d561a861dce283ebc6b64c0"
+    },
+    "tests/test_extensions.py": {
+      "bytes": 7037,
+      "sha256": "37c021289f79534d1dca1fb438bcd44f3c9ec6074c19bf91d7cad310c13d3b0b"
+    },
+    "tests/test_geometry.py": {
+      "bytes": 4883,
+      "sha256": "2f6c983e7d7fe516d1ccefca09b5c14bc77624296bb372974563ae269a9242bd"
+    },
+    "tests/test_independent.py": {
+      "bytes": 4918,
+      "sha256": "5a803a2904b5a076ffb8c9fd5e249a44d0a826b656512ef51133ede56754525a"
+    },
+    "tests/test_inference.py": {
+      "bytes": 5093,
+      "sha256": "b0d9764f17a9c54c452efe5fb272e51091b135af4134610daeeae28b2b4e9785"
+    },
+    "tests/test_jobs.py": {
+      "bytes": 4139,
+      "sha256": "80c0688c7016c48616a6c47d8a1a208be65f677f053f38d1b5990a1bd8ee8892"
+    },
+    "tests/test_protocol.py": {
+      "bytes": 2318,
+      "sha256": "9946fc90d2ac3882df51c7e05dadf9cf9d5799928e04c25293cd7d19b307b49a"
+    },
+    "tests/test_publication.py": {
+      "bytes": 3123,
+      "sha256": "75167ce54b93b42e0de312d0c32ea745385a8388f0021862c9ca10a17674123d"
+    },
+    "tests/test_recount.py": {
+      "bytes": 4056,
+      "sha256": "7cfa4673db680f89208e8fea65d613516d8b3ce321dd038b85dc0771222f530a"
+    },
+    "tests/test_verification.py": {
+      "bytes": 5534,
+      "sha256": "bdaaeeaceff0282c7cf3d627b25e8f75acfecf079746c5bcd15c8e3e180bef75"
+    },
+    "tools/__init__.py": {
+      "bytes": 79,
+      "sha256": "d61e868a1fab3b059643390308af42a1a3dd001de9d11b379ebdc3e3fb12ddba"
+    },
+    "tools/assemble.py": {
+      "bytes": 2642,
+      "sha256": "23516b409a2019e246da9168f426573bd115f720922d9a98f8ce64bf7555345e"
+    },
+    "tools/axiom_subset.py": {
+      "bytes": 2861,
+      "sha256": "409f85d12abf39ee1158a9b791b6b52787671123150a660c27a893fd8e18ebee"
+    },
+    "tools/browser-requirements.txt": {
+      "bytes": 19,
+      "sha256": "f80e8471ad2dcf39cddc4fba6af2606e2547e355d9a4c8bbc3428586ef018ea0"
+    },
+    "tools/check_tables.py": {
+      "bytes": 10777,
+      "sha256": "6fd05543b3c748b8abd54aab7ee7c3482b3b0bd287159140c11de09118093639"
+    },
+    "tools/cleanroom.py": {
+      "bytes": 7968,
+      "sha256": "30e649bbf361cbc34f23f28231be049edff30b81b303c3d50c790e80656221d1"
+    },
+    "tools/comparisons.py": {
+      "bytes": 7805,
+      "sha256": "fbeec3f798bf7054c1614686666b4c2aa5171f5ac9a14c99d097dabf0921ddac"
+    },
+    "tools/decision_paths.py": {
+      "bytes": 7781,
+      "sha256": "77bca37f8fec01a0e0e4bbd6a871cc4ae66f02bd543d7be0cad8716992e6359e"
+    },
+    "tools/final_check.py": {
+      "bytes": 8902,
+      "sha256": "bc44575a7319264e91138959888de83582bb5413a3966446cba396c82311269c"
+    },
+    "tools/framecheck.py": {
+      "bytes": 10917,
+      "sha256": "8fe083815f913ac8b3c83bc571170a9b5131fd7babf4b007447e302d3e25a135"
+    },
+    "tools/independent_score.py": {
+      "bytes": 11785,
+      "sha256": "2826b189f8ddbff601b54ef0935f64ddf9f2f6a98e5eaa2bb4c3dda285e39c6b"
+    },
+    "tools/portable.py": {
+      "bytes": 11010,
+      "sha256": "c11184f66948f3656079443788a23118dbf9ad4e517e80f6c12ef0d3dc40d4e2"
+    },
+    "tools/post_timing.py": {
+      "bytes": 4894,
+      "sha256": "1bfcae2658b8bc63e82fb815ca0365ac7a5759182c59145f76910a531db72a89"
+    },
+    "tools/provenance.py": {
+      "bytes": 4350,
+      "sha256": "b1ccc5ea985873f56a6c6cd990bdc6bf5935aeafba7de09d977486fa32a8311e"
+    },
+    "tools/rebuild.py": {
+      "bytes": 8141,
+      "sha256": "933710282de361536b5cee769d163e163a538ff52e907a9520a973b58fbb7dce"
+    },
+    "tools/receipts.py": {
+      "bytes": 15172,
+      "sha256": "7b05e64dda8123da9915ca0636060dff74f7033dad71e6993b065f47a5e9bf30"
+    },
+    "tools/recheck.py": {
+      "bytes": 17962,
+      "sha256": "66f8012af4dc72e0a1030075353142f001b7ec2c8b1bc29cef297068dcbc1e01"
+    },
+    "tools/release.py": {
+      "bytes": 9174,
+      "sha256": "0de25a27b8f11f5bc995751ae1b05df8a1b3744aafd52c16ea5e0e5ecad3368c"
+    },
+    "tools/secondary_score.py": {
+      "bytes": 25288,
+      "sha256": "32d5df0605fbab2b3e9dde07f09c4495a35a5c21573d5613d5fc077ba9d1ca49"
+    },
+    "tools/test_browser.py": {
+      "bytes": 13757,
+      "sha256": "78014904238ae8908cc51ff5388f9c18d7c3a0c3fbeca433503de24b05308dae"
+    },
+    "tools/test_native.py": {
+      "bytes": 8087,
+      "sha256": "4544c2db65bc18e22fa940d9f32240d0ae688a7a64c4f39d70c1ca007cf6cef3"
+    },
+    "tools/verify_replays.py": {
+      "bytes": 8863,
+      "sha256": "8a82b3b88a408e9f689305257ff1c392cb088ad24e7b550ade24c468212e3ee2"
+    },
+    "tools/verify_timing.py": {
+      "bytes": 7410,
+      "sha256": "4f18b8fe7796fecff99a44b1b5e92f022914e2cf2ac34ac4684911bbf1edf1f7"
+    },
+    "upstream/SONAPSE-SUPERMIX-PARALLAX-CODEX-PROMPT.md": {
+      "bytes": 41836,
+      "sha256": "4b4fb6b32631fd75fbe44e27a3aa8c7cbb204cca4bd6e7cb20a3a6b78e0c752c"
+    },
+    "upstream/START-HERE.md": {
+      "bytes": 1109,
+      "sha256": "f5dd7f20914c8f4892bb3b4f01e60df19f137fe019f1d39a16c581c7c7d1089f"
+    }
+  },
+  "schema": "parallax/source-v1",
+  "scope": "Baseline fixture, vendored source and data, frozen experiment and supporting implementation. See the archive checksum list for evidence and rendered files.",
+  "vendors": {
+    "supplement/axiom/source-index.json": {
+      "files": [
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "e26481c3ae715aacc92cac51c04e3541bbc464d6",
+          "path": "LICENSE",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "2bb5ab26c4ecfdbca12153cc98da46ba56c846f926b767fb729898cf6e3131e0",
+          "size": 1074
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "bd06981aba36a48ce3d2af567358942a01219def",
+          "path": "configs/exchange.json",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "58392efc79578783db7581b52d827fd8d88bb88ebdc651bdf3385a2ba0536a3c",
+          "size": 380
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "00487c81920c7efe63b1d3b2029e3cfd76e659df",
+          "path": "axiom/__init__.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "4b58c9c033c86e53e2e7bfd99b106c6667fbc829c49df4240a0813c6e1242c9e",
+          "size": 63
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "bd8d0beb1375fc89eb2ee7a1f02e44378a74486f",
+          "path": "axiom/router/__init__.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "72f6f6c6139d914110c43667ae20ece7371e0d6b9b79db51e01f96f01e778413",
+          "size": 5912
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "f7957987707b08977dc521f89a0872f257792fdf",
+          "path": "axiom/router/exchange.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "9a15c3a813ac87576e064ed1bc01dadb3a553eb7faf33b7db27acf663fa65000",
+          "size": 6646
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "6263bb2e9c0ac4bc23c948bafc3e124b326e2422",
+          "path": "axiom/router/alignment.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "e59a1a3e8527e53392042dae1b806c828aa035671f2d7e1bfbcfd9b97b560ee9",
+          "size": 4065
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "fdaf7590779af39094d7272d4f23b65d90f5b3f6",
+          "path": "axiom/compiler/__init__.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "792e5cefac9d8322373809e6d54d47ea0f5c14f807d8fc3ad4dcdfb00bd3f063",
+          "size": 9408
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "10b8a938eef7aa8fae1c18c542038f9d393ac6aa",
+          "path": "axiom/compiler/probes.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "e74da879381d638ec947427e31617c472a51957f3d2e191b1aab251268a63503",
+          "size": 5980
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "5d9ca221d6566e975577dbb53eab0779a41d0d10",
+          "path": "axiom/connectome/__init__.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "19f34246aba43968a31a272b9d096d4c21d951f1e6f684bb1edec00a88fb511b",
+          "size": 3709
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "ba3de7f57f6ce7e9fce51a5ffcc72bc022160197",
+          "path": "axiom/connectome/courier.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "210f5fe3fa79a08bd96822982c5afbec244b266dd7e66774d7a29381cc4aa485",
+          "size": 6408
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "83f1113a4c6c5c2fd38b0fce0d3164e9de185337",
+          "path": "axiom/connectome/wiring.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "f7eec2045a33993dadebb3512743a947f4226981bd48e8e30b0d5aed9e38b555",
+          "size": 5363
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "3c4d6ce1400a44e867642131ab22f8d7207348cd",
+          "path": "axiom/memory/__init__.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "03b6862bd492cd87a2a4e16850b068216917dfbb21805636a49bbf243e6b5d26",
+          "size": 3293
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "9bf81ba4870157b74d9f80d89869c3f799b39c8a",
+          "path": "axiom/memory/faces.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "b2727c363809a49777c7cdf3b382f8af15c2cc796c0ca572d85e0f04872e2e6e",
+          "size": 7644
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "4fc8a7e948dbacaad5e181b5504e443469362ac6",
+          "path": "axiom/plasticity/__init__.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "76a13b2e6c167571510b3505d80a0cc3414111d456dd19dce70c4a53b46f9873",
+          "size": 1418
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "9c920522387d71a6fc0bf947e336d178e1bec449",
+          "path": "axiom/quantisation/__init__.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "b04500e68d503732132e57f054b57be81aa816b210279a4fcff092cf853b1902",
+          "size": 3197
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "491ee740a43bc89d00ae294eb56862e9901f2dfc",
+          "path": "axiom/quantisation/fixed.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "f52591d9e8d4cc40637c7957c92aad16f9dfdd60669a06a33202491599448490",
+          "size": 9293
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "c6e67b8c4ee558dbbbc6481d234ea6921335afec",
+          "path": "axiom/quantisation/courier.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "1e36655b1fe5525d36047214de365e9ed820218e4ab81101e07d6e12d1f65970",
+          "size": 4435
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "112f8d14fbc48d59a6c1fc52efec2d9737aa0e6f",
+          "path": "axiom/quantisation/glyph.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "a5197a145b9b016f796ff929dfd4521282a6870871dfbfc06db3b87e83c01916",
+          "size": 4194
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "7fa65771b1fa2fadba5f4227815b006e9914af49",
+          "path": "axiom/quantisation/speech.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "da41a4af4d11a0a9a9fadc684f804bdedf49240879d4d0cfc446b7734372cf5d",
+          "size": 3563
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "ddff4323c0893143857175929669246c6718e7f9",
+          "path": "axiom/learning/__init__.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "79e084a649a4570d6ce633a9eef0f145cf2c6f4722ef6ba6c09e6b7d74b8d700",
+          "size": 1397
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "140222d7b760ea3775e9bfa6597b92ff24c5f803",
+          "path": "axiom/learning/glyph.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "f0ff8997fca208cd172c83d93f108d0c5c9c8efdfaa0f9b3caf25dec60229e59",
+          "size": 2223
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "aff51a823065bcf75ef67c751b9cdf93a36af179",
+          "path": "axiom/learning/speech.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "b43ac9d5cd6efdd3cbd25937e33b8c57547d832ed496d7c710a0d56a0aae9603",
+          "size": 3630
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "a3243ff5bc60fda7f79bb75268ea95b47e7fca54",
+          "path": "axiom/auditing/__init__.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "53b6e1a19655994b7296ed7963ed41d185068e1092abeabf37d2032bfcf6be01",
+          "size": 5187
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "2f26c4338d2777517f5d98f6c426d3dadf390af6",
+          "path": "datasets/__init__.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "a2c8a37ede13e457f6c9ec02c01f7b6738729e4f89547117bb8b1efd30cd1f3d",
+          "size": 3760
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "dba72c3114b63889284d4c3c0237c2dac06ee206",
+          "path": "datasets/handwriting.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "1b2b4c40165e3fb8543e7b0049a33e822533a7813e78c97d395503258f748c4a",
+          "size": 6162
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "2a3c17baa499ec1fdc8910bb5aae5eb4e92b6d7c",
+          "path": "datasets/utterances.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "095be4081c22dd471efab460817f9832f7ebecd001b61660e990a399a73b7f52",
+          "size": 2952
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "63801b6a4b6e6e636e5d0c559b18e0115748abcd",
+          "path": "datasets/optdigits/README.md",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "17f79240cb2d5bc1186169f5e42ad238406f69dee0fb031bf9cd9c40d5e3ff21",
+          "size": 1355
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "188f5d214829554b61c9ac3ed529fca918f7c910",
+          "path": "datasets/optdigits/optdigits.tra",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "e1b683cc211604fe8fd8c4417e6a69f31380e0c61d4af22e93cc21e9257ffedd",
+          "size": 563639
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "d70c84c9916ddf9b8b9f220a9177a6fc119fada7",
+          "path": "datasets/optdigits/optdigits.tes",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "6ebb3d2fee246a4e99363262ddf8a00a3c41bee6014c373ed9d9216ba7f651b8",
+          "size": 264712
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "8c08acf10fa7d257a41c1a94d9d2613d43b3e4a4",
+          "path": "datasets/speech/README.md",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "e3b29ec2a48a606da0791d9a1e19e512a5764c9bd5714a4d47d80ddbeb6f1276",
+          "size": 2477
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "d83182e278a5b95e3096815d08d235a15e75ab81",
+          "path": "datasets/speech/provenance.json",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "6b596bee81d6f814bf2b36b47b483f8dc7294dca1dfe9827b7867911857a7eae",
+          "size": 922
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "c975f57c72c944b185c224b75bad0cc3d8223203",
+          "path": "datasets/speech/speech-8.npz",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "d0aa05e8bd71a9f3f194d84ade024caebb4f76e09a72872240d4f0a1fd092cd9",
+          "size": 3374805
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "f7af8c0121dfa94d49da6330d6eea462a1ad9b45",
+          "path": "environments/__init__.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "afe9df9a532985863e5a3df922a6679cbdd87a01825daefc1691e37bd69114f7",
+          "size": 4362
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "87b66b6b788147e1818df2dc806504c6296c0901",
+          "path": "environments/courier.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "7e7ed7af71efba56b4f7e2a5068a1e2ae7c6c0b4a695b1744ac668b250e77220",
+          "size": 5661
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "9ebde9db1277616cfb6b13d24db81461cdd262ff",
+          "path": "exports/AXIOM-FACES-0123/README.md",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "633edef07edab21c1adfb7c58aa7d42e89e1faf14e743f77f26ce1f0018978c5",
+          "size": 4663
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "4edefd35a53c7e0c33219ebd48eea5cd9f7ade0f",
+          "path": "exports/AXIOM-FACES-0123/model.axf",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "59a043d0ddd7460672be04f75974f0a6bf2e558b528acf193133e81b79dba48e",
+          "size": 4976
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "4f339480ea6b7d01ba359d15f79b5c69d9e17c2d",
+          "path": "exports/AXIOM-FACES-6789/README.md",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "58c550cb790599e29dde6bdb12120e7c96870d8e4ef6ad85f218c233a81a481e",
+          "size": 4663
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "fd31e22db3bb07903e5192e1bbd1de9053059b8f",
+          "path": "exports/AXIOM-FACES-6789/model.axf",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "46b18116815dda989638d5823678fdac90bcd049fe9bd1fed37838b32054d5ac",
+          "size": 4976
+        }
+      ],
+      "index": {
+        "bytes": 11708,
+        "sha256": "f9a3f3e9a3cf8fe4f1e806cbe941de29a371c7e55ea408ce27d446f066482e17"
+      }
+    },
+    "upstream/Pico2-Prometheus/subset.json": {
+      "files": [
+        {
+          "commit": "b517a506d51c2fc94a08afe6818781801c37b0d8",
+          "git_blob": "3c1254608c5e0d9d265e081d2c3c203c141eaf04",
+          "path": "LICENSE",
+          "repo": "kai9987kai/Pico2-Prometheus",
+          "sha256": "a13bd75b1190f672b98a551a5995f23c2b4cc5d9cd33e95ba465d3994358bdf2",
+          "size": 1079
+        },
+        {
+          "commit": "b517a506d51c2fc94a08afe6818781801c37b0d8",
+          "git_blob": "0ca073164b2888ead6c8b79ff348c094b1d3b872",
+          "path": "src/pico2/sense.py",
+          "repo": "kai9987kai/Pico2-Prometheus",
+          "sha256": "c7b139986748a3fdcd02eaf981336894bade9e9514f2392bb80339c50b8ac98e",
+          "size": 15309
+        },
+        {
+          "commit": "b517a506d51c2fc94a08afe6818781801c37b0d8",
+          "git_blob": "1df6c8d1cf24414b96060880d38f1a8970db6380",
+          "path": "src/pico2/worlds.py",
+          "repo": "kai9987kai/Pico2-Prometheus",
+          "sha256": "e5bd9f23431268fab8f41b15ddd3ef419a950d8f9cad5acbf428cdadced0c525",
+          "size": 21574
+        }
+      ],
+      "index": {
+        "bytes": 904,
+        "sha256": "ce6914bb23644e2ef49f968be078b8d18d2fc84f0745ec561e2909e717940ba2"
+      }
+    },
+    "upstream/SONAPSE-AXIOM/subset.json": {
+      "files": [
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "e26481c3ae715aacc92cac51c04e3541bbc464d6",
+          "path": "LICENSE",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "2bb5ab26c4ecfdbca12153cc98da46ba56c846f926b767fb729898cf6e3131e0",
+          "size": 1074
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "c5a58a0f57ffc6846b7e7aa41822f4354878f026",
+          "path": "reports/exchange-v1/0123.npz",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "9a28406937832ddbf601b83105f4a5cd4e5fb41a9996d8e47e6a76425d756ebf",
+          "size": 1581281
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "27f60dfc13eb30ac150c9ec3957eb8bd58f492a3",
+          "path": "reports/exchange-v1/6789.npz",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "8c1b8ae3718b12eaeb6bab04d66c3a2665c531b64bfb6a517a650ca976468730",
+          "size": 1639156
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "129de61e7240543dd8ed813573ddda70781f82b9",
+          "path": "research/EXCHANGE_PROTOCOL.md",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "54a6ea53dc75bf9bd68d3d8c0701a1983c966f89df4dd3aa9f1f85a1db7f52b7",
+          "size": 7774
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "f7957987707b08977dc521f89a0872f257792fdf",
+          "path": "axiom/router/exchange.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "9a15c3a813ac87576e064ed1bc01dadb3a553eb7faf33b7db27acf663fa65000",
+          "size": 6646
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "294d950faf3d4f3ccb474dd776e40c467a902099",
+          "path": "experiments/exchange.py",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "ebe2f79c1db623de38c8c7e28fd9445a1c1d6a76cc202d13c7c6a36d09138ee3",
+          "size": 16459
+        },
+        {
+          "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+          "git_blob": "f531af852e7c13b173595394baebbe5c44bfb241",
+          "path": "docs/GATE.md",
+          "repo": "kai9987kai/SONAPSE-AXIOM",
+          "sha256": "3366a8eb6203e29c6a11eb871ff37c315f882c44363a0c146c244fd8c7ebc901",
+          "size": 9802
+        }
+      ],
+      "index": {
+        "bytes": 2135,
+        "sha256": "1f2156f8aca43eeba39c5b76fcdd2556e6b88dd3d33dc6768a178c04a3d2b66a"
+      }
+    },
+    "upstream/SONAPSE-PICO-ASCENT/subset.json": {
+      "files": [
+        {
+          "commit": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+          "git_blob": "45cc0fd239f84c34324b69e94a9fcab9f7c7cf0a",
+          "path": "LICENSE",
+          "repo": "kai9987kai/SONAPSE-PICO-ASCENT",
+          "sha256": "902f669d9a849fbba13d8e38e6b57320501796294ec983c318d83216b422600e",
+          "size": 1396
+        },
+        {
+          "commit": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+          "git_blob": "106451c9bbceb32905c1e4bead8c6fda9d81eaa0",
+          "path": "src/ascent/filters.py",
+          "repo": "kai9987kai/SONAPSE-PICO-ASCENT",
+          "sha256": "aebd585376528d5faedceedabf8300d77c2a1604f1ddac83e645e4db1c587f89",
+          "size": 10971
+        }
+      ],
+      "index": {
+        "bytes": 608,
+        "sha256": "e7bef1bf453ed5754414787261f8d8dcc8af7e4df93d45a31ab7c12c26026ac6"
+      }
+    },
+    "upstream/SONAPSE-SUPERMIX-AION/subset.json": {
+      "files": [
+        {
+          "commit": "597c9daec944cf2bd0b48355bc81cc34de7a48e0",
+          "git_blob": "303b211c08074c2e77416395bc64bff1a1a93d73",
+          "path": "LICENSE",
+          "repo": "kai9987kai/SONAPSE-SUPERMIX-AION",
+          "sha256": "40d4e2ab53bcfb5e756bab3a7596c67fc14bc71e1d6946fb5344b19feeb16b68",
+          "size": 1118
+        },
+        {
+          "commit": "597c9daec944cf2bd0b48355bc81cc34de7a48e0",
+          "git_blob": "2f71e3ebaafbf3ccc1e541c23bc5694836bbe167",
+          "path": "src/aion/sentinel/perception.py",
+          "repo": "kai9987kai/SONAPSE-SUPERMIX-AION",
+          "sha256": "e28821625b49401b07bf39873687179266d4b30334adaf46a841c6508c3ad24b",
+          "size": 34180
+        },
+        {
+          "commit": "597c9daec944cf2bd0b48355bc81cc34de7a48e0",
+          "git_blob": "8f1f06ff0f894e46223c137e1b8ceeb9da1cda42",
+          "path": "src/aion/datasets/envs.py",
+          "repo": "kai9987kai/SONAPSE-SUPERMIX-AION",
+          "sha256": "516951f8bb6a625638db2be62c55a90192be594f2e2b6e8b0047d71d5c8a2eac",
+          "size": 21313
+        }
+      ],
+      "index": {
+        "bytes": 938,
+        "sha256": "e931d8993b4ce8fffb2be8f5c33cd048783db6d912e379dfd7462ee6a69f18fb"
+      }
+    },
+    "upstream/SONAPSE-SUPERMIX-APEX/subset.json": {
+      "files": [
+        {
+          "commit": "0f060aeb849634c0ef043ccdabadcdb814e0911c",
+          "git_blob": "e9a59ed6c929f087ebcf6b48f6c4dafb86983490",
+          "path": "LICENSE",
+          "repo": "kai9987kai/SONAPSE-SUPERMIX-APEX",
+          "sha256": "4ed0c45ad96f7c4ac3c75ae9057f34fbfdb9fe6d23929c4a65da03d7172ac8ba",
+          "size": 1091
+        },
+        {
+          "commit": "0f060aeb849634c0ef043ccdabadcdb814e0911c",
+          "git_blob": "1065e890e6cfb3ce0c6c62949043b8d4ddbee0a3",
+          "path": "apex/robustness.py",
+          "repo": "kai9987kai/SONAPSE-SUPERMIX-APEX",
+          "sha256": "c48148f50b7c15c0e8bf240161794612e614bf571f53ef5a04a3492c2d5547e8",
+          "size": 1362
+        }
+      ],
+      "index": {
+        "bytes": 608,
+        "sha256": "7de24c84c700870e63ccab20156c3ec15de18b270fcde60e33792c801a5dc3de"
+      }
+    }
+  }
+}

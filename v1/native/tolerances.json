@@ -1,0 +1,24 @@
+{
+  "declared": "before the first native build",
+  "scope": "Physical pilots, first 512 development groups, plus held-out samples after audit. No adjusted tolerances on failures.",
+  "hidden_abs": 0.0005,
+  "logits_abs": 0.002,
+  "exact": [
+    "wire bytes",
+    "validity",
+    "evidence",
+    "eligibility",
+    "rejection",
+    "probe debit",
+    "selected command",
+    "proposed commands",
+    "reason",
+    "stationary and moving outcomes",
+    "terminal summary",
+    "restored states"
+  ],
+  "warmup_episodes": 12,
+  "sample_episodes": 128,
+  "latency_repetitions": 5,
+  "clock": "perf_counter_ns per native replay batch, fixed factual inputs, includes reset and all online work, excludes observation generation and scoring"
+}

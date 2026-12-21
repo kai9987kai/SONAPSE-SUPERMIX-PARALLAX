@@ -1,0 +1,85 @@
+{
+  "committed": "2026-12-21T12:43:54+00:00",
+  "scope": "Internal selection rule. No development or final cases generated.",
+  "sha256": "dedce2e8f27b742f352c54284e0b60fbef8e919c29bfbb5851f4012c6bc65da5",
+  "spec": {
+    "B": "Strongest validation-eligible local, factorial or fixed-rule receiver excluding the nominated C. B includes L. Diagnostic controls, oversized filters and replay4 are separate.",
+    "candidate_pool": [
+      "axis",
+      "benefit",
+      "task_first"
+    ],
+    "factorial": [
+      "I1",
+      "I2",
+      "D1",
+      "D2"
+    ],
+    "families": {
+      "healthy": 128,
+      "ordinary": 256,
+      "row": 128
+    },
+    "learning": "Measure possible rescue by forking at first disagreement in training. Fit only if oracle rescue at least 2 recipient points averaged across primary regimes. Compare deployed integer models on validation. Prefer a learned candidate only if it exceeds the selected rule by 1 pp or more and fits the resource budget. Do not rank individual seeds.",
+    "local": [
+      "passive",
+      "NW",
+      "NE",
+      "SW",
+      "SE",
+      "WN",
+      "WS",
+      "EN",
+      "ES",
+      "random_pair",
+      "seek",
+      "consistent",
+      "bounded",
+      "local2",
+      "mapper",
+      "reactive",
+      "c548"
+    ],
+    "n": 512,
+    "primary": [
+      "persistent",
+      "random",
+      "structured",
+      "scene"
+    ],
+    "purpose": "Internal development selection before opening an independent locked test.",
+    "resource_defaults": {
+      "additional_state": 1024,
+      "attempts": 2,
+      "calls": 2,
+      "floor_bytes": 15000000000,
+      "last_probe_tick": 7,
+      "learning_storage": 1024,
+      "max_project_bytes": 500000000,
+      "threads_per_worker": 1
+    },
+    "rules": [
+      "axis",
+      "ignorant",
+      "benefit",
+      "agreement",
+      "task_first"
+    ],
+    "schema": "parallax/1",
+    "selector_sample": "First pre-action disagreement with unresolved valid advice while t < 8 and probes < 2. Roll each distinct command. Probe charged when outside the two proposed actions. Same specified continuation. Do not use future success to pick states.",
+    "split": "Within each family, index modulo four of three is validation. Others train. No repeated validation device.",
+    "tie_break": [
+      "equal primary recipient win rate, highest",
+      "mean diagnostic attempts, lowest",
+      "fixed storage estimate, lowest",
+      "method ID, ascending"
+    ],
+    "training_seeds": [
+      167,
+      271,
+      379,
+      487,
+      593
+    ]
+  }
+}

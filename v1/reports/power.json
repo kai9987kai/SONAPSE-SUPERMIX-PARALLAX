@@ -1,0 +1,1232 @@
+{
+  "candidate": "benefit",
+  "competitor": "mapper",
+  "coverage": {
+    "0.0": {
+      "coverage": 1.0,
+      "draws": 4096,
+      "false_positives": 0,
+      "family_false_positives": 0,
+      "n": 512,
+      "trials": 1000,
+      "wilson_95": [
+        0.9961731014136095,
+        1.0
+      ],
+      "zero_adverse": 6000
+    },
+    "0.009": {
+      "coverage": 1.0,
+      "draws": 4096,
+      "false_positives": 0,
+      "family_false_positives": 0,
+      "n": 512,
+      "trials": 1000,
+      "wilson_95": [
+        0.9961731014136095,
+        1.0
+      ],
+      "zero_adverse": 590
+    },
+    "0.2": {
+      "coverage": 0.95,
+      "draws": 4096,
+      "false_positives": 53,
+      "family_false_positives": 50,
+      "n": 512,
+      "trials": 1000,
+      "wilson_95": [
+        0.9346858639155304,
+        0.9618699273567182
+      ],
+      "zero_adverse": 0
+    }
+  },
+  "coverage_seed": 415072,
+  "designs": {
+    "adopted": {
+      "assumed_ICC": 0.25,
+      "groups": {
+        "healthy": 4096,
+        "ordinary": 4096,
+        "repeats": 8,
+        "structural_pairs": 768
+      },
+      "linked_correlation": [
+        [
+          1.0,
+          -0.07422321607782321,
+          0.0,
+          0.5396886537494405,
+          0.0
+        ],
+        [
+          -0.0742232160778232,
+          1.0,
+          0.0,
+          -0.0007285959532875441,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.5396886537494404,
+          -0.000728595953287544,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "scenarios": {
+        "adverse": {
+          "all_six": 0.0,
+          "pass_fraction": {
+            "healthy": 0.008,
+            "joint": 0.0,
+            "random": 0.008466666666666667,
+            "scene": 0.24676666666666666,
+            "structured": 0.0,
+            "transfer": 0.9954333333333333
+          },
+          "recipient_delta_pp": {
+            "healthy": -1.0,
+            "persistent": 6.0,
+            "random": -2.0,
+            "scene": -1.5,
+            "structured": -4.0
+          },
+          "se_pp": [
+            0.3871722404176209,
+            0.11443875053863374,
+            0.1907274314958391,
+            0.36263321195765935,
+            0.6095650180398714,
+            0.29088832547229454
+          ]
+        },
+        "both_at_boundary": {
+          "all_six": 0.3499,
+          "pass_fraction": {
+            "healthy": 1.0,
+            "joint": 0.5021333333333333,
+            "random": 1.0,
+            "scene": 1.0,
+            "structured": 1.0,
+            "transfer": 0.5007666666666667
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 5.0,
+            "random": 6.0,
+            "scene": 7.000000000000001,
+            "structured": 6.0
+          },
+          "se_pp": [
+            0.3685630315322052,
+            0.12264405358842023,
+            0.1370403155167233,
+            0.3871722404176209,
+            0.6021774558228513,
+            0.41369382171480396
+          ]
+        },
+        "broad_gain": {
+          "all_six": 0.9744666666666667,
+          "pass_fraction": {
+            "healthy": 1.0,
+            "joint": 0.9744666666666667,
+            "random": 1.0,
+            "scene": 1.0,
+            "structured": 1.0,
+            "transfer": 1.0
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 8.0,
+            "random": 6.0,
+            "scene": 8.0,
+            "structured": 4.0
+          },
+          "se_pp": [
+            0.4380576802773808,
+            0.1303219151052791,
+            0.1370403155167233,
+            0.3871722404176209,
+            0.6095650180398714,
+            0.4380576802773808
+          ]
+        },
+        "empirical": {
+          "all_six": 0.0,
+          "pass_fraction": {
+            "healthy": 1.0,
+            "joint": 0.0,
+            "random": 1.0,
+            "scene": 1.0,
+            "structured": 0.0,
+            "transfer": 0.0016333333333333334
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 3.90625,
+            "random": 0.390625,
+            "scene": 0.78125,
+            "structured": -3.125
+          },
+          "se_pp": [
+            0.37177538049035386,
+            0.1136607691480759,
+            0.1370403155167233,
+            0.36392603096198556,
+            0.611849623900966,
+            0.2915755865815708
+          ]
+        },
+        "neutral": {
+          "all_six": 0.0,
+          "pass_fraction": {
+            "healthy": 1.0,
+            "joint": 0.0,
+            "random": 0.9990666666666667,
+            "scene": 1.0,
+            "structured": 0.8042,
+            "transfer": 0.0
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 0.0,
+            "random": 0.0,
+            "scene": 0.0,
+            "structured": 0.0
+          },
+          "se_pp": [
+            0.37675220482063443,
+            0.11432424823312984,
+            0.1370403155167233,
+            0.36397720933422284,
+            0.6154112198776377,
+            0.2918310029834486
+          ]
+        },
+        "transfer_only": {
+          "all_six": 0.0,
+          "pass_fraction": {
+            "healthy": 1.0,
+            "joint": 0.0,
+            "random": 0.9990666666666667,
+            "scene": 1.0,
+            "structured": 0.8042,
+            "transfer": 1.0
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 8.0,
+            "random": 0.0,
+            "scene": 0.0,
+            "structured": 0.0
+          },
+          "se_pp": [
+            0.4380576802773808,
+            0.11874559386426224,
+            0.1370403155167233,
+            0.36397720933422284,
+            0.6154112198776377,
+            0.2918310029834486
+          ]
+        }
+      },
+      "seed": 715631,
+      "trials": 30000,
+      "variance_equivalent_n": [
+        4096.0,
+        4096.0,
+        2234.181818181818,
+        4096.0,
+        4096.0
+      ]
+    },
+    "balanced": {
+      "assumed_ICC": 0.25,
+      "groups": {
+        "healthy": 4096,
+        "ordinary": 4096,
+        "repeats": 4,
+        "structural_pairs": 768
+      },
+      "linked_correlation": [
+        [
+          1.0,
+          -0.07422321607782321,
+          0.0,
+          0.5396886537494405,
+          0.0
+        ],
+        [
+          -0.0742232160778232,
+          1.0,
+          0.0,
+          -0.0007285959532875441,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.5396886537494404,
+          -0.000728595953287544,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "scenarios": {
+        "adverse": {
+          "all_six": 0.0,
+          "pass_fraction": {
+            "healthy": 0.008,
+            "joint": 0.0,
+            "random": 0.008466666666666667,
+            "scene": 0.24676666666666666,
+            "structured": 0.0,
+            "transfer": 0.9954333333333333
+          },
+          "recipient_delta_pp": {
+            "healthy": -1.0,
+            "persistent": 6.0,
+            "random": -2.0,
+            "scene": -1.5,
+            "structured": -4.0
+          },
+          "se_pp": [
+            0.3871722404176209,
+            0.1211594834436381,
+            0.1907274314958391,
+            0.36263321195765935,
+            0.687682085444303,
+            0.29088832547229454
+          ]
+        },
+        "both_at_boundary": {
+          "all_six": 0.3434,
+          "pass_fraction": {
+            "healthy": 1.0,
+            "joint": 0.5005333333333334,
+            "random": 1.0,
+            "scene": 1.0,
+            "structured": 1.0,
+            "transfer": 0.5007666666666667
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 5.0,
+            "random": 6.0,
+            "scene": 7.000000000000001,
+            "structured": 6.0
+          },
+          "se_pp": [
+            0.3685630315322052,
+            0.12878978884767464,
+            0.1370403155167233,
+            0.3871722404176209,
+            0.6793477912486056,
+            0.41369382171480396
+          ]
+        },
+        "broad_gain": {
+          "all_six": 0.9679,
+          "pass_fraction": {
+            "healthy": 1.0,
+            "joint": 0.9679,
+            "random": 1.0,
+            "scene": 1.0,
+            "structured": 1.0,
+            "transfer": 1.0
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 8.0,
+            "random": 6.0,
+            "scene": 8.0,
+            "structured": 4.0
+          },
+          "se_pp": [
+            0.4380576802773808,
+            0.13626149258023396,
+            0.1370403155167233,
+            0.3871722404176209,
+            0.687682085444303,
+            0.4380576802773808
+          ]
+        },
+        "empirical": {
+          "all_six": 0.0,
+          "pass_fraction": {
+            "healthy": 1.0,
+            "joint": 0.0,
+            "random": 1.0,
+            "scene": 1.0,
+            "structured": 0.0,
+            "transfer": 0.0016333333333333334
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 3.90625,
+            "random": 0.390625,
+            "scene": 0.78125,
+            "structured": -3.125
+          },
+          "se_pp": [
+            0.37177538049035386,
+            0.12047428926310572,
+            0.1370403155167233,
+            0.36392603096198556,
+            0.6902594684575668,
+            0.2915755865815708
+          ]
+        },
+        "neutral": {
+          "all_six": 0.0,
+          "pass_fraction": {
+            "healthy": 1.0,
+            "joint": 0.0,
+            "random": 0.9990666666666667,
+            "scene": 1.0,
+            "structured": 0.6868,
+            "transfer": 0.0
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 0.0,
+            "random": 0.0,
+            "scene": 0.0,
+            "structured": 0.0
+          },
+          "se_pp": [
+            0.37675220482063443,
+            0.12117732508881711,
+            0.1370403155167233,
+            0.36397720933422284,
+            0.6942774906147822,
+            0.2918310029834486
+          ]
+        },
+        "transfer_only": {
+          "all_six": 0.0,
+          "pass_fraction": {
+            "healthy": 1.0,
+            "joint": 0.0,
+            "random": 0.9990666666666667,
+            "scene": 1.0,
+            "structured": 0.6868,
+            "transfer": 1.0
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 8.0,
+            "random": 0.0,
+            "scene": 0.0,
+            "structured": 0.0
+          },
+          "se_pp": [
+            0.4380576802773808,
+            0.1253571954208728,
+            0.1370403155167233,
+            0.36397720933422284,
+            0.6942774906147822,
+            0.2918310029834486
+          ]
+        }
+      },
+      "seed": 715631,
+      "trials": 30000,
+      "variance_equivalent_n": [
+        4096.0,
+        4096.0,
+        1755.4285714285713,
+        4096.0,
+        4096.0
+      ]
+    },
+    "independent_maps": {
+      "assumed_ICC": 0,
+      "groups": {
+        "healthy": 4096,
+        "ordinary": 4096,
+        "repeats": 8,
+        "structural_pairs": 768
+      },
+      "linked_correlation": [
+        [
+          1.0,
+          -0.07422321607782321,
+          0.0,
+          0.5396886537494405,
+          0.0
+        ],
+        [
+          -0.0742232160778232,
+          1.0,
+          0.0,
+          -0.0007285959532875441,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.5396886537494404,
+          -0.000728595953287544,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "scenarios": {
+        "adverse": {
+          "all_six": 0.0,
+          "pass_fraction": {
+            "healthy": 0.008,
+            "joint": 0.0,
+            "random": 0.008466666666666667,
+            "scene": 0.24676666666666666,
+            "structured": 0.0,
+            "transfer": 0.9954333333333333
+          },
+          "recipient_delta_pp": {
+            "healthy": -1.0,
+            "persistent": 6.0,
+            "random": -2.0,
+            "scene": -1.5,
+            "structured": -4.0
+          },
+          "se_pp": [
+            0.3871722404176209,
+            0.09696207720913691,
+            0.1907274314958391,
+            0.36263321195765935,
+            0.36758153639354074,
+            0.29088832547229454
+          ]
+        },
+        "both_at_boundary": {
+          "all_six": 0.3652,
+          "pass_fraction": {
+            "healthy": 1.0,
+            "joint": 0.5016666666666667,
+            "random": 1.0,
+            "scene": 1.0,
+            "structured": 1.0,
+            "transfer": 0.5007666666666667
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 5.0,
+            "random": 6.0,
+            "scene": 7.000000000000001,
+            "structured": 6.0
+          },
+          "se_pp": [
+            0.3685630315322052,
+            0.10693918961414879,
+            0.1370403155167233,
+            0.3871722404176209,
+            0.3631266687591295,
+            0.41369382171480396
+          ]
+        },
+        "broad_gain": {
+          "all_six": 0.9863333333333333,
+          "pass_fraction": {
+            "healthy": 1.0,
+            "joint": 0.9863333333333333,
+            "random": 1.0,
+            "scene": 1.0,
+            "structured": 1.0,
+            "transfer": 1.0
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 8.0,
+            "random": 6.0,
+            "scene": 8.0,
+            "structured": 4.0
+          },
+          "se_pp": [
+            0.4380576802773808,
+            0.11527887208233156,
+            0.1370403155167233,
+            0.3871722404176209,
+            0.36758153639354074,
+            0.4380576802773808
+          ]
+        },
+        "empirical": {
+          "all_six": 0.0,
+          "pass_fraction": {
+            "healthy": 1.0,
+            "joint": 0.0,
+            "random": 1.0,
+            "scene": 1.0,
+            "structured": 0.0,
+            "transfer": 0.0016333333333333334
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 3.90625,
+            "random": 0.390625,
+            "scene": 0.78125,
+            "structured": -3.125
+          },
+          "se_pp": [
+            0.37177538049035386,
+            0.09589807752534064,
+            0.1370403155167233,
+            0.36392603096198556,
+            0.3689592055635584,
+            0.2915755865815708
+          ]
+        },
+        "neutral": {
+          "all_six": 0.0,
+          "pass_fraction": {
+            "healthy": 1.0,
+            "joint": 0.0,
+            "random": 0.9990666666666667,
+            "scene": 1.0,
+            "structured": 0.9985,
+            "transfer": 0.0
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 0.0,
+            "random": 0.0,
+            "scene": 0.0,
+            "structured": 0.0
+          },
+          "se_pp": [
+            0.37675220482063443,
+            0.09645850322105154,
+            0.1370403155167233,
+            0.36397720933422284,
+            0.3711069287470965,
+            0.2918310029834486
+          ]
+        },
+        "transfer_only": {
+          "all_six": 0.0,
+          "pass_fraction": {
+            "healthy": 1.0,
+            "joint": 0.0,
+            "random": 0.9990666666666667,
+            "scene": 1.0,
+            "structured": 0.9985,
+            "transfer": 1.0
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 8.0,
+            "random": 0.0,
+            "scene": 0.0,
+            "structured": 0.0
+          },
+          "se_pp": [
+            0.4380576802773808,
+            0.10165985034295316,
+            0.1370403155167233,
+            0.36397720933422284,
+            0.3711069287470965,
+            0.2918310029834486
+          ]
+        }
+      },
+      "seed": 715631,
+      "trials": 30000,
+      "variance_equivalent_n": [
+        4096.0,
+        4096.0,
+        6144.0,
+        4096.0,
+        4096.0
+      ]
+    },
+    "saturated_devices": {
+      "assumed_ICC": 1.0,
+      "groups": {
+        "healthy": 4096,
+        "ordinary": 4096,
+        "repeats": 8,
+        "structural_pairs": 768
+      },
+      "linked_correlation": [
+        [
+          1.0,
+          -0.07422321607782321,
+          0.0,
+          0.5396886537494405,
+          0.0
+        ],
+        [
+          -0.0742232160778232,
+          1.0,
+          0.0,
+          -0.0007285959532875441,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.5396886537494404,
+          -0.000728595953287544,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "scenarios": {
+        "adverse": {
+          "all_six": 0.0,
+          "pass_fraction": {
+            "healthy": 0.008,
+            "joint": 0.0,
+            "random": 0.008466666666666667,
+            "scene": 0.24676666666666666,
+            "structured": 0.0,
+            "transfer": 0.9954333333333333
+          },
+          "recipient_delta_pp": {
+            "healthy": -1.0,
+            "persistent": 6.0,
+            "random": -2.0,
+            "scene": -1.5,
+            "structured": -4.0
+          },
+          "se_pp": [
+            0.3871722404176209,
+            0.1554991229854454,
+            0.1907274314958391,
+            0.36263321195765935,
+            1.0396775880913696,
+            0.29088832547229454
+          ]
+        },
+        "both_at_boundary": {
+          "all_six": 0.32156666666666667,
+          "pass_fraction": {
+            "healthy": 1.0,
+            "joint": 0.4983666666666667,
+            "random": 1.0,
+            "scene": 1.0,
+            "structured": 1.0,
+            "transfer": 0.5007666666666667
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 5.0,
+            "random": 6.0,
+            "scene": 7.000000000000001,
+            "structured": 6.0
+          },
+          "se_pp": [
+            0.3685630315322052,
+            0.16080511402441336,
+            0.1370403155167233,
+            0.3871722404176209,
+            1.0270773196370468,
+            0.41369382171480396
+          ]
+        },
+        "broad_gain": {
+          "all_six": 0.9337,
+          "pass_fraction": {
+            "healthy": 1.0,
+            "joint": 0.9337,
+            "random": 1.0,
+            "scene": 1.0,
+            "structured": 0.9995,
+            "transfer": 1.0
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 8.0,
+            "random": 6.0,
+            "scene": 8.0,
+            "structured": 4.0
+          },
+          "se_pp": [
+            0.4380576802773808,
+            0.16753373147252054,
+            0.1370403155167233,
+            0.3871722404176209,
+            1.0396775880913696,
+            0.4380576802773808
+          ]
+        },
+        "empirical": {
+          "all_six": 0.0,
+          "pass_fraction": {
+            "healthy": 1.0,
+            "joint": 0.0,
+            "random": 1.0,
+            "scene": 1.0,
+            "structured": 0.0002666666666666667,
+            "transfer": 0.0016333333333333334
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 3.90625,
+            "random": 0.390625,
+            "scene": 0.78125,
+            "structured": -3.125
+          },
+          "se_pp": [
+            0.37177538049035386,
+            0.1551958696427198,
+            0.1370403155167233,
+            0.36392603096198556,
+            1.043574224940774,
+            0.2915755865815708
+          ]
+        },
+        "neutral": {
+          "all_six": 0.0,
+          "pass_fraction": {
+            "healthy": 1.0,
+            "joint": 0.0,
+            "random": 0.9990666666666667,
+            "scene": 1.0,
+            "structured": 0.31246666666666667,
+            "transfer": 0.0
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 0.0,
+            "random": 0.0,
+            "scene": 0.0,
+            "structured": 0.0
+          },
+          "se_pp": [
+            0.37675220482063443,
+            0.15610062909977118,
+            0.1370403155167233,
+            0.36397720933422284,
+            1.0496489034495393,
+            0.2918310029834486
+          ]
+        },
+        "transfer_only": {
+          "all_six": 0.0,
+          "pass_fraction": {
+            "healthy": 1.0,
+            "joint": 0.0,
+            "random": 0.9990666666666667,
+            "scene": 1.0,
+            "structured": 0.31246666666666667,
+            "transfer": 1.0
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 8.0,
+            "random": 0.0,
+            "scene": 0.0,
+            "structured": 0.0
+          },
+          "se_pp": [
+            0.4380576802773808,
+            0.15936715073518243,
+            0.1370403155167233,
+            0.36397720933422284,
+            1.0496489034495393,
+            0.2918310029834486
+          ]
+        }
+      },
+      "seed": 715631,
+      "trials": 30000,
+      "variance_equivalent_n": [
+        4096.0,
+        4096.0,
+        768.0,
+        4096.0,
+        4096.0
+      ]
+    },
+    "start": {
+      "assumed_ICC": 0.25,
+      "groups": {
+        "healthy": 2048,
+        "ordinary": 2048,
+        "repeats": 4,
+        "structural_pairs": 512
+      },
+      "linked_correlation": [
+        [
+          1.0,
+          -0.07422321607782321,
+          0.0,
+          0.5396886537494405,
+          0.0
+        ],
+        [
+          -0.0742232160778232,
+          1.0,
+          0.0,
+          -0.0007285959532875441,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.5396886537494404,
+          -0.000728595953287544,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "scenarios": {
+        "adverse": {
+          "all_six": 0.0,
+          "pass_fraction": {
+            "healthy": 0.008,
+            "joint": 0.0,
+            "random": 0.008466666666666667,
+            "scene": 0.11923333333333333,
+            "structured": 0.0,
+            "transfer": 0.9676666666666667
+          },
+          "recipient_delta_pp": {
+            "healthy": -1.0,
+            "persistent": 6.0,
+            "random": -2.0,
+            "scene": -1.5,
+            "structured": -4.0
+          },
+          "se_pp": [
+            0.5475442333729761,
+            0.16020192773036607,
+            0.26972932033800107,
+            0.512840806517439,
+            0.8422351072957827,
+            0.411378215018918
+          ]
+        },
+        "both_at_boundary": {
+          "all_six": 0.3495333333333333,
+          "pass_fraction": {
+            "healthy": 0.9969666666666667,
+            "joint": 0.5022,
+            "random": 1.0,
+            "scene": 1.0,
+            "structured": 1.0,
+            "transfer": 0.5007666666666667
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 5.0,
+            "random": 6.0,
+            "scene": 7.000000000000001,
+            "structured": 6.0
+          },
+          "se_pp": [
+            0.5212268377821873,
+            0.17195361530828254,
+            0.19380427279563822,
+            0.5475442333729761,
+            0.8320277232229336,
+            0.585051413339033
+          ]
+        },
+        "broad_gain": {
+          "all_six": 0.9141333333333334,
+          "pass_fraction": {
+            "healthy": 0.9969666666666667,
+            "joint": 0.9168666666666667,
+            "random": 1.0,
+            "scene": 1.0,
+            "structured": 1.0,
+            "transfer": 1.0
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 8.0,
+            "random": 6.0,
+            "scene": 8.0,
+            "structured": 4.0
+          },
+          "se_pp": [
+            0.619507112549969,
+            0.1828655394333588,
+            0.19380427279563822,
+            0.5475442333729761,
+            0.8422351072957827,
+            0.619507112549969
+          ]
+        },
+        "empirical": {
+          "all_six": 0.0,
+          "pass_fraction": {
+            "healthy": 0.9969666666666667,
+            "joint": 0.0,
+            "random": 0.9876666666666667,
+            "scene": 1.0,
+            "structured": 3.3333333333333335e-05,
+            "transfer": 0.0197
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 3.90625,
+            "random": 0.390625,
+            "scene": 0.78125,
+            "structured": -3.125
+          },
+          "se_pp": [
+            0.5257697852458763,
+            0.15907790411186898,
+            0.19380427279563822,
+            0.5146691286870508,
+            0.8453917439228893,
+            0.41235014900054806
+          ]
+        },
+        "neutral": {
+          "all_six": 0.0,
+          "pass_fraction": {
+            "healthy": 0.9969666666666667,
+            "joint": 0.0,
+            "random": 0.9321666666666667,
+            "scene": 0.9932666666666666,
+            "structured": 0.483,
+            "transfer": 0.0
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 0.0,
+            "random": 0.0,
+            "scene": 0.0,
+            "structured": 0.0
+          },
+          "se_pp": [
+            0.5328080777113074,
+            0.16000655405619188,
+            0.19380427279563822,
+            0.5147415058351691,
+            0.8503127959530766,
+            0.41271136234013617
+          ]
+        },
+        "transfer_only": {
+          "all_six": 0.0,
+          "pass_fraction": {
+            "healthy": 0.9969666666666667,
+            "joint": 0.0,
+            "random": 0.9321666666666667,
+            "scene": 0.9932666666666666,
+            "structured": 0.483,
+            "transfer": 1.0
+          },
+          "recipient_delta_pp": {
+            "healthy": 0.0,
+            "persistent": 8.0,
+            "random": 0.0,
+            "scene": 0.0,
+            "structured": 0.0
+          },
+          "se_pp": [
+            0.619507112549969,
+            0.16632216327702423,
+            0.19380427279563822,
+            0.5147415058351691,
+            0.8503127959530766,
+            0.41271136234013617
+          ]
+        }
+      },
+      "seed": 715631,
+      "trials": 30000,
+      "variance_equivalent_n": [
+        2048.0,
+        2048.0,
+        1170.2857142857142,
+        2048.0,
+        2048.0
+      ]
+    }
+  },
+  "local": "mapper",
+  "note": "Normal paired planning approximation with shared-map correlation and assumed ICC. No test outcomes. Sparse safeguards may reduce power. Unseen topologies, columns and repeated-device ICC are extrapolations.",
+  "stats": {
+    "healthy": {
+      "delta_pp": 0.0,
+      "discordance": 0.0,
+      "donor_wins": 120,
+      "effect_se_pp": 0.0,
+      "independent_clusters": 128,
+      "joint_delta_pp": 0.0,
+      "joint_left_pct": 91.015625,
+      "joint_right_pct": 91.015625,
+      "left": 113,
+      "left_pct": 88.28125,
+      "losses": 0,
+      "n": 128,
+      "planning_smoothing": 0.007692307692307693,
+      "right": 113,
+      "right_pct": 88.28125,
+      "ties": 128,
+      "wilson_95_discordance": [
+        0.0,
+        0.02913799589810803
+      ],
+      "wins": 0
+    },
+    "persistent": {
+      "delta_pp": 3.90625,
+      "discordance": 0.0546875,
+      "donor_wins": 216,
+      "effect_se_pp": 1.4410502503294635,
+      "independent_clusters": 256,
+      "joint_delta_pp": 1.953125,
+      "joint_left_pct": 84.9609375,
+      "joint_right_pct": 83.0078125,
+      "left": 219,
+      "left_pct": 85.546875,
+      "losses": 2,
+      "n": 256,
+      "planning_smoothing": 0.05813953488372093,
+      "right": 209,
+      "right_pct": 81.640625,
+      "ties": 242,
+      "wilson_95_discordance": [
+        0.03285198767832931,
+        0.0896903611988328
+      ],
+      "wins": 12
+    },
+    "random": {
+      "delta_pp": 0.390625,
+      "discordance": 0.05078125,
+      "donor_wins": 216,
+      "effect_se_pp": 1.4082068497480213,
+      "independent_clusters": 256,
+      "joint_delta_pp": 0.1953125,
+      "joint_left_pct": 81.640625,
+      "joint_right_pct": 81.4453125,
+      "left": 202,
+      "left_pct": 78.90625,
+      "losses": 6,
+      "n": 256,
+      "planning_smoothing": 0.05426356589147287,
+      "right": 201,
+      "right_pct": 78.515625,
+      "ties": 243,
+      "wilson_95_discordance": [
+        0.029913524810755977,
+        0.08493182712673211
+      ],
+      "wins": 7
+    },
+    "scene": {
+      "delta_pp": 0.78125,
+      "discordance": 0.03125,
+      "donor_wins": 216,
+      "effect_se_pp": 1.1037748589313783,
+      "independent_clusters": 256,
+      "joint_delta_pp": 0.390625,
+      "joint_left_pct": 85.3515625,
+      "joint_right_pct": 84.9609375,
+      "left": 221,
+      "left_pct": 86.328125,
+      "losses": 3,
+      "n": 256,
+      "planning_smoothing": 0.03488372093023256,
+      "right": 219,
+      "right_pct": 85.546875,
+      "ties": 248,
+      "wilson_95_discordance": [
+        0.015918067732609054,
+        0.06044229950650894
+      ],
+      "wins": 5
+    },
+    "structured": {
+      "delta_pp": -3.125,
+      "discordance": 0.078125,
+      "donor_wins": 109,
+      "effect_se_pp": 2.455040056636042,
+      "independent_clusters": 128,
+      "joint_delta_pp": -1.5625,
+      "joint_left_pct": 81.640625,
+      "joint_right_pct": 83.203125,
+      "left": 100,
+      "left_pct": 78.125,
+      "losses": 7,
+      "n": 128,
+      "planning_smoothing": 0.08461538461538462,
+      "right": 104,
+      "right_pct": 81.25,
+      "ties": 118,
+      "wilson_95_discordance": [
+        0.04298691065341302,
+        0.13784827338561562
+      ],
+      "wins": 3
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "environment": {
+    "blas": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+    "numpy": "2.3.5",
+    "platform": "Windows-11-10.0.28120-SP0",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "groups": "6e6e10a025cc34ad85fa23325944c2ede92833daa8d77495d8f82eb964b34d88",
+  "inputs": {
+    "parallax/followup.py": "60f63fa58d8223995f70963ddd9abbb364baf47c2a50bd78948aef526dd8376d",
+    "parallax/reverse.py": "b653203a9f83f16c6ba1e413fdd3883907b066a2358dacb3691d0f993face66c",
+    "parallax/reverse_policy.py": "7da94d07a59ef4b8eeb6cdb94241cf04e8b46bc0f09e32cb3efa2a247e81f1cc",
+    "supplement/reverse-plan.json": "ed38eb80126f40664c45771765485b9563bc18d0e878f3f56157572cb55a2f9a"
+  },
+  "lock": "348c46129174a52f266da918e1d50db5d66addf21f2063caf95492d46d8699a1",
+  "parameters": {
+    "arms": [
+      "raw",
+      "local",
+      "column",
+      "trust",
+      "immediate",
+      "delayed",
+      "axis",
+      "benefit",
+      "true_mask"
+    ],
+    "column": 64,
+    "conditions": "Ordinary pairs include retained and randomly replaced sensors. Structured comparisons swap complementary rows or columns. Healthy donors and targets are fault free.",
+    "diagnostics": "No hypothesis tests. Matched mission gains, losses and equal-cluster means. The true mask is privileged. The exact APEX stripe diagnostic is an out-of-family control under five-cell faults.",
+    "healthy": 128,
+    "mapping": "source is the APEX layout seed and target the PICO layout seed, kept for consistent hashing. Mission direction reversed. Use the PICO command and public observation only at the donor, then the APEX occupancy, beacon and executed movement only at the receiver. One final packet per source.",
+    "ordinary": 512,
+    "repeats": 4,
+    "row": 16,
+    "schema": "parallax/1",
+    "seed": 517033891,
+    "stage": "Exploratory reverse PICO to APEX, new independent input draws after both frozen profiles."
+  },
+  "parents": {
+    "confirm-audit.json": "1bc00e2ae3d08c84f9008a1f0c8409ecb33465d2dc4889720ec5327c3aedc31e",
+    "confirm-results.json": "5b1ad2d313b113f36b51cb456a9c82dfa37e1a459d06189b31f0850211c404a7",
+    "replication-audit.json": "b57249a56a68e7590242fcdeb3dff97bcb3cb7f97b52eb23df52dce591f86c91",
+    "replication-results.json": "42eb2e83b72f9c26d6a678a0a2225dfb95b5d615ab25c7fcdcc05812d05dc363"
+  },
+  "profile": "reverse",
+  "schema": "parallax/1",
+  "shard_size": 12,
+  "shards": 80,
+  "stage": "supplement"
+}

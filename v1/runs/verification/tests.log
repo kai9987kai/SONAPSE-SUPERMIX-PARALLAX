@@ -1,0 +1,69 @@
+test_budgets (test_controller.Interface.test_budgets) ... ok
+test_external (test_controller.Interface.test_external) ... ok
+test_fallback (test_controller.Interface.test_fallback) ... ok
+test_instant_conflict (test_controller.Interface.test_instant_conflict) ... ok
+test_noninterference (test_controller.Interface.test_noninterference) ... ok
+test_prefix_fact_and_state (test_controller.Interface.test_prefix_fact_and_state) ... ok
+test_sender_directions_and_baseline (test_controller.Interface.test_sender_directions_and_baseline) ... ok
+test_timing (test_controller.Interface.test_timing) ... ok
+test_unreliable_and_change (test_controller.Interface.test_unreliable_and_change) ... ok
+test_all_eligible_decisions_and_export (test_counterfactual.TrainingEvidence.test_all_eligible_decisions_and_export) ... ok
+test_actual_candidate_prefix_and_reset (test_extensions.Supplementary.test_actual_candidate_prefix_and_reset) ... ok
+test_apex_factual_odometry_and_null (test_extensions.Supplementary.test_apex_factual_odometry_and_null) ... ok
+test_exchange_gate_uses_only_prefix (test_extensions.Supplementary.test_exchange_gate_uses_only_prefix) ... ok
+test_external_storage (test_extensions.Supplementary.test_external_storage) ... ok
+test_message_assignment (test_extensions.Supplementary.test_message_assignment) ... ok
+test_paid_speech_has_a_real_effect (test_extensions.Supplementary.test_paid_speech_has_a_real_effect) ... ok
+test_pico_command_without_motion_or_extra_view (test_extensions.Supplementary.test_pico_command_without_motion_or_extra_view) ... ok
+test_resource_pair (test_extensions.Supplementary.test_resource_pair) ... ok
+test_training_counts (test_extensions.Supplementary.test_training_counts) ... ok
+test_bounded (test_geometry.Geometry.test_bounded) ... ok
+test_change_missing_and_age (test_geometry.Geometry.test_change_missing_and_age) ... ok
+test_parser (test_geometry.Geometry.test_parser) ... ok
+test_resource_check (test_geometry.Geometry.test_resource_check) ... ok
+test_row_column (test_geometry.Geometry.test_row_column) ... ok
+test_three (test_geometry.Geometry.test_three) ... ok
+test_twin_transcripts (test_geometry.Geometry.test_twin_transcripts) ... ok
+test_invalid_stage (test_independent.SecondImplementation.test_invalid_stage) ... ok
+test_linked_histograms_and_guards (test_independent.SecondImplementation.test_linked_histograms_and_guards) ... ok
+test_symmetric_interval (test_independent.SecondImplementation.test_symmetric_interval) ... ok
+test_analytic (test_inference.Inference.test_analytic) ... ok
+test_cold_start (test_inference.Inference.test_cold_start) ... ok
+test_damage (test_inference.Inference.test_damage) ... ok
+test_integer_models (test_inference.Inference.test_integer_models) ... ok
+test_intervention (test_inference.Inference.test_intervention) ... ok
+test_matched_draws (test_inference.Inference.test_matched_draws) ... ok
+test_events (test_jobs.Jobs.test_events) ... ok
+test_exclusions (test_jobs.Jobs.test_exclusions) ... ok
+test_interrupt_shards (test_jobs.Jobs.test_interrupt_shards) ... mini test shards 0 / 2 workers 1
+mini test 1 / 2 0.1 s
+mini test shards 1 / 2 workers 1
+mini test 2 / 2 0.3 s
+mini test shards 0 / 2 workers 2
+mini test 1 / 2 0.5 s
+mini test 2 / 2 0.7 s
+ok
+test_uploads (test_jobs.Jobs.test_uploads) ... ok
+test_exact_roster (test_protocol.LockedEngine.test_exact_roster) ... ok
+test_scorer_imports (test_protocol.LockedEngine.test_scorer_imports) ... ok
+test_commitment_catches_different_commands_despite_equal_totals (test_publication.ReplayCommitmentTests.test_commitment_catches_different_commands_despite_equal_totals) ... ok
+test_identity_and_totals (test_publication.ReplayCommitmentTests.test_identity_and_totals) ... ok
+test_malformed_shadow_cost_only_for_first_condition (test_publication.ReplayCommitmentTests.test_malformed_shadow_cost_only_for_first_condition) ... ok
+test_missing_and_duplicate_rejected (test_publication.ReplayCommitmentTests.test_missing_and_duplicate_rejected) ... ok
+test_signed_units_and_counts (test_publication.TranscriptionTests.test_signed_units_and_counts) ... ok
+test_assignment_against_python_integers (test_recount.RecountTests.test_assignment_against_python_integers) ... ok
+test_independent_short_packet (test_recount.RecountTests.test_independent_short_packet) ... ok
+test_paid_but_unchanged_move (test_recount.RecountTests.test_paid_but_unchanged_move) ... ok
+test_recount_rejects_corrupted_pair (test_recount.RecountTests.test_recount_rejects_corrupted_pair) ... ok
+test_twin_preserves_packet (test_recount.RecountTests.test_twin_preserves_packet) ... ok
+test_all_vendored_objects (test_verification.Verification.test_all_vendored_objects) ... ok
+test_erased_frontier (test_verification.Verification.test_erased_frontier) ... ok
+test_full_control_fields (test_verification.Verification.test_full_control_fields) ... ok
+test_independent_donor (test_verification.Verification.test_independent_donor) ... ok
+test_independent_sensor_and_movement (test_verification.Verification.test_independent_sensor_and_movement) ... ok
+test_release_members_and_extraction (test_verification.Verification.test_release_members_and_extraction) ... ok
+
+----------------------------------------------------------------------
+Ran 57 tests in 38.656s
+
+OK

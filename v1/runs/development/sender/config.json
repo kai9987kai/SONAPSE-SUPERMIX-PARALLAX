@@ -1,0 +1,50 @@
+{
+  "donors": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+  "engine": {
+    "parallax/__init__.py": "dda3508405d302afac6e9c12d6e4dc7b28951cd8670d4a0822d289815ecd5553",
+    "parallax/adapters.py": "d53ab5e711e68067a1cddb20cc227815a6add3b5a478f211f8ec3b4ab1acfc48",
+    "parallax/controls.py": "982054815bc2752d1b12c302b9af1ccbe9d250b54ac8599ed22c86e7783b4545",
+    "parallax/evidence.py": "c108cb9d742fb4b9ff59f9c7b402864da9fadc45c65b68f254c990fadd723893",
+    "parallax/io.py": "b9f31885d83ca3a461d3230262c4b1c26e0cd4271563df1f4c922a48bad6bb43",
+    "parallax/jobs.py": "27f6f9e0e1e0feba6a45afb249fbccce73f4623524cdc20e882599635d77b6fe",
+    "parallax/memory.py": "2431e789f85924d956def69c7de25b532638df6b49e86e3cc4d9db5d5703af63",
+    "parallax/packet.py": "62bf4e8cd8abc1c642d0e0d87cdee840effb2f95575f9d23e688088afe097944",
+    "parallax/partition.py": "db89ca2a3da12621f3c0a5586007bfcf4d5ac99221f0600aa6f900053cab7dfc",
+    "parallax/runner.py": "5758b09953370d0a9810efaacb87a454b010d32fd6dd04099009b57b7e963445",
+    "parallax/selector.py": "c83b40848976531a9d3fd160e988d2bf645821878fe1397d355aede18490fdfa",
+    "parallax/worlds.py": "ec2818a1eb1ad4a0f5e49ee5102e92dba4dc7245c56b2a6ede2b4be2f45e28a1",
+    "upstream/Pico2-Prometheus/subset.json": "ce6914bb23644e2ef49f968be078b8d18d2fc84f0745ec561e2909e717940ba2",
+    "upstream/SONAPSE-AXIOM/subset.json": "1f2156f8aca43eeba39c5b76fcdd2556e6b88dd3d33dc6768a178c04a3d2b66a",
+    "upstream/SONAPSE-PICO-ASCENT/subset.json": "e7bef1bf453ed5754414787261f8d8dcc8af7e4df93d45a31ab7c12c26026ac6",
+    "upstream/SONAPSE-SUPERMIX-AION/subset.json": "e931d8993b4ce8fffb2be8f5c33cd048783db6d912e379dfd7462ee6a69f18fb",
+    "upstream/SONAPSE-SUPERMIX-APEX/subset.json": "7de24c84c700870e63ccab20156c3ec15de18b270fcde60e33792c801a5dc3de"
+  },
+  "environment": {
+    "blas": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+    "numpy": "2.3.5",
+    "platform": "Windows-11-10.0.28120-SP0",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "extra": true,
+  "fallback": "ES",
+  "groups": "245d775a0200471fb22287147edf54f0b5bbbcc0322e87847e60c8418d360372",
+  "lock": null,
+  "methods": [],
+  "models": {
+    "others": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "receiver": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453",
+    "sender": "73400418a90b136e552723104f1265dd8ade809c475faf9e8b8ffca26e88d224"
+  },
+  "pilot": "af1b37f317984d6c78f3da6c134574475c964047696dcfb1665e43e57e321531",
+  "profile": "development",
+  "schema": "parallax/1",
+  "shard_size": 16,
+  "shards": 32,
+  "stage": "sender"
+}

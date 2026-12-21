@@ -1,0 +1,92 @@
+[
+  {
+    "repo": "SONAPSE-SUPERMIX-APEX",
+    "path": "LICENSE",
+    "ref": "9c710e9fd63c5dfece9331b2651b203eb7893839",
+    "sha": "e9a59ed6c929f087ebcf6b48f6c4dafb86983490",
+    "src": "apex/LICENSE",
+    "sha256": "4ed0c45ad96f7c4ac3c75ae9057f34fbfdb9fe6d23929c4a65da03d7172ac8ba",
+    "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-APEX/blob/9c710e9fd63c5dfece9331b2651b203eb7893839/LICENSE"
+  },
+  {
+    "repo": "SONAPSE-SUPERMIX-APEX",
+    "path": "apex/memory.py",
+    "ref": "9c710e9fd63c5dfece9331b2651b203eb7893839",
+    "sha": "e853bbd72d222b9bf32727f16db6844f249a74e7",
+    "src": "apex/memory.py",
+    "sha256": "1517c9619561f929d23b3de30bee9a076e3ff137fa779b7f58e3ffe977eef347",
+    "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-APEX/blob/9c710e9fd63c5dfece9331b2651b203eb7893839/apex/memory.py"
+  },
+  {
+    "repo": "SONAPSE-SUPERMIX-APEX",
+    "path": "apex/runtime.py",
+    "ref": "9c710e9fd63c5dfece9331b2651b203eb7893839",
+    "sha": "e0ed0bb598cfebf939a0dabd9b9d314d3847abff",
+    "src": "apex/runtime.py",
+    "sha256": "80cb1e7286011e2851e25f3b9134da83f2856ec3e8148c05453cf1f029c46602",
+    "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-APEX/blob/9c710e9fd63c5dfece9331b2651b203eb7893839/apex/runtime.py"
+  },
+  {
+    "repo": "SONAPSE-SUPERMIX-APEX",
+    "path": "models/gru-11/w4.apex",
+    "ref": "9c710e9fd63c5dfece9331b2651b203eb7893839",
+    "sha": "35eebe406d30ad5d2fcd07cf9e85efdaf29bbfc1",
+    "src": "apex/w4.apex",
+    "sha256": "73400418a90b136e552723104f1265dd8ade809c475faf9e8b8ffca26e88d224",
+    "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-APEX/blob/9c710e9fd63c5dfece9331b2651b203eb7893839/models/gru-11/w4.apex"
+  },
+  {
+    "repo": "SONAPSE-SUPERMIX-APEX",
+    "path": "apex/world.py",
+    "ref": "9c710e9fd63c5dfece9331b2651b203eb7893839",
+    "sha": "12516501e0e04830feef7b14af20afa245426f91",
+    "src": "apex/world.py",
+    "sha256": "422020adb94f02af32d3585bbf2b6e66256fe9f2c6eb64bdd10bdfb79210c69b",
+    "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-APEX/blob/9c710e9fd63c5dfece9331b2651b203eb7893839/apex/world.py"
+  },
+  {
+    "repo": "SONAPSE-PICO-ASCENT",
+    "path": "models/students/core28_v1.pico",
+    "ref": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+    "sha": "0b0c05183f4b898ae35896927f1bd0f8dbf051de",
+    "src": "ascent/core28_v1.pico",
+    "sha256": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453",
+    "url": "https://github.com/kai9987kai/SONAPSE-PICO-ASCENT/blob/81e0e51669c0667c80bf7016ff7dccf004269fb9/models/students/core28_v1.pico"
+  },
+  {
+    "repo": "SONAPSE-PICO-ASCENT",
+    "path": "src/ascent/env.py",
+    "ref": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+    "sha": "e981679947bfe19bde3a8213837121136e743ae8",
+    "src": "ascent/env.py",
+    "sha256": "2a34fbe373154d9783747b69d6fbb0c2b6eb7cc1e36783a2282a51d7729b6c2d",
+    "url": "https://github.com/kai9987kai/SONAPSE-PICO-ASCENT/blob/81e0e51669c0667c80bf7016ff7dccf004269fb9/src/ascent/env.py"
+  },
+  {
+    "repo": "SONAPSE-PICO-ASCENT",
+    "path": "LICENSE",
+    "ref": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+    "sha": "45cc0fd239f84c34324b69e94a9fcab9f7c7cf0a",
+    "src": "ascent/LICENSE",
+    "sha256": "902f669d9a849fbba13d8e38e6b57320501796294ec983c318d83216b422600e",
+    "url": "https://github.com/kai9987kai/SONAPSE-PICO-ASCENT/blob/81e0e51669c0667c80bf7016ff7dccf004269fb9/LICENSE"
+  },
+  {
+    "repo": "SONAPSE-PICO-ASCENT",
+    "path": "src/ascent/pico.py",
+    "ref": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+    "sha": "161fae1c12d01cff35cd24996df7c5043957fa8a",
+    "src": "ascent/pico.py",
+    "sha256": "c29fe78377a5b9352a10ea4484e2228c1b6da4847a672b1794cf1f2fd5619a79",
+    "url": "https://github.com/kai9987kai/SONAPSE-PICO-ASCENT/blob/81e0e51669c0667c80bf7016ff7dccf004269fb9/src/ascent/pico.py"
+  },
+  {
+    "repo": "SONAPSE-PICO-ASCENT",
+    "path": "src/ascent/policy.py",
+    "ref": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+    "sha": "67c879fb9e5e75ff310b95b4d2562c1592540b30",
+    "src": "ascent/policy.py",
+    "sha256": "af388364a6e106e7af0409371f000b41edccde5992a11c14fd7132665c71bd37",
+    "url": "https://github.com/kai9987kai/SONAPSE-PICO-ASCENT/blob/81e0e51669c0667c80bf7016ff7dccf004269fb9/src/ascent/policy.py"
+  }
+]

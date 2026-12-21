@@ -1,0 +1,24 @@
+{
+  "bytes": 5961,
+  "count": 128,
+  "cpu_s": 1.578125,
+  "end": "2026-12-21T12:41:53+00:00",
+  "exceptions": [],
+  "key": "d9f77def1616961093eb199b52bbbca3caa5a135040b2450adaa7a9831aaaa19",
+  "last_start": "2026-12-21T12:41:51+00:00",
+  "last_wall_s": 1.9530000000086147,
+  "schema": "parallax/1",
+  "shards": [
+    "44fd01b900dc226b7472e5c4db2ba16cd64220e7b5414b7e6e8f23dad3874558",
+    "3c0e527dc1129a7f5363f133d2c95cdb381c6bba6044f91d30eb7e190d419ec9",
+    "3cc2dc9b570f1a19d8d6dc24c5d2604a3fc78388048e60af4e1a5809ba9bab56",
+    "087cf2c41dad0b3cac5e0becc1aafbe3fda5da837a123266c6c9ec56f3aa8ed7",
+    "5733e90087d02ec465aba88229ff5ba676033deb80961b87d99c38c42b0e12b1",
+    "63592fb62ea0fd15041ba3f4feac381f153c0bef9d8a508f72571e8e0a990aa4",
+    "0d94bf022ebaa6db34b7b5d6936a54bd8952d3d2bdaade800d7a62c88146922e",
+    "a81d4ea009734fb6ab420380a8d68ab0c97a001bb5647b24fb0076b4c538d886"
+  ],
+  "start": "2026-12-21T12:41:51+00:00",
+  "worker_s": 1.6550000000279397,
+  "workers_last": 1
+}

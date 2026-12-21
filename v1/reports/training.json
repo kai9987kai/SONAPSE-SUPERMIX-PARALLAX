@@ -1,0 +1,57 @@
+{
+  "features": [
+    "age",
+    "ticks_left",
+    "budget",
+    "axis_v",
+    "axis_h",
+    "conflicts",
+    "repeats",
+    "free_local",
+    "free_advice",
+    "new_axis",
+    "residual",
+    "task_cost",
+    "gain",
+    "is_local",
+    "is_advice",
+    "local_margin",
+    "advice_margin",
+    "resource_exit",
+    "exit_disputes",
+    "action_agrees"
+  ],
+  "fit_groups": 89,
+  "fit_seconds": 1.2030000000086147,
+  "seeds": [
+    167,
+    271,
+    379,
+    487,
+    593
+  ],
+  "sizes": {
+    "linear": {
+      "bytes": 48,
+      "sha256": "9599887646991a3dc730091aca568898865a638a200ae16bb5e247290d909b2a"
+    },
+    "mlp": {
+      "bytes": 671,
+      "sha256": "9764a15080c4089b104b0eb26d3819f02a29916254299156bef7c64444b350c5"
+    },
+    "prior": {
+      "bytes": 6,
+      "sha256": "b544ebd547dd72b4601cb713b51fdf7f03a586aa79449a9cfc601deb0209185b"
+    },
+    "shuffled": {
+      "bytes": 48,
+      "sha256": "68894391e27319ce02a177b8c7005ddca8a460b72c664a05a2db8c2a056f3b07"
+    },
+    "tree": {
+      "bytes": 116,
+      "sha256": "e3b59f3e808a7e4bd353f2526d915db190056163cfbc5471e64c0a63fdf74995"
+    }
+  },
+  "source_hash": "232be88f3a0f4e9867d8575528f249b30d194b9f2804e03496993ba28ca8f2a2",
+  "training_samples": 648
+}

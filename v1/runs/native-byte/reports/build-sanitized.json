@@ -1,0 +1,105 @@
+{
+  "binary_bytes": 12800,
+  "binary_sha256": "e6bdbf2a7a918a4e070bf45482648c3cc8dc9d274c4a34145508a02980fe4460",
+  "commands": [
+    [
+      "C:\\Program Files\\LLVM\\bin\\llvm-dlltool.exe",
+      "-m",
+      "i386:x86-64",
+      "-d",
+      "ucrtbase.def",
+      "-l",
+      "ucrtbase.lib"
+    ],
+    [
+      "C:\\Program Files\\LLVM\\bin\\clang.exe",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-O2",
+      "-ffp-contract=off",
+      "-fstack-usage",
+      "-fsanitize=undefined,bounds",
+      "-fsanitize-trap=all",
+      "--target=x86_64-pc-windows-msvc",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-fno-stack-protector",
+      "-DPX_FREESTANDING",
+      "-c",
+      "../native/parallax.c",
+      "-o",
+      "sanitized0.obj"
+    ],
+    [
+      "C:\\Program Files\\LLVM\\bin\\lld-link.exe",
+      "/dll",
+      "/machine:x64",
+      "/noentry",
+      "/nodefaultlib",
+      "/timestamp:0",
+      "/out:sanitized.dll",
+      "sanitized0.obj",
+      "ucrtbase.lib"
+    ],
+    [
+      "C:\\Program Files\\LLVM\\bin\\llvm-size.exe",
+      "-A",
+      "sanitized.dll"
+    ],
+    [
+      "C:\\Program Files\\LLVM\\bin\\clang.exe",
+      "--version"
+    ]
+  ],
+  "compiler": "clang version 23.1.6 (https://github.com/llvm/llvm-project 5b10d2d74929eae78912771222c9855af97496f4)",
+  "flags": [
+    "-std=c99",
+    "-Wall",
+    "-Wextra",
+    "-Wpedantic",
+    "-Werror",
+    "-O2",
+    "-ffp-contract=off",
+    "-fstack-usage",
+    "-fsanitize=undefined,bounds",
+    "-fsanitize-trap=all",
+    "--target=x86_64-pc-windows-msvc",
+    "-ffreestanding",
+    "-fno-builtin",
+    "-fno-stack-protector",
+    "-DPX_FREESTANDING"
+  ],
+  "sections": {
+    ".data": 0,
+    ".rdata": 641,
+    ".text": 10502
+  },
+  "source": {
+    "parallax.c": "2ff7f3a13fc846bef4ff6f5e31734b48297f1d0e6702bf35d466413ec21a3e17",
+    "parallax.h": "a8eb7b6151dc6cf752dae634efff2731c57dfa45244c451905bc98d2ee6d56ad"
+  },
+  "stack": {
+    "forward": 312,
+    "half": 0,
+    "linear_input": 16,
+    "local_mask": 120,
+    "matrix": 56,
+    "px_copy": 0,
+    "px_decode": 0,
+    "px_encode": 0,
+    "px_finish": 0,
+    "px_init": 56,
+    "px_observe": 56,
+    "px_replay": 152,
+    "px_reset": 72,
+    "px_sender_init": 40,
+    "px_size": 0,
+    "px_step": 216,
+    "px_unpack": 104,
+    "select_move": 128,
+    "update": 64
+  }
+}

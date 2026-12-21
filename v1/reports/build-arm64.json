@@ -1,0 +1,148 @@
+{
+  "commands": [
+    [
+      "clang",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-O2",
+      "-ffp-contract=off",
+      "-fstack-usage",
+      "--target=aarch64-pc-windows-msvc",
+      "-ffreestanding",
+      "-DPX_FREESTANDING",
+      "-c",
+      "../../native/parallax.c",
+      "-o",
+      "parallax.obj"
+    ],
+    [
+      "clang",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-O2",
+      "-ffp-contract=off",
+      "-fstack-usage",
+      "--target=aarch64-pc-windows-msvc",
+      "-ffreestanding",
+      "-DPX_FREESTANDING",
+      "-c",
+      "../../native/bench.c",
+      "-o",
+      "bench.obj"
+    ],
+    [
+      "clang",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-O2",
+      "-ffp-contract=off",
+      "-fstack-usage",
+      "--target=aarch64-pc-windows-msvc",
+      "-ffreestanding",
+      "-DPX_FREESTANDING",
+      "-c",
+      "../../native/windows_probe.c",
+      "-o",
+      "windows_probe.obj"
+    ],
+    [
+      "llvm-dlltool",
+      "-m",
+      "arm64",
+      "-d",
+      "ucrtbase.def",
+      "-l",
+      "ucrtbase.lib"
+    ],
+    [
+      "llvm-dlltool",
+      "-m",
+      "arm64",
+      "-d",
+      "kernel32.def",
+      "-l",
+      "kernel32.lib"
+    ],
+    [
+      "lld-link",
+      "/machine:arm64",
+      "/dll",
+      "/noentry",
+      "/nodefaultlib",
+      "/timestamp:0",
+      "/out:controller.dll",
+      "parallax.obj",
+      "ucrtbase.lib"
+    ],
+    [
+      "lld-link",
+      "/machine:arm64",
+      "/entry:px_entry",
+      "/subsystem:console",
+      "/nodefaultlib",
+      "/timestamp:0",
+      "/out:probe.exe",
+      "parallax.obj",
+      "bench.obj",
+      "windows_probe.obj",
+      "ucrtbase.lib",
+      "kernel32.lib"
+    ],
+    [
+      "llvm-size",
+      "-A",
+      "controller.dll"
+    ],
+    [
+      "clang",
+      "--version"
+    ]
+  ],
+  "compiler": "clang version 23.1.6 (https://github.com/llvm/llvm-project 5b10d2d74929eae78912771222c9855af97496f4)",
+  "dll": "dcbe1d34c19db8144613700458ff12e9e68c2ac60f8fc9dda4eeac3fddd0a85d",
+  "dll_bytes": 10752,
+  "machine": "0xaa64",
+  "probe": "de7236938a2deafa309bfb08fe18826bbb0e1d7405f9e1a4248b6141de92eb3b",
+  "sections": {
+    ".data": 0,
+    ".rdata": 705,
+    ".text": 8356
+  },
+  "source": {
+    "bench.c": "a6d5aa53765b4b902ba87120a9a8d401d6a17a37110fc4c8977abf7fb0b7cc10",
+    "parallax.c": "a54dfaaf34c97d8acc5c63bf437e40103963b2f7c2b7ec5e257f49a00cab8893",
+    "parallax.h": "d4060e40b18450eac93d0086a82f198c9043b0e30527e401300fa490a46a81d8",
+    "windows_probe.c": "66055b78b5450a25b57ed4afbe277c8944683967b4bf934b9588aa1f9e08aeb7"
+  },
+  "stack": {
+    "forward": 96,
+    "half": 0,
+    "linear_input": 0,
+    "local_mask": 96,
+    "matrix": 0,
+    "px_copy": 0,
+    "px_decode": 0,
+    "px_encode": 0,
+    "px_finish": 0,
+    "px_init": 32,
+    "px_observe": 16,
+    "px_replay": 144,
+    "px_reset": 48,
+    "px_sender_init": 16,
+    "px_size": 0,
+    "px_step": 112,
+    "px_unpack": 48,
+    "recurrent": 0,
+    "select_move": 144,
+    "update": 0
+  }
+}

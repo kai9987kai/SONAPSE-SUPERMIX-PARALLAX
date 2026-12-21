@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "calls": 37748,
+    "conditions": 38,
+    "receivers": 760,
+    "sender_ticks": 437,
+    "senders": 16,
+    "ticks": 40844
+  },
+  "cpu_s": 10.453125,
+  "end": "2026-12-21T15:12:17+00:00",
+  "groups": [
+    1920,
+    1921,
+    1922,
+    1923,
+    1924,
+    1925,
+    1926,
+    1927,
+    1928,
+    1929,
+    1930,
+    1931,
+    1932,
+    1933,
+    1934,
+    1935
+  ],
+  "index": 120,
+  "key": "006f9a5f3727d19fba27e7de045ba3dbcaaf5e4265cf9bac31e2db1bccbdbb6a",
+  "matched": "360a96b786a0638c48d3afbc7b89d45d8de6b6633de5fd79b2cd4fd1d71cc37d",
+  "seconds": 19.546999999991385,
+  "start": "2026-12-21T15:11:58+00:00"
+}

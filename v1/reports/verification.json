@@ -1,0 +1,330 @@
+{
+  "checks": {
+    "browser": "9e126d15ea3cbaf2f1781e30f38723349d504a3ecc8187cd88968e80cb952569",
+    "docs": {
+      "NEGATIVE_RESULTS.md": {
+        "local_paths": 12,
+        "sha256": "0a45a8be24c70ad5ee939f9f35a65fe1fe8f6dd62baf354b9822f05d5f611ad7"
+      },
+      "PROTOCOL.md": {
+        "local_paths": 19,
+        "sha256": "c188a650492845faabfc8b5d919ce01873ab177e66f3592b5ae8c7b207d5df90"
+      },
+      "README.md": {
+        "local_paths": 57,
+        "sha256": "8af82df09687e247a3e4c0d0eea8c5a6664a63cbfc76fabe9263729eb85640d1"
+      },
+      "REPORT.md": {
+        "local_paths": 20,
+        "sha256": "bc0e5a92e430fdd8e2cf1ae459f411a2e36c9c1d81e52eb20c68f40136973afa"
+      },
+      "UPSTREAM_NOTICES.md": {
+        "local_paths": 20,
+        "sha256": "f3f7e4f3ff05441df4fdcb9008fe2ce06df96c4bc76d3829169f821a4ca2d58b"
+      },
+      "VERDICT.md": {
+        "local_paths": 12,
+        "sha256": "2a01a977dc70c515b743d2979f5ac4e19ac09b33986ab7cb6a3c3ad7e6983f3a"
+      },
+      "export/c99/verify/README.md": {
+        "local_paths": 3,
+        "sha256": "87cb7346b43db1f1a89f529d843d3841726052c205af0919b29aa6dcb1628efc"
+      },
+      "native/README.md": {
+        "local_paths": 21,
+        "sha256": "39f051139eab9818a7d27a850d980cdb181ff593118494d5821591e8142631cc"
+      },
+      "reports/COMPARISONS.md": {
+        "local_paths": 6,
+        "sha256": "c8307e2826d20120cb9768632f653471f905bf979e962c3bee1a82e071ac4b59"
+      },
+      "reports/DATA_GUIDE.md": {
+        "local_paths": 11,
+        "sha256": "da13957e9248b2562385124af3a54bee70e1ab9e383492e2e4dd9e0d88efdfb3"
+      },
+      "reports/EXCHANGE_METHODS.md": {
+        "local_paths": 3,
+        "sha256": "e5ddfb54e30417cb40afd9ad2fed50c66b4f410d4e5df793dbab868c71feea9d"
+      },
+      "reports/EXTENSIONS.md": {
+        "local_paths": 23,
+        "sha256": "0da2ece6d7afc440af7c580b82279fa393d70c4f79eee38849595fff46f3a6e5"
+      },
+      "reports/MECHANISMS.md": {
+        "local_paths": 18,
+        "sha256": "abea516c0092628cf61afcb879a657887c998cb205432ad897720512a276e8d0"
+      },
+      "reports/PILOT.md": {
+        "local_paths": 10,
+        "sha256": "b1316bf2bca9689fb3ebb49fd4224588cef751f6760651a9e68df2788d819395"
+      },
+      "reports/RELATED_WORK.md": {
+        "local_paths": 4,
+        "sha256": "67e640056cf10bc4e156f5e7073fd4e0bd1afac90fd9168d593e4c7654769da1"
+      },
+      "reports/VALIDATION.md": {
+        "local_paths": 44,
+        "sha256": "801de85cdd26b3a8ffd0bc896617cad80ed7974c59ccfd123d47bc51892f2170"
+      },
+      "runs/history/README.md": {
+        "local_paths": 6,
+        "sha256": "6d6d15b850bff9df099ab8289014d2682387f87466c94f75baf9f65471723c09"
+      }
+    },
+    "frames": "153a063223cf6d491856b2920beb756f215f43d08731e0f37df94c5f1ee83f0d",
+    "native": "b72616e349e949a837fbac13d892e9f238ba309d5c0857827fe761efcf46b034",
+    "portable": {
+      "sha256": "87a73652d8a952dc83a1efee8e39822d8195ada1177ab6376bf3e5934b31d3df",
+      "ticks": 3240,
+      "vectors": "d7ce72dccde5547394c545f0fb8ea2bb4dc7e1118d1fbde6720fb1ea692d1d08"
+    },
+    "profiles": {
+      "confirm": 634880,
+      "development": 111360,
+      "profile": 13120,
+      "replication": 25984,
+      "smoke": 1760
+    },
+    "replay": {
+      "confirm": {
+        "alternate": {
+          "counts": {
+            "calls": 27040306,
+            "conditions": 31744,
+            "receivers": 634880,
+            "sender_ticks": 352427,
+            "senders": 14336,
+            "ticks": 29211530
+          },
+          "markers": 896,
+          "source": "11f2a0a7647cffa3c5f187a75270e5d90a0872409044a9c3bca41d06e9847723"
+        },
+        "native": {
+          "counts": {
+            "benefit_episodes": 31753,
+            "benefit_ticks": 1381688,
+            "calls": 1511734,
+            "malformed_fallback": 9,
+            "mapper_episodes": 31744,
+            "mapper_ticks": 1378013,
+            "packet_use_ticks": 130046,
+            "probes": 4619,
+            "rejections": 18490,
+            "sender_packets": 14336,
+            "sender_ticks": 352427,
+            "snapshots": 63497,
+            "ticks": 2759701,
+            "wins": 46445
+          },
+          "markers": 224,
+          "maxima": {
+            "arm64": {
+              "hidden_abs": 9.924173355102539e-06,
+              "logits_abs": 1.621246337890625e-05
+            },
+            "x64": {
+              "hidden_abs": 1.621246337890625e-05,
+              "logits_abs": 1.52587890625e-05
+            }
+          }
+        }
+      },
+      "development": {
+        "native": {
+          "counts": {
+            "benefit_episodes": 1609,
+            "benefit_ticks": 68418,
+            "calls": 73363,
+            "malformed_fallback": 9,
+            "mapper_episodes": 1600,
+            "mapper_ticks": 68337,
+            "packet_use_ticks": 4945,
+            "probes": 193,
+            "rejections": 976,
+            "sender_packets": 512,
+            "sender_ticks": 12133,
+            "snapshots": 3209,
+            "ticks": 136755,
+            "wins": 2370
+          },
+          "markers": 8,
+          "maxima": {
+            "arm64": {
+              "hidden_abs": 2.9355287551879883e-06,
+              "logits_abs": 5.066394805908203e-06
+            },
+            "x64": {
+              "hidden_abs": 3.933906555175781e-06,
+              "logits_abs": 9.655952453613281e-06
+            }
+          }
+        }
+      },
+      "replication": {
+        "alternate": {
+          "counts": {
+            "calls": 1002412,
+            "conditions": 3712,
+            "receivers": 25984,
+            "sender_ticks": 38130,
+            "senders": 1536,
+            "ticks": 1183152
+          },
+          "markers": 96,
+          "source": "9a299e94a8de703f8b3fff192e2655215ed869ccccae6c8862e41b88062dd1a2"
+        },
+        "native": {
+          "counts": {
+            "benefit_episodes": 3721,
+            "benefit_ticks": 161910,
+            "calls": 176514,
+            "malformed_fallback": 9,
+            "mapper_episodes": 3712,
+            "mapper_ticks": 161597,
+            "packet_use_ticks": 14604,
+            "probes": 526,
+            "rejections": 2109,
+            "sender_packets": 1536,
+            "sender_ticks": 38130,
+            "snapshots": 7433,
+            "ticks": 323507,
+            "wins": 5403
+          },
+          "markers": 24,
+          "maxima": {
+            "arm64": {
+              "hidden_abs": 6.735324859619141e-06,
+              "logits_abs": 1.33514404296875e-05
+            },
+            "x64": {
+              "hidden_abs": 2.9206275939941406e-06,
+              "logits_abs": 8.58306884765625e-06
+            }
+          }
+        }
+      }
+    },
+    "source": "fcbbeb3b166b4f9d4f4f93b6fb19209c408e18d7dd33988cde1f0a1343a516f6",
+    "tables": {
+      "checked": {
+        "NEGATIVE_RESULTS.md": {
+          "rows": 12,
+          "sha256": "0a45a8be24c70ad5ee939f9f35a65fe1fe8f6dd62baf354b9822f05d5f611ad7",
+          "tables": 2
+        },
+        "VERDICT.md": {
+          "rows": 12,
+          "sha256": "2a01a977dc70c515b743d2979f5ac4e19ac09b33986ab7cb6a3c3ad7e6983f3a",
+          "tables": 2
+        },
+        "reports/EXTENSIONS.md": {
+          "rows": 35,
+          "sha256": "0da2ece6d7afc440af7c580b82279fa393d70c4f79eee38849595fff46f3a6e5",
+          "tables": 4
+        },
+        "reports/MECHANISMS.md": {
+          "rows": 42,
+          "sha256": "abea516c0092628cf61afcb879a657887c998cb205432ad897720512a276e8d0",
+          "tables": 4
+        }
+      },
+      "counts": {
+        "numbers": 614,
+        "rows": 101,
+        "text": 40
+      },
+      "scope": "Transcription and rounding of table data, excluding prose and headers."
+    },
+    "timing": {
+      "active": 532,
+      "arm64": {
+        "first_ticks": "9e764e88794792a1ed1bbb27c5365e7130b7a013af521cb955f07b25df3dfa47",
+        "footprint": {
+          "additional": 688,
+          "deepest_chain": [
+            "px_step",
+            "select_move"
+          ],
+          "learned_and_tables": 12,
+          "ram": 30172,
+          "sections": [
+            8356,
+            705,
+            0
+          ],
+          "stack": 256
+        }
+      },
+      "decisions": 5094,
+      "episodes": 128,
+      "samples": 25470,
+      "second_ticks": "4819e5f0db18adf872d8a36d192c764a8569015c3f9c33c5cafce5fc1b418bd2",
+      "x64": {
+        "first_ticks": "e445ade156cb60a654b3f697075ad0e1efb9211367c31c85e129edf60c12e76f",
+        "footprint": {
+          "additional": 912,
+          "deepest_chain": [
+            "px_step",
+            "forward",
+            "recurrent"
+          ],
+          "learned_and_tables": 12,
+          "ram": 30396,
+          "sections": [
+            9414,
+            689,
+            0
+          ],
+          "stack": 480
+        }
+      }
+    },
+    "updated_journal_outputs": 127
+  },
+  "ended": "2026-12-21T16:45:49+00:00",
+  "environment": {
+    "blas": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+    "numpy": "2.3.5",
+    "platform": "Windows-11-10.0.28120-SP0",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "exceptions": [],
+  "lock": "348c46129174a52f266da918e1d50db5d66addf21f2063caf95492d46d8699a1",
+  "log": "7db189cf714cbd111056f1cd325e86c4706bdeb621cf6ee42125c870b3ae720c",
+  "native_example": {
+    "checks": [
+      {
+        "target": "x86_64",
+        "translation": true
+      },
+      {
+        "target": "aarch64",
+        "translation": true
+      }
+    ],
+    "tested": true
+  },
+  "passed": true,
+  "program": "bc44575a7319264e91138959888de83582bb5413a3966446cba396c82311269c",
+  "schema": "parallax/verification-v1",
+  "started": "2026-12-21T16:44:15+00:00",
+  "tests": {
+    "command": [
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    "tests": 57,
+    "wall_s": 39.546999999991385
+  }
+}

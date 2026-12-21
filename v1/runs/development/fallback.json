@@ -1,0 +1,481 @@
+{
+  "L": "mapper",
+  "rank": [
+    {
+      "bytes": 550,
+      "cells": {
+        "persistent": [
+          52,
+          0,
+          64
+        ],
+        "random": [
+          54,
+          0,
+          64
+        ],
+        "scene": [
+          54,
+          0,
+          64
+        ],
+        "structured": [
+          29,
+          0,
+          32
+        ]
+      },
+      "method": "mapper",
+      "probes": 0.0,
+      "score": 0.8515625
+    },
+    {
+      "bytes": 108,
+      "cells": {
+        "persistent": [
+          43,
+          0,
+          64
+        ],
+        "random": [
+          43,
+          0,
+          64
+        ],
+        "scene": [
+          42,
+          0,
+          64
+        ],
+        "structured": [
+          23,
+          0,
+          32
+        ]
+      },
+      "method": "consistent",
+      "probes": 0.0,
+      "score": 0.6796875
+    },
+    {
+      "bytes": 208,
+      "cells": {
+        "persistent": [
+          43,
+          0,
+          64
+        ],
+        "random": [
+          43,
+          0,
+          64
+        ],
+        "scene": [
+          42,
+          0,
+          64
+        ],
+        "structured": [
+          23,
+          0,
+          32
+        ]
+      },
+      "method": "local2",
+      "probes": 0.0,
+      "score": 0.6796875
+    },
+    {
+      "bytes": 112,
+      "cells": {
+        "persistent": [
+          42,
+          128,
+          64
+        ],
+        "random": [
+          45,
+          128,
+          64
+        ],
+        "scene": [
+          41,
+          128,
+          64
+        ],
+        "structured": [
+          23,
+          63,
+          32
+        ]
+      },
+      "method": "bounded",
+      "probes": 1.9921875,
+      "score": 0.6796875
+    },
+    {
+      "bytes": 96,
+      "cells": {
+        "persistent": [
+          40,
+          128,
+          64
+        ],
+        "random": [
+          41,
+          128,
+          64
+        ],
+        "scene": [
+          42,
+          128,
+          64
+        ],
+        "structured": [
+          23,
+          64,
+          32
+        ]
+      },
+      "method": "EN",
+      "probes": 2.0,
+      "score": 0.66015625
+    },
+    {
+      "bytes": 96,
+      "cells": {
+        "persistent": [
+          42,
+          128,
+          64
+        ],
+        "random": [
+          40,
+          128,
+          64
+        ],
+        "scene": [
+          41,
+          128,
+          64
+        ],
+        "structured": [
+          22,
+          64,
+          32
+        ]
+      },
+      "method": "NW",
+      "probes": 2.0,
+      "score": 0.65234375
+    },
+    {
+      "bytes": 96,
+      "cells": {
+        "persistent": [
+          40,
+          128,
+          64
+        ],
+        "random": [
+          42,
+          128,
+          64
+        ],
+        "scene": [
+          37,
+          128,
+          64
+        ],
+        "structured": [
+          24,
+          64,
+          32
+        ]
+      },
+      "method": "SW",
+      "probes": 2.0,
+      "score": 0.65234375
+    },
+    {
+      "bytes": 96,
+      "cells": {
+        "persistent": [
+          39,
+          128,
+          64
+        ],
+        "random": [
+          43,
+          128,
+          64
+        ],
+        "scene": [
+          38,
+          128,
+          64
+        ],
+        "structured": [
+          21,
+          64,
+          32
+        ]
+      },
+      "method": "SE",
+      "probes": 2.0,
+      "score": 0.6328125
+    },
+    {
+      "bytes": 96,
+      "cells": {
+        "persistent": [
+          41,
+          128,
+          64
+        ],
+        "random": [
+          38,
+          128,
+          64
+        ],
+        "scene": [
+          39,
+          128,
+          64
+        ],
+        "structured": [
+          22,
+          64,
+          32
+        ]
+      },
+      "method": "WN",
+      "probes": 2.0,
+      "score": 0.6328125
+    },
+    {
+      "bytes": 97,
+      "cells": {
+        "persistent": [
+          41,
+          128,
+          64
+        ],
+        "random": [
+          40,
+          128,
+          64
+        ],
+        "scene": [
+          41,
+          128,
+          64
+        ],
+        "structured": [
+          19,
+          64,
+          32
+        ]
+      },
+      "method": "random_pair",
+      "probes": 2.0,
+      "score": 0.625
+    },
+    {
+      "bytes": 96,
+      "cells": {
+        "persistent": [
+          40,
+          126,
+          64
+        ],
+        "random": [
+          36,
+          128,
+          64
+        ],
+        "scene": [
+          36,
+          127,
+          64
+        ],
+        "structured": [
+          23,
+          63,
+          32
+        ]
+      },
+      "method": "seek",
+      "probes": 1.98046875,
+      "score": 0.6171875
+    },
+    {
+      "bytes": 96,
+      "cells": {
+        "persistent": [
+          39,
+          128,
+          64
+        ],
+        "random": [
+          37,
+          128,
+          64
+        ],
+        "scene": [
+          38,
+          128,
+          64
+        ],
+        "structured": [
+          22,
+          64,
+          32
+        ]
+      },
+      "method": "WS",
+      "probes": 2.0,
+      "score": 0.6171875
+    },
+    {
+      "bytes": 96,
+      "cells": {
+        "persistent": [
+          41,
+          0,
+          64
+        ],
+        "random": [
+          35,
+          0,
+          64
+        ],
+        "scene": [
+          38,
+          0,
+          64
+        ],
+        "structured": [
+          21,
+          0,
+          32
+        ]
+      },
+      "method": "passive",
+      "probes": 0.0,
+      "score": 0.609375
+    },
+    {
+      "bytes": 96,
+      "cells": {
+        "persistent": [
+          38,
+          128,
+          64
+        ],
+        "random": [
+          42,
+          128,
+          64
+        ],
+        "scene": [
+          36,
+          128,
+          64
+        ],
+        "structured": [
+          20,
+          64,
+          32
+        ]
+      },
+      "method": "NE",
+      "probes": 2.0,
+      "score": 0.609375
+    },
+    {
+      "bytes": 96,
+      "cells": {
+        "persistent": [
+          40,
+          128,
+          64
+        ],
+        "random": [
+          41,
+          128,
+          64
+        ],
+        "scene": [
+          38,
+          128,
+          64
+        ],
+        "structured": [
+          17,
+          64,
+          32
+        ]
+      },
+      "method": "ES",
+      "probes": 2.0,
+      "score": 0.59765625
+    },
+    {
+      "bytes": 548,
+      "cells": {
+        "persistent": [
+          12,
+          0,
+          64
+        ],
+        "random": [
+          13,
+          0,
+          64
+        ],
+        "scene": [
+          11,
+          0,
+          64
+        ],
+        "structured": [
+          10,
+          0,
+          32
+        ]
+      },
+      "method": "c548",
+      "probes": 0.0,
+      "score": 0.21875
+    },
+    {
+      "bytes": 100,
+      "cells": {
+        "persistent": [
+          0,
+          0,
+          64
+        ],
+        "random": [
+          1,
+          0,
+          64
+        ],
+        "scene": [
+          0,
+          0,
+          64
+        ],
+        "structured": [
+          3,
+          0,
+          32
+        ]
+      },
+      "method": "reactive",
+      "probes": 0.0,
+      "score": 0.02734375
+    }
+  ]
+}

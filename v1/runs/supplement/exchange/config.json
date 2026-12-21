@@ -1,0 +1,16 @@
+{
+  "inputs": {
+    "models/linear.px": "9599887646991a3dc730091aca568898865a638a200ae16bb5e247290d909b2a",
+    "parallax/exchange.py": "702b94d86c0755eeea2b26f81ba585360f649374bc673a6f1a2dc259a45dba42",
+    "parallax/exchange_policy.py": "9edafc5ed900b24f2b6a346ed97b4c9bdc7d85c6711f3894fde9a35c85aad8d2",
+    "supplement/axiom/source-index.json": "f9a3f3e9a3cf8fe4f1e806cbe941de29a371c7e55ea408ce27d446f066482e17",
+    "supplement/exchange-plan.json": "c6b39d26df4380939a5e60a7fc3d32e6d268817931e4d26aa0ba63b04d61af2d"
+  },
+  "lock": "348c46129174a52f266da918e1d50db5d66addf21f2063caf95492d46d8699a1",
+  "parents": {
+    "confirm-audit.json": "1bc00e2ae3d08c84f9008a1f0c8409ecb33465d2dc4889720ec5327c3aedc31e",
+    "confirm-results.json": "5b1ad2d313b113f36b51cb456a9c82dfa37e1a459d06189b31f0850211c404a7",
+    "replication-audit.json": "b57249a56a68e7590242fcdeb3dff97bcb3cb7f97b52eb23df52dce591f86c91",
+    "replication-results.json": "42eb2e83b72f9c26d6a678a0a2225dfb95b5d615ab25c7fcdcc05812d05dc363"
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "batch_latency": {
+    "methods": {
+      "benefit": {
+        "median": 6.851333333333333,
+        "p95": 13.844878048780487
+      },
+      "core28": {
+        "median": 5.1184375,
+        "p95": 10.977539215686274
+      },
+      "mapper": {
+        "median": 1.3918918918918919,
+        "p95": 3.2052602040816325
+      }
+    },
+    "samples": 640,
+    "units": "mean microseconds per tick within one episode, includes reset"
+  },
+  "development": {
+    "counts": {
+      "benefit_episodes": 1609,
+      "benefit_ticks": 68418,
+      "calls": 73363,
+      "malformed_fallback": 9,
+      "mapper_episodes": 1600,
+      "mapper_ticks": 68337,
+      "packet_use_ticks": 4945,
+      "parser_cases": 39,
+      "probes": 193,
+      "rejections": 976,
+      "sender_packets": 512,
+      "sender_ticks": 12133,
+      "snapshots": 3209,
+      "ticks": 136755,
+      "wins": 2370
+    },
+    "groups": 512,
+    "max_error": {
+      "hidden_abs": 3.933906555175781e-06,
+      "logits_abs": 9.655952453613281e-06
+    },
+    "passed": true,
+    "profile": "development",
+    "seconds": 93.35899999999674,
+    "sha256": "2ff7f3a13fc846bef4ff6f5e31734b48297f1d0e6702bf35d466413ec21a3e17",
+    "tolerances": {
+      "clock": "perf_counter_ns per native replay batch, fixed factual inputs, includes reset and all online work, excludes observation generation and scoring",
+      "declared": "before the first native build",
+      "exact": [
+        "wire bytes",
+        "validity",
+        "evidence",
+        "eligibility",
+        "rejection",
+        "probe debit",
+        "selected command",
+        "proposed commands",
+        "reason",
+        "stationary and moving outcomes",
+        "terminal summary",
+        "restored states"
+      ],
+      "hidden_abs": 0.0005,
+      "latency_repetitions": 5,
+      "logits_abs": 0.002,
+      "sample_episodes": 128,
+      "scope": "Physical pilots, first 512 development groups, plus held-out samples after audit. No adjusted tolerances on failures.",
+      "warmup_episodes": 12
+    },
+    "type": "strict",
+    "when": "2026-12-21T13:11:37+00:00"
+  },
+  "footprint": {
+    "additional_excluding_common_gru_stack": 864,
+    "additional_nonstack": 544,
+    "additional_with_entire_application_stack": 1024,
+    "application_budget_pass": true,
+    "application_stack_estimate": 480,
+    "caller_input_bytes": 220,
+    "code_bytes": 9110,
+    "expanded_sender": 27792,
+    "explicit_lut_bytes": 12,
+    "extra_learned": 0,
+    "full_ram_without_crt": 30508,
+    "heap_bytes": 0,
+    "packed_bytes": 4888,
+    "packed_sender": 5008,
+    "parameters": 7256,
+    "rdata": 689,
+    "reference": {
+      "hidden": 112,
+      "logits": 16,
+      "next_hidden": 112
+    },
+    "sizes": {
+      "diagnostics": 52,
+      "evidence": 40,
+      "expanded_float32": 29024,
+      "receiver": 500,
+      "scratch": 228,
+      "sender": 44
+    },
+    "stack_note": "Clang x64 static frames plus return addresses. Common import internals, OS and emulation stacks excluded. Training and benchmark harnesses excluded. The two GRU calls are serial. Caller observation is shared.",
+    "static_mutable": 0,
+    "strict_compiler": "clang version 23.1.6 (https://github.com/llvm/llvm-project 5b10d2d74929eae78912771222c9855af97496f4)",
+    "tested_build_sha256": "74bcff9b22306bd6d1e5d44aa8136334c13b660012c19f2dd231374a0a09cd8e",
+    "wire": 4
+  },
+  "latency": {
+    "clock": "QPC",
+    "diff_vs_core": {
+      "median_us": 1.1000000000000005,
+      "p95_us": 6.3999999999999995
+    },
+    "diff_vs_mapper": {
+      "median_us": 5.5,
+      "p95_us": 11.000000000000002
+    },
+    "episodes": 128,
+    "methods": {
+      "benefit": {
+        "median_us": 6.800000000000001,
+        "p95_us": 12.100000000000001
+      },
+      "core28": {
+        "median_us": 5.7,
+        "p95_us": 6.2
+      },
+      "mapper": {
+        "median_us": 1.4000000000000001,
+        "p95_us": 2.3000000000000003
+      }
+    },
+    "repetitions": 5,
+    "samples_per_method": 25470,
+    "seconds": 2.4689999999973224,
+    "source": "a6d5aa53765b4b902ba87120a9a8d401d6a17a37110fc4c8977abf7fb0b7cc10",
+    "ticks_per_second": 10000000,
+    "timing": "Paired calls with identical 55-float inputs, rotating order, single decision, preallocated",
+    "warmup_episodes": 12
+  },
+  "pilot_inputs": {
+    "counts": {
+      "benefit_episodes": 4,
+      "benefit_ticks": 155,
+      "calls": 221,
+      "mapper_episodes": 4,
+      "mapper_ticks": 116,
+      "packet_use_ticks": 66,
+      "parser_cases": 39,
+      "probes": 4,
+      "rejections": 1,
+      "snapshots": 8,
+      "ticks": 271,
+      "wins": 7
+    },
+    "maxima": {
+      "hidden_abs": 4.470348358154297e-07,
+      "logits_abs": 2.86102294921875e-06
+    }
+  },
+  "sanitized": {
+    "counts": {
+      "benefit_episodes": 1609,
+      "benefit_ticks": 68418,
+      "calls": 73363,
+      "malformed_fallback": 9,
+      "mapper_episodes": 1600,
+      "mapper_ticks": 68337,
+      "packet_use_ticks": 4945,
+      "parser_cases": 39,
+      "probes": 193,
+      "rejections": 976,
+      "sender_packets": 512,
+      "sender_ticks": 12133,
+      "snapshots": 3209,
+      "ticks": 136755,
+      "wins": 2370
+    },
+    "groups": 512,
+    "max_error": {
+      "hidden_abs": 3.933906555175781e-06,
+      "logits_abs": 9.655952453613281e-06
+    },
+    "passed": true,
+    "profile": "development",
+    "seconds": 96.78100000000268,
+    "sha256": "2ff7f3a13fc846bef4ff6f5e31734b48297f1d0e6702bf35d466413ec21a3e17",
+    "tolerances": {
+      "clock": "perf_counter_ns per native replay batch, fixed factual inputs, includes reset and all online work, excludes observation generation and scoring",
+      "declared": "before the first native build",
+      "exact": [
+        "wire bytes",
+        "validity",
+        "evidence",
+        "eligibility",
+        "rejection",
+        "probe debit",
+        "selected command",
+        "proposed commands",
+        "reason",
+        "stationary and moving outcomes",
+        "terminal summary",
+        "restored states"
+      ],
+      "hidden_abs": 0.0005,
+      "latency_repetitions": 5,
+      "logits_abs": 0.002,
+      "sample_episodes": 128,
+      "scope": "Physical pilots, first 512 development groups, plus held-out samples after audit. No adjusted tolerances on failures.",
+      "warmup_episodes": 12
+    },
+    "type": "UBSan traps",
+    "when": "2026-12-21T13:12:47+00:00"
+  }
+}

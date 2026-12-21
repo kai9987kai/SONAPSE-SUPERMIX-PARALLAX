@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "benefit_episodes": 1609,
+    "benefit_ticks": 68418,
+    "calls": 73363,
+    "malformed_fallback": 9,
+    "mapper_episodes": 1600,
+    "mapper_ticks": 68337,
+    "packet_use_ticks": 4945,
+    "parser_cases": 39,
+    "probes": 193,
+    "rejections": 976,
+    "sender_packets": 512,
+    "sender_ticks": 12133,
+    "snapshots": 3209,
+    "ticks": 136755,
+    "wins": 2370
+  },
+  "groups": 512,
+  "max_error": {
+    "hidden_abs": 3.933906555175781e-06,
+    "logits_abs": 9.655952453613281e-06
+  },
+  "passed": true,
+  "profile": "development",
+  "seconds": 96.81200000000536,
+  "sha256": "a54dfaaf34c97d8acc5c63bf437e40103963b2f7c2b7ec5e257f49a00cab8893",
+  "tolerances": {
+    "clock": "perf_counter_ns per native replay batch, fixed factual inputs, includes reset and all online work, excludes observation generation and scoring",
+    "declared": "before the first native build",
+    "exact": [
+      "wire bytes",
+      "validity",
+      "evidence",
+      "eligibility",
+      "rejection",
+      "probe debit",
+      "selected command",
+      "proposed commands",
+      "reason",
+      "stationary and moving outcomes",
+      "terminal summary",
+      "restored states"
+    ],
+    "hidden_abs": 0.0005,
+    "latency_repetitions": 5,
+    "logits_abs": 0.002,
+    "sample_episodes": 128,
+    "scope": "Physical pilots, first 512 development groups, plus held-out samples after audit. No adjusted tolerances on failures.",
+    "warmup_episodes": 12
+  },
+  "type": "UBSan traps",
+  "when": "2026-12-21T13:17:20+00:00"
+}

@@ -1,0 +1,69 @@
+{
+  "clusters": {
+    "healthy": 512,
+    "ordinary": 512,
+    "structured": 128
+  },
+  "digest": "348c46129174a52f266da918e1d50db5d66addf21f2063caf95492d46d8699a1",
+  "draws": 50000,
+  "episodes": 25984,
+  "groups": 1536,
+  "max_abs_bound_error_pp": 1.199040866595169e-14,
+  "methods": 7,
+  "numpy": "2.3.5",
+  "profile": "replication",
+  "program": "2826b189f8ddbff601b54ef0935f64ddf9f2f6a98e5eaa2bb4c3dda285e39c6b",
+  "rates": 77,
+  "seed": 6798831,
+  "study_modules_imported": 0,
+  "tests": {
+    "healthy": {
+      "bootstrap_lower_pp": -2.34375,
+      "delta_pp": -0.9765625,
+      "finite_lower_pp": -3.494864235296708,
+      "lower_pp": -3.494864235296708,
+      "passed": false,
+      "sparse_guard": true
+    },
+    "joint": {
+      "bootstrap_lower_pp": -0.68359375,
+      "delta_pp": 0.048828125,
+      "finite_lower_pp": -3.343945255978216,
+      "lower_pp": -0.68359375,
+      "passed": false,
+      "sparse_guard": false
+    },
+    "random": {
+      "bootstrap_lower_pp": -3.90625,
+      "delta_pp": -1.7578125,
+      "finite_lower_pp": -5.681718255132285,
+      "lower_pp": -5.681718255132285,
+      "passed": false,
+      "sparse_guard": true
+    },
+    "scene": {
+      "bootstrap_lower_pp": -0.78125,
+      "delta_pp": 1.3671875,
+      "finite_lower_pp": -3.0186534966785303,
+      "lower_pp": -3.0186534966785303,
+      "passed": false,
+      "sparse_guard": true
+    },
+    "structured": {
+      "bootstrap_lower_pp": -5.6640625,
+      "delta_pp": -1.953125,
+      "finite_lower_pp": -14.678707463551047,
+      "lower_pp": -5.6640625,
+      "passed": false,
+      "sparse_guard": false
+    },
+    "transfer": {
+      "bootstrap_lower_pp": 0.1953125,
+      "delta_pp": 2.734375,
+      "finite_lower_pp": -2.156117551646978,
+      "lower_pp": -2.156117551646978,
+      "passed": false,
+      "sparse_guard": true
+    }
+  }
+}

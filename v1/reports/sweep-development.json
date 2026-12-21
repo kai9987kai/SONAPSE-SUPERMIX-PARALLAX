@@ -1,0 +1,78 @@
+{
+  "config": "262505e2231e5739f3fa8c25e8a437cb627c640f2367de4905c508006f133b04",
+  "counts": {
+    "benefit_episodes": 1609,
+    "benefit_ticks": 68418,
+    "calls": 73363,
+    "malformed_fallback": 9,
+    "mapper_episodes": 1600,
+    "mapper_ticks": 68337,
+    "packet_use_ticks": 4945,
+    "probes": 193,
+    "rejections": 976,
+    "sender_packets": 512,
+    "sender_ticks": 12133,
+    "snapshots": 3209,
+    "ticks": 136755,
+    "wins": 2370
+  },
+  "from_utc": "2026-12-21T13:47:12+00:00",
+  "full_groups": 512,
+  "last_wall_seconds": 74.70299999999406,
+  "maxima": {
+    "x64": {
+      "hidden_abs": 3.933906555175781e-06,
+      "logits_abs": 9.655952453613281e-06
+    }
+  },
+  "passed": true,
+  "profile": "development",
+  "segments": [
+    "6c1a53aa77b7402f6b3b8cc31fa7ce2989925d389547a4d7ab7e998471b263d2",
+    "8c9bc447a008de43ec410f4cc1dcb338977e139a5f0a6b8cf5edbbc55878186b",
+    "627b22f3ec646ba835529082b5d5d731248440c4799c73f21277a48fbe0d21dc",
+    "f3083aa443cee6d1175282946adc6040a13f37b86e834d17983dd63b2d90baef",
+    "a22b2f83649bac3fa9c5cd7c68e7859523925b11d351e4ee4f1c501bc3263671",
+    "e910d1d2e182840b3aae564a5ccfbcca656c9ab85a290287328bf9301bb343c7",
+    "902e2381f931ebf9e85d20a16358ae11728b91eae30380f45b7ff9e4eac79dfe",
+    "2fcb9381a359188f2066703faed00b3f1540dc22999c0d74ead9e5eb2f046da8"
+  ],
+  "source": {
+    "native/bench.c": "a6d5aa53765b4b902ba87120a9a8d401d6a17a37110fc4c8977abf7fb0b7cc10",
+    "native/parallax.c": "a54dfaaf34c97d8acc5c63bf437e40103963b2f7c2b7ec5e257f49a00cab8893",
+    "native/parallax.h": "d4060e40b18450eac93d0086a82f198c9043b0e30527e401300fa490a46a81d8",
+    "native/tolerances.json": "57910c5c1ede1f40d1fa52fc7b9b59c9528bb5b359404299b5e9190207d327ab",
+    "native/windows_probe.c": "66055b78b5450a25b57ed4afbe277c8944683967b4bf934b9588aa1f9e08aeb7",
+    "parallax/arm64_build.py": "fd77bd1f66bb691a8048a3a442cf6ff5bf539ab1f1fa8801fe04f64da622bba1",
+    "parallax/native_build.py": "a34b6a0adbba17bd46943435a1586748cadec015ab1d622cc6d65f5017616497",
+    "parallax/native_check.py": "a575e5f25c40c2808f6a8d913594223db7601dedd1fffe3886d7cf82473d6b54",
+    "parallax/native_sweep.py": "a3fddb915d533e6474f2ec0c824251abeececae724ccdeff56e2ce864b53118b"
+  },
+  "tolerances": {
+    "clock": "perf_counter_ns per native replay batch, fixed factual inputs, includes reset and all online work, excludes observation generation and scoring",
+    "declared": "before the first native build",
+    "exact": [
+      "wire bytes",
+      "validity",
+      "evidence",
+      "eligibility",
+      "rejection",
+      "probe debit",
+      "selected command",
+      "proposed commands",
+      "reason",
+      "stationary and moving outcomes",
+      "terminal summary",
+      "restored states"
+    ],
+    "hidden_abs": 0.0005,
+    "latency_repetitions": 5,
+    "logits_abs": 0.002,
+    "sample_episodes": 128,
+    "scope": "Physical pilots, first 512 development groups, plus held-out samples after audit. No adjusted tolerances on failures.",
+    "warmup_episodes": 12
+  },
+  "until_utc": "2026-12-21T13:48:24+00:00",
+  "worker_seconds": 72.25,
+  "workers_last": 1
+}

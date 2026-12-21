@@ -1,0 +1,8 @@
+{
+  "command": "python -m parallax exchange",
+  "end": "2026-12-21T14:47:06+00:00",
+  "exceptions": [],
+  "report": "e9a6e4f63d94e12acedcc57d406fa8ebc366e8b5e9e7173ef3e5b61a0df00720",
+  "start": "2026-12-21T14:44:20+00:00",
+  "wall_s": 166.17200000000594
+}

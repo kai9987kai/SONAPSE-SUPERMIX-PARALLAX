@@ -1,0 +1,24 @@
+{
+  "schema": "parallax/1",
+  "stage": "Exploratory reverse PICO to APEX, new independent input draws after both frozen profiles.",
+  "seed": 517033891,
+  "ordinary": 512,
+  "healthy": 128,
+  "row": 16,
+  "column": 64,
+  "repeats": 4,
+  "arms": [
+    "raw",
+    "local",
+    "column",
+    "trust",
+    "immediate",
+    "delayed",
+    "axis",
+    "benefit",
+    "true_mask"
+  ],
+  "conditions": "Ordinary pairs include retained and randomly replaced sensors. Structured comparisons swap complementary rows or columns. Healthy donors and targets are fault free.",
+  "diagnostics": "No hypothesis tests. Matched mission gains, losses and equal-cluster means. The true mask is privileged. The exact APEX stripe diagnostic is an out-of-family control under five-cell faults.",
+  "mapping": "source is the APEX layout seed and target the PICO layout seed, kept for consistent hashing. Mission direction reversed. Use the PICO command and public observation only at the donor, then the APEX occupancy, beacon and executed movement only at the receiver. One final packet per source."
+}

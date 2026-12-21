@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "calls": 31068,
+    "conditions": 35,
+    "receivers": 700,
+    "sender_ticks": 399,
+    "senders": 16,
+    "ticks": 33840
+  },
+  "cpu_s": 15.84375,
+  "end": "2026-12-21T16:01:27+00:00",
+  "groups": [
+    8048,
+    8049,
+    8050,
+    8051,
+    8052,
+    8053,
+    8054,
+    8055,
+    8056,
+    8057,
+    8058,
+    8059,
+    8060,
+    8061,
+    8062,
+    8063
+  ],
+  "index": 503,
+  "key": "006f9a5f3727d19fba27e7de045ba3dbcaaf5e4265cf9bac31e2db1bccbdbb6a",
+  "matched": "76d726c0581dd6cf9175af5f9a076525f3cce148c1fb26eaef19de71b3cf4ab1",
+  "seconds": 46.15600000000268,
+  "start": "2026-12-21T16:00:41+00:00"
+}

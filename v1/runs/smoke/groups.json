@@ -1,0 +1,203 @@
+{
+  "groups": [
+    {
+      "cluster": "smoke/healthy/1",
+      "door": [
+        3,
+        9,
+        9
+      ],
+      "event": 8231530917631132048,
+      "family": "healthy",
+      "id": 0,
+      "mask": 0,
+      "native_source": "1df9612de65e7df9cc2f0a00d33b8ab7b8f108b2b452e3bf82093983d45f827c",
+      "native_target": "5e08099e38905935",
+      "other": 0,
+      "repeat": 0,
+      "source": 2712980806,
+      "source_hash": "883dd4cfb7d8c9157f6b8c8302a391310ca4f2a47bded93fc9c3b7928b8361f2",
+      "split": "smoke",
+      "stress": false,
+      "target": 442598810,
+      "target_hash": "2ec6931a940f9c4bee03fadc9ee7b2890e981301a730bbe3604608c0ace53534",
+      "topology": "rect"
+    },
+    {
+      "cluster": "smoke/row/0",
+      "door": [
+        4,
+        6,
+        7
+      ],
+      "event": 4145422127912143155,
+      "family": "row",
+      "id": 1,
+      "mask": 124,
+      "native_source": "0b16f99c6d17ac32722bcee343b8db68de15bf67848e5f1a1e1d0984b8228fd2",
+      "native_target": "911b97d4e7638425",
+      "other": 899,
+      "repeat": 0,
+      "source": 3291627054,
+      "source_hash": "e259c6fa5a7a90b26f9432ddf8166dcc5b900eef062a8c4d8faf56b70c6d6d47",
+      "split": "smoke",
+      "stress": false,
+      "target": 3501081795,
+      "target_hash": "caf1896f0403244ed526b5891d7db244ef60d753a7c4b27a6f1f71a4407d7c5b",
+      "topology": "rect"
+    },
+    {
+      "cluster": "smoke/ordinary/0",
+      "door": [
+        5,
+        7,
+        5
+      ],
+      "event": 12380929637285835484,
+      "family": "ordinary",
+      "id": 2,
+      "mask": 10551428,
+      "native_source": "e473ea9269ffbc0e17ee6b6d44f417cbc20e777c7b022a6b3294e07abfe2320b",
+      "native_target": "2cc14a091f1a4523",
+      "other": 525457,
+      "repeat": 0,
+      "source": 2643323120,
+      "source_hash": "2a0d195b093c775dffc5246289d1135f41b437f8eb69a02b593c8751bbc48c85",
+      "split": "smoke",
+      "stress": true,
+      "target": 4228756722,
+      "target_hash": "345c79a29db219c2408ade780e24d4d464112a3bbd68e1878e47b0032af1e944",
+      "topology": "rect"
+    },
+    {
+      "cluster": "smoke/ordinary/3",
+      "door": [
+        2,
+        9,
+        7
+      ],
+      "event": 18196957279885720524,
+      "family": "ordinary",
+      "id": 3,
+      "mask": 475264,
+      "native_source": "f6c06063fdbe5bca4c407b457631ec688ea3dfabab4d3bc756b1abaf9106c9cd",
+      "native_target": "7411cf6d924ff0df",
+      "other": 4245632,
+      "repeat": 0,
+      "source": 2634335545,
+      "source_hash": "0296e54c85af82a233c95a2719d4209375ed4f37e98e54023acaf0030854ed2a",
+      "split": "smoke",
+      "stress": true,
+      "target": 3626155460,
+      "target_hash": "32fc7e8bb920495a96296f22b2e96771d72fe388751ea363df3a68283af19678",
+      "topology": "rect"
+    },
+    {
+      "cluster": "smoke/row/1",
+      "door": [
+        5,
+        6,
+        11
+      ],
+      "event": 8409648406877086269,
+      "family": "row",
+      "id": 4,
+      "mask": 23068690,
+      "native_source": "6b4eb534b0255ad4afb27657f9966b7033e222938650b2209f671769dec4d612",
+      "native_target": "6274eaceebd62516",
+      "other": 9437197,
+      "repeat": 0,
+      "source": 3068774877,
+      "source_hash": "712e4bc0761b7879a1bbf43083173c921478691796428c6efab565e7f04ab4a5",
+      "split": "smoke",
+      "stress": false,
+      "target": 2730124938,
+      "target_hash": "572eba2c35212f4d40362ffe7ad9ee1338a7e39da0a03b39ae02c765901472bd",
+      "topology": "rect"
+    },
+    {
+      "cluster": "smoke/healthy/0",
+      "door": [
+        5,
+        7,
+        6
+      ],
+      "event": 8630097271687442173,
+      "family": "healthy",
+      "id": 5,
+      "mask": 0,
+      "native_source": "d7dcd770ac2e3744311d7f99ec791f8a9a8f485640edebea986a0ca3ce9d1316",
+      "native_target": "de9178857dfbc852",
+      "other": 0,
+      "repeat": 0,
+      "source": 3617233062,
+      "source_hash": "f6b97f22f61d8b87838f9b9cdbd9f4c9f782c080fadd214e62a91c6922bc468a",
+      "split": "smoke",
+      "stress": false,
+      "target": 917096345,
+      "target_hash": "94a4e497f5f8f692044d4ea14c2337ca12e8716ff62329b77b9d8afb77fca439",
+      "topology": "rect"
+    },
+    {
+      "cluster": "smoke/ordinary/1",
+      "door": [
+        4,
+        3,
+        9
+      ],
+      "event": 17145746212461510669,
+      "family": "ordinary",
+      "id": 6,
+      "mask": 671764,
+      "native_source": "f48788443af47b68c42af718d79d8f977c40e98f1067e7d86c00b35bedfc947e",
+      "native_target": "c6d56a229ec1b753",
+      "other": 6424640,
+      "repeat": 0,
+      "source": 1663416379,
+      "source_hash": "f3a1d7d24662693df98c62a600de2ce6da667ca4a6c49d77857ba660788318db",
+      "split": "smoke",
+      "stress": true,
+      "target": 2380427756,
+      "target_hash": "6360ea275e0cfd06c1637caeb2a70f97fc5015a698361949cc868eec351d3f2e",
+      "topology": "rect"
+    },
+    {
+      "cluster": "smoke/ordinary/2",
+      "door": [
+        3,
+        7,
+        10
+      ],
+      "event": 2395362436701281402,
+      "family": "ordinary",
+      "id": 7,
+      "mask": 13664768,
+      "native_source": "55febe3eb26fd6148c95d0fda053a1844db7f5ecd4973e32f987bdefa0aa60fb",
+      "native_target": "3c546d9682c088c6",
+      "other": 264265,
+      "repeat": 0,
+      "source": 3396141357,
+      "source_hash": "2081f3c626ea903dbb4338899b44682954ecc5e1e9432e12ab23c614b3d151d6",
+      "split": "smoke",
+      "stress": true,
+      "target": 1732593298,
+      "target_hash": "5a7ccd3cd20362ea5257179753cee6ae632a014a4001da90142afa5cd04eebd7",
+      "topology": "rect"
+    }
+  ],
+  "pilot_masks": 1533,
+  "prior": {},
+  "profile": "smoke",
+  "spec": {
+    "column": 0,
+    "healthy": 2,
+    "ordinary": 4,
+    "repeats": 1,
+    "row": 2,
+    "seed": 1107347
+  },
+  "unused_after_pilot": {
+    "column": 729,
+    "row": 478
+  }
+}

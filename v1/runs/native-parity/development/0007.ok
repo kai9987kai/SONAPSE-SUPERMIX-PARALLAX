@@ -1,0 +1,33 @@
+{
+  "arm64": {
+    "hidden_abs": 2.205371856689453e-06,
+    "logits_abs": 4.76837158203125e-06
+  },
+  "counts": {
+    "benefit_episodes": 188,
+    "benefit_ticks": 8239,
+    "calls": 8819,
+    "mapper_episodes": 188,
+    "mapper_ticks": 8317,
+    "packet_use_ticks": 580,
+    "probes": 24,
+    "rejections": 116,
+    "sender_packets": 64,
+    "sender_ticks": 1585,
+    "snapshots": 376,
+    "ticks": 16556,
+    "wins": 275
+  },
+  "cpu": 7.4375,
+  "end": "2026-12-21T13:50:08+00:00",
+  "first": 448,
+  "groups": 64,
+  "key": "2632071b5ea40b6748770c93d664750332bd72b9df389538bf5adbad5851496b",
+  "last": 511,
+  "seconds": 10.219000000011874,
+  "start": "2026-12-21T13:49:58+00:00",
+  "x64": {
+    "hidden_abs": 1.862645149230957e-06,
+    "logits_abs": 4.291534423828125e-06
+  }
+}

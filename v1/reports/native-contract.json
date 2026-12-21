@@ -1,0 +1,52 @@
+{
+  "builds": [
+    {
+      "binary": "bca0362adf37310fba8434d2ee9d965d30106e94e19e3c72b7d829f69455a2fe",
+      "erasure_positions": 25,
+      "five_bit_roundtrips": 53130,
+      "header_rejections": 12,
+      "invalid_observations": 305,
+      "matched_fallback_ticks": 420,
+      "packet_examples": 39,
+      "prefix_cases": 640,
+      "receiver_overrun_cases": 18,
+      "sanitized": false,
+      "sender_frame_limit_checked": true,
+      "shared_weights_unchanged": true,
+      "snapshot_pairs": 1080,
+      "static_sender_combinations": 20
+    },
+    {
+      "binary": "483c7b6de1494f14f219eb12deab265faa968026d18870b0e0a7ab6da29a0293",
+      "erasure_positions": 25,
+      "five_bit_roundtrips": 53130,
+      "header_rejections": 12,
+      "invalid_observations": 305,
+      "matched_fallback_ticks": 420,
+      "packet_examples": 39,
+      "prefix_cases": 640,
+      "receiver_overrun_cases": 18,
+      "sanitized": true,
+      "sender_frame_limit_checked": true,
+      "shared_weights_unchanged": true,
+      "snapshot_pairs": 1080,
+      "static_sender_combinations": 20
+    }
+  ],
+  "end": "2026-12-21T14:06:13+00:00",
+  "environment": {
+    "blas": "OpenBLAS 0.3.30  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+    "numpy": "2.3.5",
+    "platform": "Windows-11-10.0.28120-SP0",
+    "processor": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "passed": true,
+  "program": "4544c2db65bc18e22fa940d9f32240d0ae688a7a64c4f39d70c1ca007cf6cef3",
+  "start": "2026-12-21T14:06:11+00:00"
+}
